@@ -1,0 +1,15 @@
+{
+  "id": "olympiadbench_1606",
+  "question": "Xenia and Sergey play the following game. Xenia thinks of a positive integer $N$ not exceeding 5000. Then she fixes 20 distinct positive integers $a_{1}, a_{2}, \\ldots, a_{20}$ such that, for each $k=1,2, \\ldots, 20$, the numbers $N$ and $a_{k}$ are congruent modulo $k$. By a move, Sergey tells Xenia a set $S$ of positive integers not exceeding 20 , and she tells him back the set $\\left\\{a_{k}: k \\in S\\right\\}$ without spelling out which number corresponds to which index. How many moves does Sergey need to determine for sure the number Xenia thought of?",
+  "source": {
+    "dataset": "lscpku/OlympiadBench-official",
+    "config": "OE_TO_maths_en_COMP",
+    "split": "train",
+    "row_idx": 0,
+    "original_id": 1606,
+    "revision": "9bd77f9aedd2f5c937f4b9ab9cc05a31d57a6f5b",
+    "retrieved_utc": "2026-10-08",
+    "rows_response_sha256": "118b4a9416da92812f36e8f43c4e13ef0386e3ea1c9d95de6838a38b3f78ab48",
+    "url": "https://huggingface.co/datasets/lscpku/OlympiadBench-official"
+  }
+}

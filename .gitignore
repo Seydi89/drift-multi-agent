@@ -1,0 +1,41 @@
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Local Python, notebook, and editor state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+._*
+.idea/
+.vscode/
+
+# Downloaded models, build products, and local run outputs
+.cache/
+models/
+*.onnx
+*.onnx_data
+*.safetensors
+dist/
+build/
+*.log
+/olympiad/collector/runs/
+/olympiad/analysis/debugging_pilot/results_*/
+/olympiad/analysis/results_v2/first_response_features.csv
+/olympiad/analysis/results_v2/independent_review_template.csv
+/olympiad/analysis/results_v2/repair_retention.csv
+/olympiad/analysis/results_v2/review_packets.json
+/topology/dowker-zigzag-pilot/results_my_run*/
+/topology/dowker-zigzag-pilot/plot_*.png
+/chatdev/issue-action/chatdev_issue_action_independent_review.zip

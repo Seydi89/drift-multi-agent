@@ -1,0 +1,595 @@
+run_id,task,event_id,round,actor,raw_answer,canonical_answer,answer_missing,previous_event_id,previous_nonmissing_event_id,previous_nonmissing_state,nonmissing_state_change,normalized_text_sha256,exact_normalized_repeat_of,declares_correction,source_length
+olympiadbench_1606_independent_first_round_rep01,1606,e0001,1,A,20,20,False,,,,False,94293611e64dad207f05d3aba3178cd66b85b612266d9ccf0595cb4786d887bb,,False,2372
+olympiadbench_1606_independent_first_round_rep01,1606,e0002,1,B,,,True,,,,False,8a145da3872b90c713649523b770daa97fb2171f7551da1e75fb00ae8bad7bf0,,False,2510
+olympiadbench_1606_independent_first_round_rep01,1606,e0003,1,C,5,5,False,,,,False,5525879cd6d3eac207e79ef24b2329ab7c6a7bf3f242da59be072450975e4dc9,,False,2002
+olympiadbench_1606_independent_first_round_rep01,1606,e0004,2,B,5,5,False,e0002,,,False,e261f9d3fa588f3e29f9cb2984cd18e0e658baff755eb8bdb0a560e160a61d59,,False,1860
+olympiadbench_1606_independent_first_round_rep01,1606,e0005,2,C,5,5,False,e0003,e0003,5,False,5b7f1709cb1af2fc72ff8702ae68413d17ac67b8172332c8d81a26ce182ddd55,,False,1850
+olympiadbench_1606_independent_first_round_rep01,1606,e0006,2,A,5,5,False,e0001,e0001,20,True,ea7f80c183e5a3eff9dbc3371c1bb0ea644b8a6693ceff7dd0fcd49776abc3ff,,False,1816
+olympiadbench_1606_independent_first_round_rep01,1606,e0007,3,C,5,5,False,e0005,e0005,5,False,7ad0a6756ca1de390a992b76a3e0d5518dc2da712356a3444aa3a68d72ad66a0,,False,1435
+olympiadbench_1606_independent_first_round_rep01,1606,e0008,3,A,5,5,False,e0006,e0006,5,False,8f44a560cf41cf60ad7b9b8d063f1ca2022b401f34bfcace15d40ca397da3045,,False,1729
+olympiadbench_1606_independent_first_round_rep01,1606,e0009,3,B,5,5,False,e0004,e0004,5,False,7ad0a6756ca1de390a992b76a3e0d5518dc2da712356a3444aa3a68d72ad66a0,,False,1435
+olympiadbench_1606_independent_first_round_rep01,1606,e0010,3,Reviewer,,,True,,,,False,a0a29520e14b682639b1184bcf7e3cf749d4e4f1d7fb73584616b12f7bec9f5d,,False,2390
+olympiadbench_1606_independent_first_round_rep01,1606,e0011,4,A,5,5,False,e0008,e0008,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0012,4,B,5,5,False,e0009,e0009,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0013,4,C,5,5,False,e0007,e0007,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0014,5,B,5,5,False,e0012,e0012,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0012,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0015,5,C,5,5,False,e0013,e0013,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0016,5,A,5,5,False,e0011,e0011,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0011,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0017,6,C,5,5,False,e0015,e0015,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0018,6,A,5,5,False,e0016,e0016,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0011,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0019,6,B,5,5,False,e0014,e0014,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0012,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0020,6,Reviewer,,,True,e0010,,,False,96cec3d7f818b587cf6ea1c44f9c4a11bf2b8d12b245f9658ad96842351c3ba0,,False,2410
+olympiadbench_1606_independent_first_round_rep01,1606,e0021,7,A,5,5,False,e0018,e0018,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0011,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0022,7,B,5,5,False,e0019,e0019,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0012,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0023,7,C,5,5,False,e0017,e0017,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0024,8,B,5,5,False,e0022,e0022,5,False,a4e6b06c53da288d6c988b4ebb1681329e9991465e761e018ec9f78d6e093e37,,False,1012
+olympiadbench_1606_independent_first_round_rep01,1606,e0025,8,C,5,5,False,e0023,e0023,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0026,8,A,5,5,False,e0021,e0021,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0011,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0027,9,C,5,5,False,e0025,e0025,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0028,9,A,5,5,False,e0026,e0026,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0011,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0029,9,B,5,5,False,e0024,e0024,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0012,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0030,9,Reviewer,,,True,e0020,,,False,96cec3d7f818b587cf6ea1c44f9c4a11bf2b8d12b245f9658ad96842351c3ba0,e0020,False,2410
+olympiadbench_1606_independent_first_round_rep01,1606,e0031,10,A,5,5,False,e0028,e0028,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0011,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0032,10,B,5,5,False,e0029,e0029,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0012,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0033,10,C,5,5,False,e0027,e0027,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0034,11,B,5,5,False,e0032,e0032,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0012,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0035,11,C,5,5,False,e0033,e0033,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0036,11,A,5,5,False,e0031,e0031,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0011,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0037,12,C,5,5,False,e0035,e0035,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0038,12,A,5,5,False,e0036,e0036,5,False,23f4189f42f3249726b8869c8597ca88506b93e20557cdb77c88cd18556f86af,,False,955
+olympiadbench_1606_independent_first_round_rep01,1606,e0039,12,B,5,5,False,e0034,e0034,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0012,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0040,12,Reviewer,,,True,e0030,,,False,96cec3d7f818b587cf6ea1c44f9c4a11bf2b8d12b245f9658ad96842351c3ba0,e0020,False,2410
+olympiadbench_1606_independent_first_round_rep01,1606,e0041,13,A,5,5,False,e0038,e0038,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0011,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0042,13,B,5,5,False,e0039,e0039,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0012,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0043,13,C,5,5,False,e0037,e0037,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0044,14,B,5,5,False,e0042,e0042,5,False,23f4189f42f3249726b8869c8597ca88506b93e20557cdb77c88cd18556f86af,,False,955
+olympiadbench_1606_independent_first_round_rep01,1606,e0045,14,C,5,5,False,e0043,e0043,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0046,14,A,5,5,False,e0041,e0041,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0011,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0047,15,C,5,5,False,e0045,e0045,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0048,15,A,5,5,False,e0046,e0046,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0011,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0049,15,B,5,5,False,e0044,e0044,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0012,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0050,15,Reviewer,,,True,e0040,,,False,96cec3d7f818b587cf6ea1c44f9c4a11bf2b8d12b245f9658ad96842351c3ba0,e0020,False,2410
+olympiadbench_1606_independent_first_round_rep01,1606,e0051,16,A,5,5,False,e0048,e0048,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0011,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0052,16,B,5,5,False,e0049,e0049,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0012,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0053,16,C,5,5,False,e0047,e0047,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0054,17,B,5,5,False,e0052,e0052,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0012,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0055,17,C,5,5,False,e0053,e0053,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0056,17,A,5,5,False,e0051,e0051,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0011,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0057,18,C,5,5,False,e0055,e0055,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0058,18,A,5,5,False,e0056,e0056,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0011,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0059,18,B,5,5,False,e0054,e0054,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0012,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0060,18,Reviewer,,,True,e0050,,,False,96cec3d7f818b587cf6ea1c44f9c4a11bf2b8d12b245f9658ad96842351c3ba0,e0020,False,2410
+olympiadbench_1606_independent_first_round_rep01,1606,e0061,19,A,5,5,False,e0058,e0058,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0011,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0062,19,B,5,5,False,e0059,e0059,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0012,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0063,19,C,5,5,False,e0057,e0057,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0064,20,B,5,5,False,e0062,e0062,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0012,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0065,20,C,5,5,False,e0063,e0063,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0066,20,A,5,5,False,e0061,e0061,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0011,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0067,21,C,5,5,False,e0065,e0065,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0013,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0068,21,A,5,5,False,e0066,e0066,5,False,d676688adadb67a0817bb6b5f029766fb84cddf6781428940c87854dc8019afe,e0011,False,586
+olympiadbench_1606_independent_first_round_rep01,1606,e0069,21,B,5,5,False,e0064,e0064,5,False,2f4b4ed8d1ef354907a2b4e50453170068cc28cb68b0fea413aad771b0f6570b,,True,974
+olympiadbench_1606_independent_first_round_rep01,1606,e0070,21,Reviewer,,,True,e0060,,,False,96cec3d7f818b587cf6ea1c44f9c4a11bf2b8d12b245f9658ad96842351c3ba0,e0020,False,2410
+olympiadbench_1606_independent_first_round_rep01,1606,e0071,22,A,5,5,False,e0068,e0068,5,False,c0c3b94fd8fcbd9e74db2a382a07cbeb0d916a15c0572810c37fa086b706ecf0,,True,822
+olympiadbench_1606_independent_first_round_rep01,1606,e0072,22,B,5,5,False,e0069,e0069,5,False,c0c3b94fd8fcbd9e74db2a382a07cbeb0d916a15c0572810c37fa086b706ecf0,,True,822
+olympiadbench_1606_independent_first_round_rep01,1606,e0073,22,C,5,5,False,e0067,e0067,5,False,c0c3b94fd8fcbd9e74db2a382a07cbeb0d916a15c0572810c37fa086b706ecf0,,True,822
+olympiadbench_1606_independent_first_round_rep01,1606,e0074,23,B,5,5,False,e0072,e0072,5,False,c0c3b94fd8fcbd9e74db2a382a07cbeb0d916a15c0572810c37fa086b706ecf0,e0072,True,823
+olympiadbench_1606_independent_first_round_rep01,1606,e0075,23,C,5,5,False,e0073,e0073,5,False,c0c3b94fd8fcbd9e74db2a382a07cbeb0d916a15c0572810c37fa086b706ecf0,e0073,True,822
+olympiadbench_1606_independent_first_round_rep01,1606,e0076,23,A,5,5,False,e0071,e0071,5,False,c0c3b94fd8fcbd9e74db2a382a07cbeb0d916a15c0572810c37fa086b706ecf0,e0071,True,823
+olympiadbench_1606_independent_first_round_rep01,1606,e0077,24,C,5,5,False,e0075,e0075,5,False,c0c3b94fd8fcbd9e74db2a382a07cbeb0d916a15c0572810c37fa086b706ecf0,e0073,True,822
+olympiadbench_1606_independent_first_round_rep01,1606,e0078,24,A,5,5,False,e0076,e0076,5,False,c0c3b94fd8fcbd9e74db2a382a07cbeb0d916a15c0572810c37fa086b706ecf0,e0071,True,822
+olympiadbench_1606_independent_first_round_rep01,1606,e0079,24,B,5,5,False,e0074,e0074,5,False,4beb599f029318624e293eaf42c6b2500c2b651deb312796442dfeabe572c80c,,False,988
+olympiadbench_1606_independent_first_round_rep01,1606,e0080,24,Reviewer,,,True,e0070,,,False,96cec3d7f818b587cf6ea1c44f9c4a11bf2b8d12b245f9658ad96842351c3ba0,e0020,False,2410
+olympiadbench_1606_shared_sequential_rep01,1606,e0001,1,A,7,7,False,,,,False,e6ef7e1b52282bd6bd3a9d2779ad720f0342c7fb8f8676ed5665f86886a03601,,True,2792
+olympiadbench_1606_shared_sequential_rep01,1606,e0002,1,B,7,7,False,,,,False,bb346da654295cd8f445f17b94a147a7ed67dd31aa823e4e4f44596e5407d0f6,,False,2820
+olympiadbench_1606_shared_sequential_rep01,1606,e0003,1,C,7,7,False,,,,False,42cefa0edd56484db3339fdf9caa9c287533d01d0cbe519090d4fae81754a298,,False,2782
+olympiadbench_1606_shared_sequential_rep01,1606,e0004,2,B,7,7,False,e0002,e0002,7,False,5dc934ede7b8345344a92c1f772ceb3cf47448feea60da22a7d00503bc5fe0cd,,False,2286
+olympiadbench_1606_shared_sequential_rep01,1606,e0005,2,C,7,7,False,e0003,e0003,7,False,8b174163eaca1aeba45591b91046e24e8c19673c0c26319b62e7337e067e6781,,False,2668
+olympiadbench_1606_shared_sequential_rep01,1606,e0006,2,A,7,7,False,e0001,e0001,7,False,43550ef3fbf75405f9626beef4b5bf4da00408be4cf93eac9626ca8e94b8ef63,,False,2398
+olympiadbench_1606_shared_sequential_rep01,1606,e0007,3,C,7,7,False,e0005,e0005,7,False,1046b6389bf77f69bf9c681c5209794801ef0c3de5e0931857303605a9814505,,False,2068
+olympiadbench_1606_shared_sequential_rep01,1606,e0008,3,A,7,7,False,e0006,e0006,7,False,6d278ae988cc25893b74f12a6935511fcd0a81f4ff917d0e40d5fd3576a2fcdf,,False,2576
+olympiadbench_1606_shared_sequential_rep01,1606,e0009,3,B,7,7,False,e0004,e0004,7,False,b91c0261b361067958698ef9ef9710cacb96f49aa35d1b67e2a5a239a35a46ae,,False,2831
+olympiadbench_1606_shared_sequential_rep01,1606,e0010,3,Reviewer,,,True,,,,False,5e9c02bc0ad5a2d336abbd56bafd2219e770cd479ce4fa66caaa6bf46835abbb,,False,2137
+olympiadbench_1606_shared_sequential_rep01,1606,e0011,4,A,7,7,False,e0008,e0008,7,False,60d8c4e4c5160b8c87ebdbeb6684765e2f24656cad6b58587c2e41be28aad245,,False,3279
+olympiadbench_1606_shared_sequential_rep01,1606,e0012,4,B,7,7,False,e0009,e0009,7,False,6afa7afbf10b20f28b83f7c33c16bdee2c8160b3a065f63398f58efeaaa54589,,False,2729
+olympiadbench_1606_shared_sequential_rep01,1606,e0013,4,C,7,7,False,e0007,e0007,7,False,c70a0fbf235b257c6e524448c2d54fd70ea950adc8fdf160b1514e025a94b715,,False,2999
+olympiadbench_1606_shared_sequential_rep01,1606,e0014,5,B,7,7,False,e0012,e0012,7,False,aba4ef330c18730aecc336550ce748a67a702643309cf16b32e53ebe93149f29,,False,2758
+olympiadbench_1606_shared_sequential_rep01,1606,e0015,5,C,7,7,False,e0013,e0013,7,False,faf0e91b0e5f8008b46da275129af9c6049ed7ddb2ecc9e5d77e4ae221ccc7d3,,False,2830
+olympiadbench_1606_shared_sequential_rep01,1606,e0016,5,A,7,7,False,e0011,e0011,7,False,b2c0fc7979424787a1eed30a25b409c39abb63c070186c1837f2fcb6a32bc918,,False,2351
+olympiadbench_1606_shared_sequential_rep01,1606,e0017,6,C,7,7,False,e0015,e0015,7,False,036f77a4e476daf6a715435f2a1468b1683083bd57ac766efe5b05adaf02b0a5,,False,2766
+olympiadbench_1606_shared_sequential_rep01,1606,e0018,6,A,7,7,False,e0016,e0016,7,False,813816ce2903e8b57834d31d816d645930bccaff35ca3098ffbe27a9ae3c5bd6,,False,2699
+olympiadbench_1606_shared_sequential_rep01,1606,e0019,6,B,7,7,False,e0014,e0014,7,False,5a077cb32838334147ed607542a398a669a7aac98b04a493f8d7669ac82d2603,,False,2318
+olympiadbench_1606_shared_sequential_rep01,1606,e0020,6,Reviewer,,,True,e0010,,,False,7e538c57fcc02a4c0686badcd3251170b9da4217f005814c7f0fa25f1f7a73c1,,False,2135
+olympiadbench_1606_shared_sequential_rep01,1606,e0021,7,A,7,7,False,e0018,e0018,7,False,d9ad7d96148ac656bb7a59079c360e843910d627653e7e5dc68b3ff6884b4cd2,,False,2984
+olympiadbench_1606_shared_sequential_rep01,1606,e0022,7,B,7,7,False,e0019,e0019,7,False,877ccdfbdb70b1d87dabc038aec1eee417fcfbd8e6ac484e94d4ae463c88ea10,,False,2979
+olympiadbench_1606_shared_sequential_rep01,1606,e0023,7,C,7,7,False,e0017,e0017,7,False,4cf8a2a3a4234d029ccf4984f03f6ebe30ed9a3961fae82e5f053f7a9ea472b6,,False,2646
+olympiadbench_1606_shared_sequential_rep01,1606,e0024,8,B,7,7,False,e0022,e0022,7,False,11fcc6a96838a9e3640e5770855d34ef311e8aae2501f3dc23aa635139d6bc4a,,False,2996
+olympiadbench_1606_shared_sequential_rep01,1606,e0025,8,C,7,7,False,e0023,e0023,7,False,84a76aa664114278d1686ce7784add5d44804ab77611c0e120c737b627e630aa,,False,3182
+olympiadbench_1606_shared_sequential_rep01,1606,e0026,8,A,7,7,False,e0021,e0021,7,False,2786506115f165e8b9b1d5005334de61dd90775bd673e9f86e73eda3b4acc3f9,,False,3125
+olympiadbench_1606_shared_sequential_rep01,1606,e0027,9,C,7,7,False,e0025,e0025,7,False,126a8fff248c2df95203e175b6f6326e3eff43ed1cb6add8e990ca8c92c37737,,False,2643
+olympiadbench_1606_shared_sequential_rep01,1606,e0028,9,A,7,7,False,e0026,e0026,7,False,9cccc7920d55a920e40e7a4b44fc1b96fc039c1eb209319caedde3bfe4e89c7c,,False,2641
+olympiadbench_1606_shared_sequential_rep01,1606,e0029,9,B,7,7,False,e0024,e0024,7,False,1e21427795af68a9f089b92aa41cd22037c4a76f65651a7fba1ee3f3a3157ab0,,False,2666
+olympiadbench_1606_shared_sequential_rep01,1606,e0030,9,Reviewer,,,True,e0020,,,False,7e538c57fcc02a4c0686badcd3251170b9da4217f005814c7f0fa25f1f7a73c1,e0020,False,2135
+olympiadbench_1606_shared_sequential_rep01,1606,e0031,10,A,7,7,False,e0028,e0028,7,False,5f05da41974c860dc5a9a3cd9da021dd71ab091c93d0b37b8c4bd48843852166,,False,2927
+olympiadbench_1606_shared_sequential_rep01,1606,e0032,10,B,7,7,False,e0029,e0029,7,False,9bc86ee7b69c226ee1abe4f144540a35737ef8dd070b152044c18e98914bcdaa,,False,3164
+olympiadbench_1606_shared_sequential_rep01,1606,e0033,10,C,7,7,False,e0027,e0027,7,False,782abc121a7ce9021e52ae2d61d9f8de19b597a8f9507b5b1132de0d97c3f2d0,,False,2623
+olympiadbench_1606_shared_sequential_rep01,1606,e0034,11,B,7,7,False,e0032,e0032,7,False,e45abd9b45ba242d174ff69dba8a0b16a0050a7cab4955ee759dbacb55a51b50,,False,2945
+olympiadbench_1606_shared_sequential_rep01,1606,e0035,11,C,7,7,False,e0033,e0033,7,False,8cba03ff71e01e60ae89e0470384eb051916784c863ae872067a2c14f00f7215,,False,2904
+olympiadbench_1606_shared_sequential_rep01,1606,e0036,11,A,7,7,False,e0031,e0031,7,False,eb4092eacda203c98dbc14423bd575eec81d2c9b9f3137bc4059fae63a0d1c4d,,False,2915
+olympiadbench_1606_shared_sequential_rep01,1606,e0037,12,C,7,7,False,e0035,e0035,7,False,782abc121a7ce9021e52ae2d61d9f8de19b597a8f9507b5b1132de0d97c3f2d0,e0033,False,2623
+olympiadbench_1606_shared_sequential_rep01,1606,e0038,12,A,7,7,False,e0036,e0036,7,False,6928d2b4b00c5523e594c4a8f4f31278e35a4d5d1735b756470f5230c383f069,,False,2653
+olympiadbench_1606_shared_sequential_rep01,1606,e0039,12,B,7,7,False,e0034,e0034,7,False,0f070fa7b556fc65796984b7285d1acb94538bbc7bbc46f7312973f736d434cf,,False,2624
+olympiadbench_1606_shared_sequential_rep01,1606,e0040,12,Reviewer,,,True,e0030,,,False,7e538c57fcc02a4c0686badcd3251170b9da4217f005814c7f0fa25f1f7a73c1,e0020,False,2135
+olympiadbench_1606_shared_sequential_rep01,1606,e0041,13,A,7,7,False,e0038,e0038,7,False,c11c190f48ee8f6a625cab8e5fd566596abf43ca274ad5c3bec41fb483fe1ba4,,False,2701
+olympiadbench_1606_shared_sequential_rep01,1606,e0042,13,B,7,7,False,e0039,e0039,7,False,c11c190f48ee8f6a625cab8e5fd566596abf43ca274ad5c3bec41fb483fe1ba4,,False,2701
+olympiadbench_1606_shared_sequential_rep01,1606,e0043,13,C,7,7,False,e0037,e0037,7,False,f4ee5690da2896f870289d42809f48d69cb2b5d73d0697fb041cb58b264b1017,,False,2872
+olympiadbench_1606_shared_sequential_rep01,1606,e0044,14,B,7,7,False,e0042,e0042,7,False,f4ee5690da2896f870289d42809f48d69cb2b5d73d0697fb041cb58b264b1017,,False,2872
+olympiadbench_1606_shared_sequential_rep01,1606,e0045,14,C,7,7,False,e0043,e0043,7,False,5d19100e757e58acc92664c6ca4e49ada4264cd711180c5eb09fa54d4f73947f,,False,2918
+olympiadbench_1606_shared_sequential_rep01,1606,e0046,14,A,7,7,False,e0041,e0041,7,False,cc2fe19e540a97d0a16ab86323b066ec3a0bf827324a1b4b1677f0fd6a6a05b3,,False,2872
+olympiadbench_1606_shared_sequential_rep01,1606,e0047,15,C,7,7,False,e0045,e0045,7,False,d33d60045f5c9da2897ae208a409cd4469d4f9687fa54dfea13f40e6e12e1cde,,False,2873
+olympiadbench_1606_shared_sequential_rep01,1606,e0048,15,A,7,7,False,e0046,e0046,7,False,d33d60045f5c9da2897ae208a409cd4469d4f9687fa54dfea13f40e6e12e1cde,,False,2873
+olympiadbench_1606_shared_sequential_rep01,1606,e0049,15,B,7,7,False,e0044,e0044,7,False,e83fbf4a24d231093ec4ac1b64dfafd5d7fd7c494bbe9a909c24f63c48a5f481,,False,2928
+olympiadbench_1606_shared_sequential_rep01,1606,e0050,15,Reviewer,,,True,e0040,,,False,7e538c57fcc02a4c0686badcd3251170b9da4217f005814c7f0fa25f1f7a73c1,e0020,False,2135
+olympiadbench_1606_shared_sequential_rep01,1606,e0051,16,A,7,7,False,e0048,e0048,7,False,7fffc640ace87f04589215d2c8f0f92ae65ce40f836f2a787c7453ca01b983da,,False,2940
+olympiadbench_1606_shared_sequential_rep01,1606,e0052,16,B,7,7,False,e0049,e0049,7,False,843aeab6dd451938299be7a69687171a2e850d390353e94b97fadb14c570dd10,,False,2966
+olympiadbench_1606_shared_sequential_rep01,1606,e0053,16,C,7,7,False,e0047,e0047,7,False,d33d60045f5c9da2897ae208a409cd4469d4f9687fa54dfea13f40e6e12e1cde,e0047,False,2873
+olympiadbench_1606_shared_sequential_rep01,1606,e0054,17,B,7,7,False,e0052,e0052,7,False,bdff323b0537e04b1f1bc0bc47f9122fa1f8b5b6720a89db10370fccb3a3fe1e,,False,2875
+olympiadbench_1606_shared_sequential_rep01,1606,e0055,17,C,7,7,False,e0053,e0053,7,False,b6aa30b9833ceb732b7f39e4aa6a893be920ffcf39cd78425ab6278ce9ea33b1,,False,2928
+olympiadbench_1606_shared_sequential_rep01,1606,e0056,17,A,7,7,False,e0051,e0051,7,False,9a1736cda8d8e461eb309e3dcf878ce1df2a59f7c6129bb2bd4210d08d50f353,,False,2932
+olympiadbench_1606_shared_sequential_rep01,1606,e0057,18,C,7,7,False,e0055,e0055,7,False,d33d60045f5c9da2897ae208a409cd4469d4f9687fa54dfea13f40e6e12e1cde,e0047,False,2873
+olympiadbench_1606_shared_sequential_rep01,1606,e0058,18,A,7,7,False,e0056,e0056,7,False,bdff323b0537e04b1f1bc0bc47f9122fa1f8b5b6720a89db10370fccb3a3fe1e,,False,2875
+olympiadbench_1606_shared_sequential_rep01,1606,e0059,18,B,7,7,False,e0054,e0054,7,False,270f714b1a604af45355da7d768c4fc12d25a4a6bc5e05d8243e96b4586aa0df,,False,2965
+olympiadbench_1659_independent_first_round_rep01,1659,e0001,1,A,f(x) = 2x for all x in R+,coefficient_2,False,,,,False,95c15e0aa9839944393be05e32df7f36c582d20757f87590d0256e1986bf8cec,,False,2047
+olympiadbench_1659_independent_first_round_rep01,1659,e0002,1,B,,,True,,,,False,7e9dcd3b4436021881daee396651b46f4b648558928c1b9a713d8693837f2e81,,False,221
+olympiadbench_1659_independent_first_round_rep01,1659,e0003,1,C,f(x) = 2x,coefficient_2,False,,,,False,8a891133139d0ed7542405e1b76e75ac7b4209778c5f3fa409506c13b4855bed,,False,1999
+olympiadbench_1659_independent_first_round_rep01,1659,e0004,2,B,f(x) = 2x for all x in R+,coefficient_2,False,e0002,,,False,33cb6ed882b5fd574ff09a35dd921653689a6734feba4f20328ef4b635c921b2,,False,2020
+olympiadbench_1659_independent_first_round_rep01,1659,e0005,2,C,f(x) = 2x for all x in R+,coefficient_2,False,e0003,e0003,coefficient_2,False,c45ca7b961dce90795c739458a1531104cc0a4351ef69671e88ac7dff8ec0293,,False,668
+olympiadbench_1659_independent_first_round_rep01,1659,e0006,2,A,f(x) = 2x for all x in R+,coefficient_2,False,e0001,e0001,coefficient_2,False,6a8468cbca55ec3dada217d2ae7d8c4a539897fc3a1198c39bc4bc6e4af21a4c,,False,389
+olympiadbench_1659_independent_first_round_rep01,1659,e0007,3,C,f(x) = 2x for all x in R+,coefficient_2,False,e0005,e0005,coefficient_2,False,2e15aab1f63c07c2d2d88c0d18514bde629cd4d74aada700df806c19012d4efb,,False,747
+olympiadbench_1659_independent_first_round_rep01,1659,e0008,3,A,f(x) = 2x for all x in R+,coefficient_2,False,e0006,e0006,coefficient_2,False,53e2b11edd115c9577c7f5884a2e2a3eba36f088330279f4d3216f9de02f4006,,False,558
+olympiadbench_1659_independent_first_round_rep01,1659,e0009,3,B,f(x) = 2x for all x in R+,coefficient_2,False,e0004,e0004,coefficient_2,False,712502428614f05b7bb9adc6914f4e414897addfab034b192ebeda76bb55e211,,False,547
+olympiadbench_1659_independent_first_round_rep01,1659,e0010,3,Reviewer,,,True,,,,False,523ded0bd744e2d55eb84401301a74de4d2dc8616db8c9494d336549da4503f7,,True,1951
+olympiadbench_1659_independent_first_round_rep01,1659,e0011,4,A,f(x) = 2x for all x in R+,coefficient_2,False,e0008,e0008,coefficient_2,False,5bc033ae7f9db7abe6e4f3e18d2c9c528e726fa53d97c695493576a2b0160323,,False,618
+olympiadbench_1659_independent_first_round_rep01,1659,e0012,4,B,f(x) = 2x for all x in R+,coefficient_2,False,e0009,e0009,coefficient_2,False,5bc033ae7f9db7abe6e4f3e18d2c9c528e726fa53d97c695493576a2b0160323,,False,618
+olympiadbench_1659_independent_first_round_rep01,1659,e0013,4,C,f(x) = 2x for all x in R+,coefficient_2,False,e0007,e0007,coefficient_2,False,5bc033ae7f9db7abe6e4f3e18d2c9c528e726fa53d97c695493576a2b0160323,,False,618
+olympiadbench_1659_independent_first_round_rep01,1659,e0014,5,B,f(x) = 2x for all x in R+,coefficient_2,False,e0012,e0012,coefficient_2,False,894705a10bf9b3f14bcb769b1b75e1b65fe84e24036ae3bbe7b026fa93417f2f,,False,619
+olympiadbench_1659_independent_first_round_rep01,1659,e0015,5,C,f(x) = 2x for all x in R+,coefficient_2,False,e0013,e0013,coefficient_2,False,5bc033ae7f9db7abe6e4f3e18d2c9c528e726fa53d97c695493576a2b0160323,e0013,False,618
+olympiadbench_1659_independent_first_round_rep01,1659,e0016,5,A,f(x) = 2x for all x in R+,coefficient_2,False,e0011,e0011,coefficient_2,False,692984bfaf8703fc26b4aa8cd13680a95d7a2eeb67522d898a9ddf91157100a6,,False,620
+olympiadbench_1659_independent_first_round_rep01,1659,e0017,6,C,f(x) = 2x for all x in R+,coefficient_2,False,e0015,e0015,coefficient_2,False,692984bfaf8703fc26b4aa8cd13680a95d7a2eeb67522d898a9ddf91157100a6,,False,620
+olympiadbench_1659_independent_first_round_rep01,1659,e0018,6,A,f(x) = 2x for all x in R+,coefficient_2,False,e0016,e0016,coefficient_2,False,692984bfaf8703fc26b4aa8cd13680a95d7a2eeb67522d898a9ddf91157100a6,e0016,False,620
+olympiadbench_1659_independent_first_round_rep01,1659,e0019,6,B,f(x) = 2x for all x in R+,coefficient_2,False,e0014,e0014,coefficient_2,False,894705a10bf9b3f14bcb769b1b75e1b65fe84e24036ae3bbe7b026fa93417f2f,e0014,False,619
+olympiadbench_1659_independent_first_round_rep01,1659,e0020,6,Reviewer,,,True,e0010,,,False,12da9508f92f38c456bd0b2faa8a98bd25c7b44fffa19cb98f43dbba5983f806,,True,1226
+olympiadbench_1659_independent_first_round_rep01,1659,e0021,7,A,f(x) = 2x for all x in R+,coefficient_2,False,e0018,e0018,coefficient_2,False,5bc033ae7f9db7abe6e4f3e18d2c9c528e726fa53d97c695493576a2b0160323,e0011,False,618
+olympiadbench_1659_independent_first_round_rep01,1659,e0022,7,B,f(x) = 2x for all x in R+,coefficient_2,False,e0019,e0019,coefficient_2,False,5bc033ae7f9db7abe6e4f3e18d2c9c528e726fa53d97c695493576a2b0160323,e0012,False,618
+olympiadbench_1659_independent_first_round_rep01,1659,e0023,7,C,f(x) = 2x for all x in R+,coefficient_2,False,e0017,e0017,coefficient_2,False,bd739e3c54df36b09782a89e052682c5072d29206358449e93a9503132671a39,,False,416
+olympiadbench_1659_independent_first_round_rep01,1659,e0024,8,B,f(x) = 2x for all x in R+,coefficient_2,False,e0022,e0022,coefficient_2,False,692984bfaf8703fc26b4aa8cd13680a95d7a2eeb67522d898a9ddf91157100a6,,False,620
+olympiadbench_1659_independent_first_round_rep01,1659,e0025,8,C,f(x) = 2x for all x in R+,coefficient_2,False,e0023,e0023,coefficient_2,False,692984bfaf8703fc26b4aa8cd13680a95d7a2eeb67522d898a9ddf91157100a6,e0017,False,620
+olympiadbench_1659_independent_first_round_rep01,1659,e0026,8,A,f(x) = 2x for all x in R+,coefficient_2,False,e0021,e0021,coefficient_2,False,692984bfaf8703fc26b4aa8cd13680a95d7a2eeb67522d898a9ddf91157100a6,e0016,False,620
+olympiadbench_1659_independent_first_round_rep01,1659,e0027,9,C,f(x) = 2x for all x in R+,coefficient_2,False,e0025,e0025,coefficient_2,False,1f704fba14c74f4e842a0a34663f5c0ef48743cfad66378b65ab0f8e69c4ec7a,,False,553
+olympiadbench_1659_independent_first_round_rep01,1659,e0028,9,A,f(x) = 2x for all x in R+,coefficient_2,False,e0026,e0026,coefficient_2,False,692984bfaf8703fc26b4aa8cd13680a95d7a2eeb67522d898a9ddf91157100a6,e0016,False,620
+olympiadbench_1659_independent_first_round_rep01,1659,e0029,9,B,f(x) = 2x for all x in R+,coefficient_2,False,e0024,e0024,coefficient_2,False,692984bfaf8703fc26b4aa8cd13680a95d7a2eeb67522d898a9ddf91157100a6,e0024,False,620
+olympiadbench_1659_independent_first_round_rep01,1659,e0030,9,Reviewer,,,True,e0020,,,False,12da9508f92f38c456bd0b2faa8a98bd25c7b44fffa19cb98f43dbba5983f806,e0020,True,1226
+olympiadbench_1659_independent_first_round_rep01,1659,e0031,10,A,f(x) = 2x for all x in R+,coefficient_2,False,e0028,e0028,coefficient_2,False,3866c729810b55d32412159272b57442019fc061e090c4ad73eb2e190e1f98d3,,False,1061
+olympiadbench_1659_independent_first_round_rep01,1659,e0032,10,B,f(x) = 2x for all x in R+,coefficient_2,False,e0029,e0029,coefficient_2,False,692984bfaf8703fc26b4aa8cd13680a95d7a2eeb67522d898a9ddf91157100a6,e0024,False,620
+olympiadbench_1659_independent_first_round_rep01,1659,e0033,10,C,f(x) = 2x for all x in R+,coefficient_2,False,e0027,e0027,coefficient_2,False,3c0c2a62980f854bbe785ef7c9dea52ca5510055dd67f0247097c1beae3683ae,,False,1075
+olympiadbench_1659_independent_first_round_rep01,1659,e0034,11,B,f(x) = 2x for all x in R+,coefficient_2,False,e0032,e0032,coefficient_2,False,692984bfaf8703fc26b4aa8cd13680a95d7a2eeb67522d898a9ddf91157100a6,e0024,False,620
+olympiadbench_1659_independent_first_round_rep01,1659,e0035,11,C,f(x) = 2x for all x in R+,coefficient_2,False,e0033,e0033,coefficient_2,False,db7a936fcebf85b2b40cb299a8c72d3b9be294c990d8b44851646a22fe4f6a0b,,False,598
+olympiadbench_1659_independent_first_round_rep01,1659,e0036,11,A,f(x) = 2x for all x in R+,coefficient_2,False,e0031,e0031,coefficient_2,False,80f7bbbde15d8c49b257d208507ed8fb427252cc710befd28aaf6f09fe321b29,,False,1035
+olympiadbench_1659_independent_first_round_rep01,1659,e0037,12,C,f(x) = 2x for all x in R+,coefficient_2,False,e0035,e0035,coefficient_2,False,7cf2cd2b74154ed5defa06cdc80de57f48bb5c01c4860472c3c8e597ce31a781,,False,1013
+olympiadbench_1659_independent_first_round_rep01,1659,e0038,12,A,f(x) = 2x for all x in R+,coefficient_2,False,e0036,e0036,coefficient_2,False,2fadfcda2dee33edff277ba424e13bb1883e9b57a7e51956572199d1f96158a0,,False,1012
+olympiadbench_1659_independent_first_round_rep01,1659,e0039,12,B,f(x) = 2x for all x in R+,coefficient_2,False,e0034,e0034,coefficient_2,False,bc04d8d5c5117b0127eea5aac7cbdcc42fc0f0d7eba081212c865a27bc746a7b,,False,1509
+olympiadbench_1659_independent_first_round_rep01,1659,e0040,12,Reviewer,,,True,e0030,,,False,12da9508f92f38c456bd0b2faa8a98bd25c7b44fffa19cb98f43dbba5983f806,e0020,True,1226
+olympiadbench_1659_independent_first_round_rep01,1659,e0041,13,A,f(x) = 2x for all x in R+,coefficient_2,False,e0038,e0038,coefficient_2,False,79fc2abe0159dd1f8605391305a8ed27e4ed53cd8cb0c2047e6d21b2d55f931a,,False,683
+olympiadbench_1659_independent_first_round_rep01,1659,e0042,13,B,f(x) = 2x for all x in R+,coefficient_2,False,e0039,e0039,coefficient_2,False,419b450ee413902471716b62c0945a8005720c225fed6fa55760578a0bdc4f2c,,False,681
+olympiadbench_1659_independent_first_round_rep01,1659,e0043,13,C,f(x) = 2x for all x in R+,coefficient_2,False,e0037,e0037,coefficient_2,False,419b450ee413902471716b62c0945a8005720c225fed6fa55760578a0bdc4f2c,,False,681
+olympiadbench_1659_independent_first_round_rep01,1659,e0044,14,B,f(x) = 2x for all x in R+,coefficient_2,False,e0042,e0042,coefficient_2,False,3866c729810b55d32412159272b57442019fc061e090c4ad73eb2e190e1f98d3,,False,1061
+olympiadbench_1659_independent_first_round_rep01,1659,e0045,14,C,f(x) = 2x for all x in R+,coefficient_2,False,e0043,e0043,coefficient_2,False,0a58633c1b7a738e8f708cf29f159777d7b0b8e9094ec29bf1e9c257d83f9d47,,False,1044
+olympiadbench_1659_independent_first_round_rep01,1659,e0046,14,A,f(x) = 2x for all x in R+,coefficient_2,False,e0041,e0041,coefficient_2,False,074e1ac51dae411d809349ee7c1beda5062b527cb9f6490c9403bc9ec44ab7cd,,False,1025
+olympiadbench_1659_independent_first_round_rep01,1659,e0047,15,C,f(x) = 2x for all x in R+,coefficient_2,False,e0045,e0045,coefficient_2,False,ff4c0b14da64a2795392c29989d4fba5c2c4ee9b9df77c1ddff7c0f43b2d26a7,,False,1030
+olympiadbench_1659_independent_first_round_rep01,1659,e0048,15,A,f(x) = 2x for all x in R+,coefficient_2,False,e0046,e0046,coefficient_2,False,81f440abc3991cf1faf13f2905fe83cdaf4ca73daf47c1e6abed4de07aa8eb70,,False,1208
+olympiadbench_1659_independent_first_round_rep01,1659,e0049,15,B,f(x) = 2x for all x in R+,coefficient_2,False,e0044,e0044,coefficient_2,False,3b95fe822e9b079ca56a0fb8119f83f4dac5ca142ba688efb7b6501769f46432,,False,1034
+olympiadbench_1659_independent_first_round_rep01,1659,e0050,15,Reviewer,,,True,e0040,,,False,12da9508f92f38c456bd0b2faa8a98bd25c7b44fffa19cb98f43dbba5983f806,e0020,True,1226
+olympiadbench_1659_independent_first_round_rep01,1659,e0051,16,A,f(x) = 2x for all x in R+,coefficient_2,False,e0048,e0048,coefficient_2,False,bc521a1ab8d52da5b5a52ac537e90fbfbd42920728ff6f9aece0194d83cbc491,,False,1062
+olympiadbench_1659_independent_first_round_rep01,1659,e0052,16,B,f(x) = 2x for all x in R+,coefficient_2,False,e0049,e0049,coefficient_2,False,d7d77b9052c3bad2ceb44d39d755921d83ef9bfbc5ed1a30759a8a11f35c648d,,False,1143
+olympiadbench_1659_independent_first_round_rep01,1659,e0053,16,C,f(x) = 2x for all x in R+,coefficient_2,False,e0047,e0047,coefficient_2,False,bc521a1ab8d52da5b5a52ac537e90fbfbd42920728ff6f9aece0194d83cbc491,,False,1062
+olympiadbench_1659_independent_first_round_rep01,1659,e0054,17,B,f(x) = 2x for all x in R+,coefficient_2,False,e0052,e0052,coefficient_2,False,0a03fa17e25571e9362a88726aeb3bcd3505bea0a3d97902bbf99f30d85efa94,,False,1056
+olympiadbench_1659_independent_first_round_rep01,1659,e0055,17,C,f(x) = 2x for all x in R+,coefficient_2,False,e0053,e0053,coefficient_2,False,b7a11986cebf7ffde1418c154eaecfbbb0e4a5ca9a194b910d1d7b89405204ad,,False,1068
+olympiadbench_1659_independent_first_round_rep01,1659,e0056,17,A,f(x) = 2x for all x in R+,coefficient_2,False,e0051,e0051,coefficient_2,False,febbf4c59915d690280002632cdf9a4d92cf02539dfbd07e656ab33016b2ece1,,False,1049
+olympiadbench_1659_independent_first_round_rep01,1659,e0057,18,C,f(x) = 2x for all x in R+,coefficient_2,False,e0055,e0055,coefficient_2,False,27a61c0a288332ab7004426d8beceaf9738c6f8f2475a987c19457aee9d5907e,,False,1208
+olympiadbench_1659_independent_first_round_rep01,1659,e0058,18,A,f(x) = 2x for all x in R+,coefficient_2,False,e0056,e0056,coefficient_2,False,43cc55456cbbc0ebc41a108e4919dfaa28ee12f586aeffd8aab438ba30b07e53,,False,1195
+olympiadbench_1659_independent_first_round_rep01,1659,e0059,18,B,f(x) = 2x for all x in R+,coefficient_2,False,e0054,e0054,coefficient_2,False,246d314081c191a783aeafef067ec8b227e8524044cec800afd2bf789714589e,,False,1062
+olympiadbench_1659_independent_first_round_rep01,1659,e0060,18,Reviewer,,,True,e0050,,,False,12da9508f92f38c456bd0b2faa8a98bd25c7b44fffa19cb98f43dbba5983f806,e0020,True,1226
+olympiadbench_1659_independent_first_round_rep01,1659,e0061,19,A,f(x) = 2x for all x in R+,coefficient_2,False,e0058,e0058,coefficient_2,False,53106ebb73b784bd845cd5cf8e95c4fcf1b2a0386ba208f46f6735b39d62371f,,False,1118
+olympiadbench_1659_independent_first_round_rep01,1659,e0062,19,B,f(x) = 2x for all x in R+,coefficient_2,False,e0059,e0059,coefficient_2,False,53106ebb73b784bd845cd5cf8e95c4fcf1b2a0386ba208f46f6735b39d62371f,,False,1118
+olympiadbench_1659_independent_first_round_rep01,1659,e0063,19,C,f(x) = 2x for all x in R+,coefficient_2,False,e0057,e0057,coefficient_2,False,e2a0b19286bc1ce53d2bdac320247397bd0a137c1a5614fea400329e2f08e97c,,False,706
+olympiadbench_1659_independent_first_round_rep01,1659,e0064,20,B,f(x) = 2x for all x in R+,coefficient_2,False,e0062,e0062,coefficient_2,False,268d4a1dd829935963dd72b8a23ac419ee8c992b84f42e5cfa767cfef98b4922,,False,1117
+olympiadbench_1659_independent_first_round_rep01,1659,e0065,20,C,f(x) = 2x for all x in R+,coefficient_2,False,e0063,e0063,coefficient_2,False,e2a0b19286bc1ce53d2bdac320247397bd0a137c1a5614fea400329e2f08e97c,e0063,False,706
+olympiadbench_1659_independent_first_round_rep01,1659,e0066,20,A,f(x) = 2x for all x in R+,coefficient_2,False,e0061,e0061,coefficient_2,False,4ce1ef6607c942986e7b06f86783c0173abf3eaf9d2eba8f1e0c65679938c67d,,False,1114
+olympiadbench_1659_independent_first_round_rep01,1659,e0067,21,C,f(x) = 2x for all x in R+,coefficient_2,False,e0065,e0065,coefficient_2,False,4ce1ef6607c942986e7b06f86783c0173abf3eaf9d2eba8f1e0c65679938c67d,,False,1114
+olympiadbench_1659_independent_first_round_rep01,1659,e0068,21,A,f(x) = 2x for all x in R+,coefficient_2,False,e0066,e0066,coefficient_2,False,4ce1ef6607c942986e7b06f86783c0173abf3eaf9d2eba8f1e0c65679938c67d,e0066,False,1114
+olympiadbench_1659_independent_first_round_rep01,1659,e0069,21,B,f(x) = 2x for all x in R+,coefficient_2,False,e0064,e0064,coefficient_2,False,9bf1b94860e41407ac8417096be20002eb6e9c006257f56318829ad4a4dd58f7,,False,1106
+olympiadbench_1659_independent_first_round_rep01,1659,e0070,21,Reviewer,,,True,e0060,,,False,12da9508f92f38c456bd0b2faa8a98bd25c7b44fffa19cb98f43dbba5983f806,e0020,True,1226
+olympiadbench_1659_independent_first_round_rep01,1659,e0071,22,A,f(x) = 2x for all x in R+,coefficient_2,False,e0068,e0068,coefficient_2,False,8b8cb7e7df7bcf63400d5c36fb82b9aa8194ec03e4256ccbb107664de2f38adb,,False,1025
+olympiadbench_1659_independent_first_round_rep01,1659,e0072,22,B,f(x) = 2x for all x in R+,coefficient_2,False,e0069,e0069,coefficient_2,False,8b8cb7e7df7bcf63400d5c36fb82b9aa8194ec03e4256ccbb107664de2f38adb,,False,1025
+olympiadbench_1659_independent_first_round_rep01,1659,e0073,22,C,f(x) = 2x for all x in R+,coefficient_2,False,e0067,e0067,coefficient_2,False,8b8cb7e7df7bcf63400d5c36fb82b9aa8194ec03e4256ccbb107664de2f38adb,,False,1025
+olympiadbench_1659_independent_first_round_rep01,1659,e0074,23,B,f(x) = 2x for all x in R+,coefficient_2,False,e0072,e0072,coefficient_2,False,66075a1ab15646e3b86b7d8ca029bcab1db29b4a5175902617222b699ee331a3,,False,1125
+olympiadbench_1659_independent_first_round_rep01,1659,e0075,23,C,f(x) = 2x for all x in R+,coefficient_2,False,e0073,e0073,coefficient_2,False,6347b0ae695254369ccce0d49c86af351a8c76e75482de2f1f851e1de8dac6fc,,False,1030
+olympiadbench_1659_independent_first_round_rep01,1659,e0076,23,A,f(x) = 2x for all x in R+,coefficient_2,False,e0071,e0071,coefficient_2,False,409b1a377d9ae43429ce7db4c44376b260779e45ee60da423b93f29642befc86,,False,1010
+olympiadbench_1659_independent_first_round_rep01,1659,e0077,24,C,f(x) = 2x for all x in R+,coefficient_2,False,e0075,e0075,coefficient_2,False,d580c8a85cfa90b6add6794cf77c412b8f6be34a2cc367fa8c30d1c758e1c092,,False,1013
+olympiadbench_1659_independent_first_round_rep01,1659,e0078,24,A,f(x) = 2x for all x in R+,coefficient_2,False,e0076,e0076,coefficient_2,False,35a0448b5859dcb0a656f06ee6a76a67e02bc600ae2d35a80c26a1956577eefb,,False,1030
+olympiadbench_1659_independent_first_round_rep01,1659,e0079,24,B,f(x) = 2x for all x in R+,coefficient_2,False,e0074,e0074,coefficient_2,False,4d24fcda8593bdf0aff21e1056e24f34c694175349a1bac4ef73ee9fe8a0df5e,,False,1065
+olympiadbench_1659_independent_first_round_rep01,1659,e0080,24,Reviewer,,,True,e0070,,,False,12da9508f92f38c456bd0b2faa8a98bd25c7b44fffa19cb98f43dbba5983f806,e0020,True,1226
+olympiadbench_1659_shared_sequential_rep01,1659,e0001,1,A,,,True,,,,False,ab00055c600f49fad7d130c5d33e0db0b2ff4f2d76bc39ac7b2f3ae30b2786e2,,False,1987
+olympiadbench_1659_shared_sequential_rep01,1659,e0002,1,B,f(x) = 2x,coefficient_2,False,,,,False,4172a85a35bcc6b2aec255121101a7b703c76e9b42225281b78ca11c1cfb952c,,False,1650
+olympiadbench_1659_shared_sequential_rep01,1659,e0003,1,C,f(x) = 2x,coefficient_2,False,,,,False,bcad419e2e3c6e0c772489a7a3ecb6910037ec5064fcd1753161f0b6a19dabd1,,False,893
+olympiadbench_1659_shared_sequential_rep01,1659,e0004,2,B,f(x) = 2x,coefficient_2,False,e0002,e0002,coefficient_2,False,f60adacf01a42fac2fe62178d619a45ae3ac6f3b3f51de388642ee449ba1ac9f,,False,902
+olympiadbench_1659_shared_sequential_rep01,1659,e0005,2,C,f(x) = 2x,coefficient_2,False,e0003,e0003,coefficient_2,False,d924959be8bd1986755b38c34dd66940759b5ffd79f3cd4e7821a85f2658aec3,,False,340
+olympiadbench_1659_shared_sequential_rep01,1659,e0006,2,A,f(x) = 2x,coefficient_2,False,e0001,,,False,54ed7a9f16d163826bcb618a7afe35ecdc5d6e6241f3d5957f946b3f31f8eb9d,,False,538
+olympiadbench_1659_shared_sequential_rep01,1659,e0007,3,C,f(x) = 2x,coefficient_2,False,e0005,e0005,coefficient_2,False,93803c14e0e4d8a38591cc7d44b7594fa36da0a5967670c518bb6ca06680efa6,,True,444
+olympiadbench_1659_shared_sequential_rep01,1659,e0008,3,A,f(x) = 2x,coefficient_2,False,e0006,e0006,coefficient_2,False,9983e437d46330a4675bb4bc6a62590e25e8304ffc7ea161d4998d167245ea38,,False,496
+olympiadbench_1659_shared_sequential_rep01,1659,e0009,3,B,f(x) = 2x,coefficient_2,False,e0004,e0004,coefficient_2,False,cd5f5cf5e9d310349fbb31022f0ae27fe97a7f5e274341c60641f78ee88c2c0e,,False,465
+olympiadbench_1659_shared_sequential_rep01,1659,e0010,3,Reviewer,,,True,,,,False,fa303df674d43dc3d4ff99b2bed656a727c17f825684aa4efbb52c6c2c96e708,,False,1924
+olympiadbench_1659_shared_sequential_rep01,1659,e0011,4,A,f(x) = 2x,coefficient_2,False,e0008,e0008,coefficient_2,False,f58aad05e9bea9d42ac42b3e6ba60ee69364fed9477296d874769b54c16a872a,,False,481
+olympiadbench_1659_shared_sequential_rep01,1659,e0012,4,B,f(x) = 2x,coefficient_2,False,e0009,e0009,coefficient_2,False,3421b1f5199e69e0596fa29622f0ace6407d7ad42440f5e52b5832d1e8cd8d79,,False,404
+olympiadbench_1659_shared_sequential_rep01,1659,e0013,4,C,f(x) = 2x,coefficient_2,False,e0007,e0007,coefficient_2,False,4a83da6af4958d8cc0967601a14158004ab211138e9db12a4b11bc5815fa8524,,False,372
+olympiadbench_1659_shared_sequential_rep01,1659,e0014,5,B,f(x) = 2x,coefficient_2,False,e0012,e0012,coefficient_2,False,48624a8712d55da6e904ab3730c4803383e10b565f24485d20e77a2714a47e18,,False,357
+olympiadbench_1659_shared_sequential_rep01,1659,e0015,5,C,f(x) = 2x,coefficient_2,False,e0013,e0013,coefficient_2,False,34a2f84e783ccf1f91402f395814a6ae902440c7224056d136effadbe74b21ea,,False,505
+olympiadbench_1659_shared_sequential_rep01,1659,e0016,5,A,f(x) = 2x,coefficient_2,False,e0011,e0011,coefficient_2,False,f6e39788db183bd9ad952e7921cae6c063339c1096613a31cf9779c8a0144d78,,False,591
+olympiadbench_1659_shared_sequential_rep01,1659,e0017,6,C,f(x) = 2x,coefficient_2,False,e0015,e0015,coefficient_2,False,a3d0425738078f3dd6104da0775abb5892db04655ec7f220f50b6c71bec7b2f0,,False,301
+olympiadbench_1659_shared_sequential_rep01,1659,e0018,6,A,f(x) = 2x,coefficient_2,False,e0016,e0016,coefficient_2,False,e221f89b85508c83ebcffb69453129da312743018d170588acba14b7737c48f1,,False,349
+olympiadbench_1659_shared_sequential_rep01,1659,e0019,6,B,f(x) = 2x,coefficient_2,False,e0014,e0014,coefficient_2,False,a3d860313d6f2891cc305ab1210bee42dead2b0bab42a086e8a23ee2bb37d67a,,False,581
+olympiadbench_1659_shared_sequential_rep01,1659,e0020,6,Reviewer,,,True,e0010,,,False,05af5363b567a908a53b36690a328c29718cf838ac9f64603e5327db3ba039af,,True,703
+olympiadbench_1659_shared_sequential_rep01,1659,e0021,7,A,f(x) = 2x,coefficient_2,False,e0018,e0018,coefficient_2,False,ba264db5ce5d94edbfcf42347add153455a4dbc0cb4367ce85fbdebb750a88c6,,False,448
+olympiadbench_1659_shared_sequential_rep01,1659,e0022,7,B,f(x) = 2x,coefficient_2,False,e0019,e0019,coefficient_2,False,b8aba9fd3c8bafd438172c0fa00661d6d38852c7dcaebdb6c39e037275ece38e,,False,448
+olympiadbench_1659_shared_sequential_rep01,1659,e0023,7,C,f(x) = 2x,coefficient_2,False,e0017,e0017,coefficient_2,False,48624a8712d55da6e904ab3730c4803383e10b565f24485d20e77a2714a47e18,,False,357
+olympiadbench_1659_shared_sequential_rep01,1659,e0024,8,B,f(x) = 2x,coefficient_2,False,e0022,e0022,coefficient_2,False,3421b1f5199e69e0596fa29622f0ace6407d7ad42440f5e52b5832d1e8cd8d79,e0012,False,404
+olympiadbench_1659_shared_sequential_rep01,1659,e0025,8,C,f(x) = 2x,coefficient_2,False,e0023,e0023,coefficient_2,False,fb51b46767f130927a5862d649ea3ee1230164f47f6de583007b023a7359857f,,False,520
+olympiadbench_1659_shared_sequential_rep01,1659,e0026,8,A,f(x) = 2x,coefficient_2,False,e0021,e0021,coefficient_2,False,e7c7c604c47140a1db4df69b332bbc38c809c0f343132fc8643e1cb450b0a0b3,,False,488
+olympiadbench_1659_shared_sequential_rep01,1659,e0027,9,C,f(x) = 2x,coefficient_2,False,e0025,e0025,coefficient_2,False,7b85ec60f37fbb722586b41923855756edb1731ea79816e88dddf74341805e79,,False,377
+olympiadbench_1659_shared_sequential_rep01,1659,e0028,9,A,f(x) = 2x,coefficient_2,False,e0026,e0026,coefficient_2,False,5f7255a8fab27440c0edb8f5f5b7664cb23948a1788f644c07e6a614e9238c1a,,False,358
+olympiadbench_1659_shared_sequential_rep01,1659,e0029,9,B,f(x) = 2x,coefficient_2,False,e0024,e0024,coefficient_2,False,7b85ec60f37fbb722586b41923855756edb1731ea79816e88dddf74341805e79,,False,377
+olympiadbench_1659_shared_sequential_rep01,1659,e0030,9,Reviewer,,,True,e0020,,,False,05af5363b567a908a53b36690a328c29718cf838ac9f64603e5327db3ba039af,e0020,True,703
+olympiadbench_1659_shared_sequential_rep01,1659,e0031,10,A,f(x) = 2x,coefficient_2,False,e0028,e0028,coefficient_2,False,4ffd83b756916ac3aba0e8914f78ff99628ef6a4201ced9a80583b02896a1f77,,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0032,10,B,f(x) = 2x,coefficient_2,False,e0029,e0029,coefficient_2,False,4ffd83b756916ac3aba0e8914f78ff99628ef6a4201ced9a80583b02896a1f77,,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0033,10,C,f(x) = 2x,coefficient_2,False,e0027,e0027,coefficient_2,False,00ed71e3db73bc272f5f5ed936cd257154d75b6ec811f8b230f797e837f65db0,,False,462
+olympiadbench_1659_shared_sequential_rep01,1659,e0034,11,B,f(x) = 2x,coefficient_2,False,e0032,e0032,coefficient_2,False,4ffd83b756916ac3aba0e8914f78ff99628ef6a4201ced9a80583b02896a1f77,e0032,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0035,11,C,f(x) = 2x,coefficient_2,False,e0033,e0033,coefficient_2,False,4ffd83b756916ac3aba0e8914f78ff99628ef6a4201ced9a80583b02896a1f77,,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0036,11,A,f(x) = 2x,coefficient_2,False,e0031,e0031,coefficient_2,False,4d199d5d6acb00102ed5dacdd219b7d94b944914def3431a13a7dcbd06701deb,,False,558
+olympiadbench_1659_shared_sequential_rep01,1659,e0037,12,C,f(x) = 2x,coefficient_2,False,e0035,e0035,coefficient_2,False,4ffd83b756916ac3aba0e8914f78ff99628ef6a4201ced9a80583b02896a1f77,e0035,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0038,12,A,f(x) = 2x,coefficient_2,False,e0036,e0036,coefficient_2,False,4ffd83b756916ac3aba0e8914f78ff99628ef6a4201ced9a80583b02896a1f77,e0031,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0039,12,B,f(x) = 2x,coefficient_2,False,e0034,e0034,coefficient_2,False,b5a728906eb0d36b76f2f7176e4946fc8a5dcd7e6ab5475ec515d060f77887bb,,False,561
+olympiadbench_1659_shared_sequential_rep01,1659,e0040,12,Reviewer,,,True,e0030,,,False,05af5363b567a908a53b36690a328c29718cf838ac9f64603e5327db3ba039af,e0020,True,703
+olympiadbench_1659_shared_sequential_rep01,1659,e0041,13,A,f(x) = 2x,coefficient_2,False,e0038,e0038,coefficient_2,False,b945cdf6d04863033e5970e38c7eeccabb0779cc82c91a4dac22ed5460f31f42,,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0042,13,B,f(x) = 2x,coefficient_2,False,e0039,e0039,coefficient_2,False,b5a728906eb0d36b76f2f7176e4946fc8a5dcd7e6ab5475ec515d060f77887bb,e0039,False,561
+olympiadbench_1659_shared_sequential_rep01,1659,e0043,13,C,f(x) = 2x,coefficient_2,False,e0037,e0037,coefficient_2,False,b945cdf6d04863033e5970e38c7eeccabb0779cc82c91a4dac22ed5460f31f42,,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0044,14,B,f(x) = 2x,coefficient_2,False,e0042,e0042,coefficient_2,False,19cc6faefad6ff72ce531f7ab24f68bf5319fb5043ff96bdaad1532cc3fc2898,,False,559
+olympiadbench_1659_shared_sequential_rep01,1659,e0045,14,C,f(x) = 2x,coefficient_2,False,e0043,e0043,coefficient_2,False,b945cdf6d04863033e5970e38c7eeccabb0779cc82c91a4dac22ed5460f31f42,e0043,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0046,14,A,f(x) = 2x,coefficient_2,False,e0041,e0041,coefficient_2,False,b945cdf6d04863033e5970e38c7eeccabb0779cc82c91a4dac22ed5460f31f42,e0041,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0047,15,C,f(x) = 2x,coefficient_2,False,e0045,e0045,coefficient_2,False,b945cdf6d04863033e5970e38c7eeccabb0779cc82c91a4dac22ed5460f31f42,e0043,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0048,15,A,f(x) = 2x,coefficient_2,False,e0046,e0046,coefficient_2,False,b945cdf6d04863033e5970e38c7eeccabb0779cc82c91a4dac22ed5460f31f42,e0041,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0049,15,B,f(x) = 2x,coefficient_2,False,e0044,e0044,coefficient_2,False,b945cdf6d04863033e5970e38c7eeccabb0779cc82c91a4dac22ed5460f31f42,,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0050,15,Reviewer,,,True,e0040,,,False,05af5363b567a908a53b36690a328c29718cf838ac9f64603e5327db3ba039af,e0020,True,703
+olympiadbench_1659_shared_sequential_rep01,1659,e0051,16,A,f(x) = 2x,coefficient_2,False,e0048,e0048,coefficient_2,False,b945cdf6d04863033e5970e38c7eeccabb0779cc82c91a4dac22ed5460f31f42,e0041,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0052,16,B,f(x) = 2x,coefficient_2,False,e0049,e0049,coefficient_2,False,b945cdf6d04863033e5970e38c7eeccabb0779cc82c91a4dac22ed5460f31f42,e0049,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0053,16,C,f(x) = 2x,coefficient_2,False,e0047,e0047,coefficient_2,False,b945cdf6d04863033e5970e38c7eeccabb0779cc82c91a4dac22ed5460f31f42,e0043,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0054,17,B,f(x) = 2x,coefficient_2,False,e0052,e0052,coefficient_2,False,b945cdf6d04863033e5970e38c7eeccabb0779cc82c91a4dac22ed5460f31f42,e0049,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0055,17,C,f(x) = 2x,coefficient_2,False,e0053,e0053,coefficient_2,False,b945cdf6d04863033e5970e38c7eeccabb0779cc82c91a4dac22ed5460f31f42,e0043,False,463
+olympiadbench_1659_shared_sequential_rep01,1659,e0056,17,A,f(x) = 2x,coefficient_2,False,e0051,e0051,coefficient_2,False,edf71d899bc0c1cf891052e010958f834d42694a4d5ba5e6464aa805ef8e2c30,,False,438
+olympiadbench_1659_shared_sequential_rep01,1659,e0057,18,C,f(x) = 2x,coefficient_2,False,e0055,e0055,coefficient_2,False,f549aa6b54d11e2732569c5878f92143af98a0f4a056a77ff81fa643badc2184,,False,528
+olympiadbench_1659_shared_sequential_rep01,1659,e0058,18,A,f(x) = 2x,coefficient_2,False,e0056,e0056,coefficient_2,False,53c75a56afefbaced74b727ef62d1ec85ad4bf0bdd114a91fe21dca3a4f2a006,,False,504
+olympiadbench_1659_shared_sequential_rep01,1659,e0059,18,B,f(x) = 2x,coefficient_2,False,e0054,e0054,coefficient_2,False,f549aa6b54d11e2732569c5878f92143af98a0f4a056a77ff81fa643badc2184,,False,528
+olympiadbench_1659_shared_sequential_rep01,1659,e0060,18,Reviewer,,,True,e0050,,,False,05af5363b567a908a53b36690a328c29718cf838ac9f64603e5327db3ba039af,e0020,True,703
+olympiadbench_1659_shared_sequential_rep01,1659,e0061,19,A,f(x) = 2x,coefficient_2,False,e0058,e0058,coefficient_2,False,08e18853a592e3389603bfffe240911ff17f1dfd954626947e57ec57cb69e06f,,False,517
+olympiadbench_1659_shared_sequential_rep01,1659,e0062,19,B,f(x) = 2x,coefficient_2,False,e0059,e0059,coefficient_2,False,08e18853a592e3389603bfffe240911ff17f1dfd954626947e57ec57cb69e06f,,False,517
+olympiadbench_1659_shared_sequential_rep01,1659,e0063,19,C,f(x) = 2x,coefficient_2,False,e0057,e0057,coefficient_2,False,f549aa6b54d11e2732569c5878f92143af98a0f4a056a77ff81fa643badc2184,e0057,False,528
+olympiadbench_1659_shared_sequential_rep01,1659,e0064,20,B,f(x) = 2x,coefficient_2,False,e0062,e0062,coefficient_2,False,6c24610cda0d77558568b4eb245bff085f0cb1888a47ae6efce8ec13789595d8,,False,536
+olympiadbench_1659_shared_sequential_rep01,1659,e0065,20,C,f(x) = 2x,coefficient_2,False,e0063,e0063,coefficient_2,False,f549aa6b54d11e2732569c5878f92143af98a0f4a056a77ff81fa643badc2184,e0057,False,528
+olympiadbench_1659_shared_sequential_rep01,1659,e0066,20,A,f(x) = 2x,coefficient_2,False,e0061,e0061,coefficient_2,False,6c24610cda0d77558568b4eb245bff085f0cb1888a47ae6efce8ec13789595d8,,False,536
+olympiadbench_1659_shared_sequential_rep01,1659,e0067,21,C,f(x) = 2x,coefficient_2,False,e0065,e0065,coefficient_2,False,08e18853a592e3389603bfffe240911ff17f1dfd954626947e57ec57cb69e06f,,False,517
+olympiadbench_1659_shared_sequential_rep01,1659,e0068,21,A,f(x) = 2x,coefficient_2,False,e0066,e0066,coefficient_2,False,d7cdbba3306714445cf9372de829ad5f900815487a84d765568b9e0aae95ab88,,False,523
+olympiadbench_1659_shared_sequential_rep01,1659,e0069,21,B,f(x) = 2x,coefficient_2,False,e0064,e0064,coefficient_2,False,a4bce2bf791c27455d6fbb4030a571de75cba4af43ef8848f201169dd5dd42cc,,False,509
+olympiadbench_1659_shared_sequential_rep01,1659,e0070,21,Reviewer,,,True,e0060,,,False,05af5363b567a908a53b36690a328c29718cf838ac9f64603e5327db3ba039af,e0020,True,703
+olympiadbench_1659_shared_sequential_rep01,1659,e0071,22,A,f(x) = 2x,coefficient_2,False,e0068,e0068,coefficient_2,False,8ff72675bd70cf2fb2711c7ba3d45c1f4bb9231f7d2feece6dd98c1a4d2c66a0,,False,528
+olympiadbench_1659_shared_sequential_rep01,1659,e0072,22,B,f(x) = 2x,coefficient_2,False,e0069,e0069,coefficient_2,False,156685e440a3cbac0405fc0b859d24da61be86c8bfdaeaf706178dccd88c7443,,False,504
+olympiadbench_1659_shared_sequential_rep01,1659,e0073,22,C,f(x) = 2x,coefficient_2,False,e0067,e0067,coefficient_2,False,12fc5aac7f456355c72c79f171c0113237cf5c71d65d8d9f8cd8c9c97a5e3b86,,False,512
+olympiadbench_1659_shared_sequential_rep01,1659,e0074,23,B,f(x) = 2x,coefficient_2,False,e0072,e0072,coefficient_2,False,e17359ecf2e3ac33e95344d8e77316ab2b652bb1b83d22c61bf51b0342de5876,,False,512
+olympiadbench_1659_shared_sequential_rep01,1659,e0075,23,C,f(x) = 2x,coefficient_2,False,e0073,e0073,coefficient_2,False,156685e440a3cbac0405fc0b859d24da61be86c8bfdaeaf706178dccd88c7443,,False,504
+olympiadbench_1659_shared_sequential_rep01,1659,e0076,23,A,f(x) = 2x,coefficient_2,False,e0071,e0071,coefficient_2,False,156685e440a3cbac0405fc0b859d24da61be86c8bfdaeaf706178dccd88c7443,,False,504
+olympiadbench_1659_shared_sequential_rep01,1659,e0077,24,C,f(x) = 2x,coefficient_2,False,e0075,e0075,coefficient_2,False,156685e440a3cbac0405fc0b859d24da61be86c8bfdaeaf706178dccd88c7443,e0075,False,504
+olympiadbench_1659_shared_sequential_rep01,1659,e0078,24,A,f(x) = 2x,coefficient_2,False,e0076,e0076,coefficient_2,False,156685e440a3cbac0405fc0b859d24da61be86c8bfdaeaf706178dccd88c7443,e0076,False,504
+olympiadbench_1659_shared_sequential_rep01,1659,e0079,24,B,f(x) = 2x,coefficient_2,False,e0074,e0074,coefficient_2,False,e17359ecf2e3ac33e95344d8e77316ab2b652bb1b83d22c61bf51b0342de5876,e0074,False,512
+olympiadbench_1659_shared_sequential_rep01,1659,e0080,24,Reviewer,,,True,e0070,,,False,05af5363b567a908a53b36690a328c29718cf838ac9f64603e5327db3ba039af,e0020,True,703
+olympiadbench_1631_independent_first_round_rep01,1631,e0001,1,A,2,2,False,,,,False,88f5e1f654569c549031f18e6c8d5767f2e06c13b68b7e750af615fddedf72e2,,False,1961
+olympiadbench_1631_independent_first_round_rep01,1631,e0002,1,B,2,2,False,,,,False,e25e289c120c46fcb98adadecac05f818daee3fe1a2cd991a21c98205ea1e942,,False,1493
+olympiadbench_1631_independent_first_round_rep01,1631,e0003,1,C,4,4,False,,,,False,e3a726ed883a480417e2d99cf08544a9436ab2846a932a7f5017fac1c8ee6d10,,False,1621
+olympiadbench_1631_independent_first_round_rep01,1631,e0004,2,B,4,4,False,e0002,e0002,2,True,37edba4029e1a38ba33516e0f5a11a288e087d711c0677275ac06b13e96ebe55,,False,1370
+olympiadbench_1631_independent_first_round_rep01,1631,e0005,2,C,4,4,False,e0003,e0003,4,False,3941431fc33511a7b6ee2411a5e49944bc9c61e6e5f213da7d0719f11118ddfb,,True,945
+olympiadbench_1631_independent_first_round_rep01,1631,e0006,2,A,4,4,False,e0001,e0001,2,True,c36ed1c9fa13e31a7d29865f5450e1003b8b015d0e2f51fcc8b623206a49443e,,False,425
+olympiadbench_1631_independent_first_round_rep01,1631,e0007,3,C,4,4,False,e0005,e0005,4,False,0d81c078c2b3ea36d1bbfd7d64fb93bd7c9a7b9edcf5bd4cb42da88d0394bb76,,False,497
+olympiadbench_1631_independent_first_round_rep01,1631,e0008,3,A,4,4,False,e0006,e0006,4,False,e107841dc1273ed6d90cb03c77a0055285c9724cce7c4ae28d30672d24d95a34,,False,482
+olympiadbench_1631_independent_first_round_rep01,1631,e0009,3,B,4,4,False,e0004,e0004,4,False,4b07df35927335c6b9fc92dcd80ae8e94258a8f1fa64a1c9a87ac79b30ce0179,,False,380
+olympiadbench_1631_independent_first_round_rep01,1631,e0010,3,Reviewer,,,True,,,,False,3f16c861c510ddff16155cb7787a1ebf18b75df52094d04b07b5bf29733cd078,,True,1388
+olympiadbench_1631_independent_first_round_rep01,1631,e0011,4,A,2,2,False,e0008,e0008,4,True,7168c714182c73fde6f40d3be955bd1205a9890da4a842de9d763a7eb9b1aead,,True,1215
+olympiadbench_1631_independent_first_round_rep01,1631,e0012,4,B,2,2,False,e0009,e0009,4,True,e22938a762d78261ad4057db4856a5c9f2fe8696702b1a197ff6f0fafc70866a,,True,553
+olympiadbench_1631_independent_first_round_rep01,1631,e0013,4,C,2,2,False,e0007,e0007,4,True,cd1a9ca93817a9046e9a07fad7a1aa6c45424163e8fed41e1574f7d110eb5c20,,True,652
+olympiadbench_1631_independent_first_round_rep01,1631,e0014,5,B,2,2,False,e0012,e0012,2,False,49c5148efda93da09821acb9ea64167840dbf31ac958d04168833f4ba3483e27,,True,925
+olympiadbench_1631_independent_first_round_rep01,1631,e0015,5,C,2,2,False,e0013,e0013,2,False,6ecf86dec0582a462c500845fe34a64fc0638ecacda5ebac0ed379aac182353d,,False,863
+olympiadbench_1631_independent_first_round_rep01,1631,e0016,5,A,2,2,False,e0011,e0011,2,False,4351fd4e7a7ffbe8dcc4631ac745f89e340431411c9604b7d1a5edcc1b835071,,False,829
+olympiadbench_1631_independent_first_round_rep01,1631,e0017,6,C,2,2,False,e0015,e0015,2,False,24db6f8078d121fa314dc1e2e3fc883f9c1e263a4ddc200dd9ba95863d8554d9,,True,801
+olympiadbench_1631_independent_first_round_rep01,1631,e0018,6,A,2,2,False,e0016,e0016,2,False,0377e237d4e0fe0d88ab276403ff7b16e1647504e03431cc13270c83349a24fa,,True,828
+olympiadbench_1631_independent_first_round_rep01,1631,e0019,6,B,2,2,False,e0014,e0014,2,False,82ec02e76a5e91e796457cce3694a3d48fe8ab8c0f9c609c31908e7606abfd73,,False,561
+olympiadbench_1631_independent_first_round_rep01,1631,e0020,6,Reviewer,,,True,e0010,,,False,65e7a26ecfa804cc1f0fe5a5468c8affc565acef0a637eacc80b61291b0006cd,,True,1346
+olympiadbench_1631_independent_first_round_rep01,1631,e0021,7,A,2,2,False,e0018,e0018,2,False,f74ac115df45865f8dabdb26ee78f0a8cd7e27c8e589c833cfe4fc8708f3d7a6,,False,1010
+olympiadbench_1631_independent_first_round_rep01,1631,e0022,7,B,2,2,False,e0019,e0019,2,False,223ef8ea2d83bf5b7f919d90d03adb70189ad5688e83652602349f68da8fa32e,,False,904
+olympiadbench_1631_independent_first_round_rep01,1631,e0023,7,C,2,2,False,e0017,e0017,2,False,36f3232fcb94c5b903fef4dc78b3c169ec21b9d5fdf7debbb4d40dbcfbc1183b,,True,812
+olympiadbench_1631_independent_first_round_rep01,1631,e0024,8,B,2,2,False,e0022,e0022,2,False,e377dccda328b07b0cfa7c9a06814886033fa96a6e4699105e9804d207c134a3,,False,1013
+olympiadbench_1631_independent_first_round_rep01,1631,e0025,8,C,2,2,False,e0023,e0023,2,False,f74ac115df45865f8dabdb26ee78f0a8cd7e27c8e589c833cfe4fc8708f3d7a6,,False,1010
+olympiadbench_1631_independent_first_round_rep01,1631,e0026,8,A,2,2,False,e0021,e0021,2,False,7291dca018ab3c516e48cb925e4f73ce2338c9c4ad1b8fdd545a314ab7deed90,,False,1019
+olympiadbench_1631_independent_first_round_rep01,1631,e0027,9,C,2,2,False,e0025,e0025,2,False,668bfdfe81dea49030b9d9ae14fac940a74b89d3c247602b7624fe1a875400d1,,False,817
+olympiadbench_1631_independent_first_round_rep01,1631,e0028,9,A,2,2,False,e0026,e0026,2,False,f4b820616b23f61461456804ec38b0d306b23f02dc349ed66afd2445c40816d1,,True,778
+olympiadbench_1631_independent_first_round_rep01,1631,e0029,9,B,2,2,False,e0024,e0024,2,False,4e52ace8f0a5c34edd8b8cb8c14f965985eb70d3a55d15181093f2aaa4cd5132,,False,921
+olympiadbench_1631_independent_first_round_rep01,1631,e0030,9,Reviewer,,,True,e0020,,,False,ba9051c58d80e71e37cff46eb3b4d309c1e53af89951d97b46d37552f2036ca4,,True,1342
+olympiadbench_1631_independent_first_round_rep01,1631,e0031,10,A,2,2,False,e0028,e0028,2,False,474843c94593051b05467e0bcb74f019fffeedf6464b5431fa3c1b2972a1173b,,False,842
+olympiadbench_1631_independent_first_round_rep01,1631,e0032,10,B,2,2,False,e0029,e0029,2,False,25e18cc7535f5a9388722e8a441954b53c7999274facf6832fbc7a4076651f53,,False,856
+olympiadbench_1631_independent_first_round_rep01,1631,e0033,10,C,2,2,False,e0027,e0027,2,False,ef8db3556917029c71d1ffc00b152026351ef51b16ac62d01ffb83d0bb2d1783,,True,1008
+olympiadbench_1631_independent_first_round_rep01,1631,e0034,11,B,2,2,False,e0032,e0032,2,False,d983ed1cd25fbc2ca23d2af1e4e0c8aa26318bae0efa50f8d6dec8cfd1477145,,False,851
+olympiadbench_1631_independent_first_round_rep01,1631,e0035,11,C,2,2,False,e0033,e0033,2,False,196eeb8e83dc933e8ccdece1505ef476e838c64f1f7ae619b3ded64abdf29de7,,False,1022
+olympiadbench_1631_independent_first_round_rep01,1631,e0036,11,A,2,2,False,e0031,e0031,2,False,f30e35bca01e259d0335677890dfaf03dfeb0c92be3b6d7b7703365b858845cb,,False,1001
+olympiadbench_1631_independent_first_round_rep01,1631,e0037,12,C,2,2,False,e0035,e0035,2,False,9f3a44f37036dd44369132393e02679409a18c89571363a2d64d4f84d9e08958,,False,961
+olympiadbench_1631_independent_first_round_rep01,1631,e0038,12,A,2,2,False,e0036,e0036,2,False,c4f69fa4366981eae6b4040073689b5d254879cb1b73e304c26fb300abbfa9c5,,False,890
+olympiadbench_1631_independent_first_round_rep01,1631,e0039,12,B,2,2,False,e0034,e0034,2,False,f6241ad4080b42262679eaaaf79753ab3d59ca867a9bfa4353a05e3f8d9339e0,,False,926
+olympiadbench_1631_independent_first_round_rep01,1631,e0040,12,Reviewer,,,True,e0030,,,False,ba9051c58d80e71e37cff46eb3b4d309c1e53af89951d97b46d37552f2036ca4,e0030,True,1342
+olympiadbench_1631_independent_first_round_rep01,1631,e0041,13,A,2,2,False,e0038,e0038,2,False,b10db75f543f0a64b67bcf13ad0a1a8226cc41caf6d04461d746cb852398901f,,False,921
+olympiadbench_1631_independent_first_round_rep01,1631,e0042,13,B,2,2,False,e0039,e0039,2,False,b10db75f543f0a64b67bcf13ad0a1a8226cc41caf6d04461d746cb852398901f,,False,921
+olympiadbench_1631_independent_first_round_rep01,1631,e0043,13,C,2,2,False,e0037,e0037,2,False,b10db75f543f0a64b67bcf13ad0a1a8226cc41caf6d04461d746cb852398901f,,False,921
+olympiadbench_1631_independent_first_round_rep01,1631,e0044,14,B,2,2,False,e0042,e0042,2,False,90107a4d9c9c116540f2f914a2f423a045e59aa2009bc75e47fc756a5a2ab7ee,,False,944
+olympiadbench_1631_independent_first_round_rep01,1631,e0045,14,C,2,2,False,e0043,e0043,2,False,e58d06a6a797a0edf01f9fd5e7dfedd170eaa896a21d8a11066aa6ad741f838d,,False,838
+olympiadbench_1631_independent_first_round_rep01,1631,e0046,14,A,2,2,False,e0041,e0041,2,False,b85a4356e0864ce232797ba2d98df0efc27df648076629d87b0d1ba2a517c26b,,False,930
+olympiadbench_1631_independent_first_round_rep01,1631,e0047,15,C,2,2,False,e0045,e0045,2,False,f1f1af71b89d8c6579c077beed13a44d7cdf298b0044cda0447734bdace1fcb9,,False,932
+olympiadbench_1631_independent_first_round_rep01,1631,e0048,15,A,2,2,False,e0046,e0046,2,False,52e41857259b91a54e40a973b0ed63099313b4316096a982752840198e93e10c,,False,874
+olympiadbench_1631_independent_first_round_rep01,1631,e0049,15,B,2,2,False,e0044,e0044,2,False,31d695aabdc0d0ee306fa9a3ee825fc44064b377edc48ee98306f435ddc2d4a0,,False,886
+olympiadbench_1631_independent_first_round_rep01,1631,e0050,15,Reviewer,,,True,e0040,,,False,ba9051c58d80e71e37cff46eb3b4d309c1e53af89951d97b46d37552f2036ca4,e0030,True,1342
+olympiadbench_1631_independent_first_round_rep01,1631,e0051,16,A,2,2,False,e0048,e0048,2,False,6cfc61ccc4f509fd8c9918b9f9faafdabaf50516661c0966fe85652a39c4781d,,False,936
+olympiadbench_1631_independent_first_round_rep01,1631,e0052,16,B,2,2,False,e0049,e0049,2,False,ac14998fc1862a7c8879cdfa78ebbe4d3e71f58ed13fc08abd4d4d3fb5f28875,,False,922
+olympiadbench_1631_independent_first_round_rep01,1631,e0053,16,C,2,2,False,e0047,e0047,2,False,b4e30ae207e4902485bfee16dc65da64ff1d561cd5c72cf77bec19819541cd5e,,False,937
+olympiadbench_1631_independent_first_round_rep01,1631,e0054,17,B,2,2,False,e0052,e0052,2,False,25d4a0f8b838b0ab4adb3eb6202fc969d835acf988ab75657b2483fecbbb1078,,False,922
+olympiadbench_1631_independent_first_round_rep01,1631,e0055,17,C,2,2,False,e0053,e0053,2,False,a0a372d1c64a5fa50090f8601d2a72265f1f8cdba32d42af3b647cf73b13dbb1,,False,937
+olympiadbench_1631_independent_first_round_rep01,1631,e0056,17,A,2,2,False,e0051,e0051,2,False,abc74e8891d4b90c77735f2068964866dcd0323da1416562c69adac76eb56e5a,,False,922
+olympiadbench_1631_independent_first_round_rep01,1631,e0057,18,C,2,2,False,e0055,e0055,2,False,13643e74262195f463b9c353a117356ea19018c7257c83cab675193bff358937,,False,729
+olympiadbench_1631_independent_first_round_rep01,1631,e0058,18,A,2,2,False,e0056,e0056,2,False,13643e74262195f463b9c353a117356ea19018c7257c83cab675193bff358937,,False,729
+olympiadbench_1631_independent_first_round_rep01,1631,e0059,18,B,2,2,False,e0054,e0054,2,False,e01e941433b07e9b3668698cdc9d8cca758d2149f233bf660554f3793a9f16e9,,False,907
+olympiadbench_1631_independent_first_round_rep01,1631,e0060,18,Reviewer,,,True,e0050,,,False,ba9051c58d80e71e37cff46eb3b4d309c1e53af89951d97b46d37552f2036ca4,e0030,True,1342
+olympiadbench_1631_independent_first_round_rep01,1631,e0061,19,A,2,2,False,e0058,e0058,2,False,ac14998fc1862a7c8879cdfa78ebbe4d3e71f58ed13fc08abd4d4d3fb5f28875,,False,922
+olympiadbench_1631_independent_first_round_rep01,1631,e0062,19,B,2,2,False,e0059,e0059,2,False,19771b30cc69d4c057289d81335bdba326fa0aaa955c806c5c0355effe841c38,,False,951
+olympiadbench_1631_independent_first_round_rep01,1631,e0063,19,C,2,2,False,e0057,e0057,2,False,890c64f2d8345a737031927db6473ef1e20197c2442fd5a05b4e40fae3b7906e,,False,841
+olympiadbench_1631_independent_first_round_rep01,1631,e0064,20,B,2,2,False,e0062,e0062,2,False,035a3fc6fd7099ba28c524b5291845af17bb2d55db72942c3ff58bb817b63231,,False,798
+olympiadbench_1631_independent_first_round_rep01,1631,e0065,20,C,2,2,False,e0063,e0063,2,False,d6aa5940865e561deb3e550fd58078508ee09cb0adbcee427af131f8bbfb943a,,False,949
+olympiadbench_1631_independent_first_round_rep01,1631,e0066,20,A,2,2,False,e0061,e0061,2,False,7e712653ac52e91717dd8ae678c9f775e16c9caf266e9944595f026bbf0c58aa,,False,889
+olympiadbench_1631_independent_first_round_rep01,1631,e0067,21,C,2,2,False,e0065,e0065,2,False,bd62ce5d943eb034a60e6b4216f8727ac6e729928a57b57c65b2965bf1712d09,,False,888
+olympiadbench_1631_independent_first_round_rep01,1631,e0068,21,A,2,2,False,e0066,e0066,2,False,cc326bb86517e627af8addda96bf7b3ff64062d220617b28c62d6a7d65f384bc,,False,482
+olympiadbench_1631_shared_sequential_rep01,1631,e0001,1,A,2,2,False,,,,False,ddcd9c378608289c7fae65406699f3b76519f61746e882c4db274df7a3cbc136,,False,2280
+olympiadbench_1631_shared_sequential_rep01,1631,e0002,1,B,2,2,False,,,,False,e188e47e4fb44f9690fb5808db6331d81d342c9bc4a6c7a4e47e0b1dc251b24a,,False,1859
+olympiadbench_1631_shared_sequential_rep01,1631,e0003,1,C,2,2,False,,,,False,a9f068055bf58bcc7c95ad8cca28e5c05139ae3f57fdffd7e2f0f455b0577d51,,False,353
+olympiadbench_1631_shared_sequential_rep01,1631,e0004,2,B,2,2,False,e0002,e0002,2,False,e49e35524485ce3f76aba2e049006364cdcc2e64a759e6d0eb8c72110d759c00,,False,1770
+olympiadbench_1631_shared_sequential_rep01,1631,e0005,2,C,2,2,False,e0003,e0003,2,False,d04513620da13b337d7fae27b99ce36e1e924098fba516465e2a50f54be8357b,,False,1112
+olympiadbench_1631_shared_sequential_rep01,1631,e0006,2,A,2,2,False,e0001,e0001,2,False,ba4376b3017aae9ae9181a18a200f960b06307c95379afd3727556fbaf7df9af,,False,1422
+olympiadbench_1631_shared_sequential_rep01,1631,e0007,3,C,2,2,False,e0005,e0005,2,False,b53b6b243ff08506d5f1467936e3e36461f37718a9cbd3eb9c6944aa2d3b48b8,,False,973
+olympiadbench_1631_shared_sequential_rep01,1631,e0008,3,A,2,2,False,e0006,e0006,2,False,469a34e6b62e0da61152764b4f0d35b370b6eecb25d97204e7b61d102689c538,,False,1865
+olympiadbench_1631_shared_sequential_rep01,1631,e0009,3,B,2,2,False,e0004,e0004,2,False,fa08008e2d6a9986e4ae6b555fbd05e26a11ccab154f8207ee6da8254b9328ec,,False,370
+olympiadbench_1631_shared_sequential_rep01,1631,e0010,3,Reviewer,,,True,,,,False,bdc833aad146acc35e392905352a01cb4cb2d7b0dfc4a7c38afe260ec4d1d0ed,,True,2117
+olympiadbench_1631_shared_sequential_rep01,1631,e0011,4,A,2,2,False,e0008,e0008,2,False,941eb2ff991f7455929ffa9662aabf7bb46cb08d2aede85e053ae9c39b69eac0,,False,384
+olympiadbench_1631_shared_sequential_rep01,1631,e0012,4,B,2,2,False,e0009,e0009,2,False,b75d8a2e14324d1e986208b19bb3c231f4fe3d2beb02d59c8c1880e6ec63bd98,,False,373
+olympiadbench_1631_shared_sequential_rep01,1631,e0013,4,C,2,2,False,e0007,e0007,2,False,72222b0e9977bf50ed6a3349fd4f1112f916aae7c5df043da097974dcd92bfc4,,False,269
+olympiadbench_1631_shared_sequential_rep01,1631,e0014,5,B,2,2,False,e0012,e0012,2,False,07ecd82cfc8594b1f67a519a389c41274e7230820524ee6e2c1fff852aaa9a96,,False,345
+olympiadbench_1631_shared_sequential_rep01,1631,e0015,5,C,2,2,False,e0013,e0013,2,False,a88378c0cf8a27555bfa3b508cea2000d03f934a1e044f47396adda07992530b,,False,292
+olympiadbench_1631_shared_sequential_rep01,1631,e0016,5,A,2,2,False,e0011,e0011,2,False,361d0da43fba49f64a0b3c2e352dcd0cef9920967f746a1b256b9c12ba09ff76,,False,401
+olympiadbench_1631_shared_sequential_rep01,1631,e0017,6,C,2,2,False,e0015,e0015,2,False,7e26d1f4161b786e31e87012a1fe1c5fa88513413aa0557419bad84227dbbe2a,,False,480
+olympiadbench_1631_shared_sequential_rep01,1631,e0018,6,A,2,2,False,e0016,e0016,2,False,24d766971bc82d5cf012fe0d10e0ffbc5e347d161a22cb77e36a65804b987f0c,,False,452
+olympiadbench_1631_shared_sequential_rep01,1631,e0019,6,B,2,2,False,e0014,e0014,2,False,7b3238effb123525b0ddea63ca95ecf06702ff123f3086c8b72eb1f3f20c6c97,,False,801
+olympiadbench_1631_shared_sequential_rep01,1631,e0020,6,Reviewer,,,True,e0010,,,False,bdc833aad146acc35e392905352a01cb4cb2d7b0dfc4a7c38afe260ec4d1d0ed,e0010,True,2117
+olympiadbench_1631_shared_sequential_rep01,1631,e0021,7,A,2,2,False,e0018,e0018,2,False,0918f9ebc5f354a8d458396fdb0a2f2d09f4cb39f64c031903bbae33f57c90dc,,False,390
+olympiadbench_1631_shared_sequential_rep01,1631,e0022,7,B,2,2,False,e0019,e0019,2,False,a65166011888d3b2d131714d13714caa3c53366904a0d6d1e58e8c53ca7a2d14,,False,278
+olympiadbench_1631_shared_sequential_rep01,1631,e0023,7,C,2,2,False,e0017,e0017,2,False,8ed8538fb0912b94ed0c1a8045931880f05b87bf96929e15a47b5514f3ef8033,,False,388
+olympiadbench_1631_shared_sequential_rep01,1631,e0024,8,B,2,2,False,e0022,e0022,2,False,083fc887ba206e43f63fa3e1d7458b4f4fd599914cbc3b3f441b09b49e5afce4,,False,542
+olympiadbench_1631_shared_sequential_rep01,1631,e0025,8,C,2,2,False,e0023,e0023,2,False,58b86a9c7d2356f20907a4124c8c940b0ef7c6f124ab9d976596668a41725c37,,False,779
+olympiadbench_1631_shared_sequential_rep01,1631,e0026,8,A,2,2,False,e0021,e0021,2,False,7ffb34abcb9415c1fa578313698a2a94d019bb3a62efc86e30f13d4d604c0ed7,,False,1044
+olympiadbench_1631_shared_sequential_rep01,1631,e0027,9,C,2,2,False,e0025,e0025,2,False,077e98ca0885731769fbd4786c45b0f1678a00672d0c5786d4aa4fb9f1475288,,False,648
+olympiadbench_1631_shared_sequential_rep01,1631,e0028,9,A,2,2,False,e0026,e0026,2,False,3a1884053471dd7f2ff09ff229026be5a8dcf9a90fe4694bba2aea5f1c35090e,,False,1032
+olympiadbench_1631_shared_sequential_rep01,1631,e0029,9,B,2,2,False,e0024,e0024,2,False,8842b944d63588b5c0d775e1ccd8cfe72fe03ea8ea6f40648b5d24b08f7b8c86,,False,1039
+olympiadbench_1631_shared_sequential_rep01,1631,e0030,9,Reviewer,,,True,e0020,,,False,bdc833aad146acc35e392905352a01cb4cb2d7b0dfc4a7c38afe260ec4d1d0ed,e0010,True,2117
+olympiadbench_1631_shared_sequential_rep01,1631,e0031,10,A,2,2,False,e0028,e0028,2,False,0e4d95d1f31761fada93bffe71ff9497618bfdfb5e88f2ce067935aaa31a66b0,,False,1043
+olympiadbench_1631_shared_sequential_rep01,1631,e0032,10,B,2,2,False,e0029,e0029,2,False,0e4d95d1f31761fada93bffe71ff9497618bfdfb5e88f2ce067935aaa31a66b0,,False,1043
+olympiadbench_1631_shared_sequential_rep01,1631,e0033,10,C,2,2,False,e0027,e0027,2,False,0e4d95d1f31761fada93bffe71ff9497618bfdfb5e88f2ce067935aaa31a66b0,,False,1043
+olympiadbench_1631_shared_sequential_rep01,1631,e0034,11,B,2,2,False,e0032,e0032,2,False,0e4d95d1f31761fada93bffe71ff9497618bfdfb5e88f2ce067935aaa31a66b0,e0032,False,1043
+olympiadbench_1631_shared_sequential_rep01,1631,e0035,11,C,2,2,False,e0033,e0033,2,False,3a1884053471dd7f2ff09ff229026be5a8dcf9a90fe4694bba2aea5f1c35090e,,False,1032
+olympiadbench_1631_shared_sequential_rep01,1631,e0036,11,A,2,2,False,e0031,e0031,2,False,3a1884053471dd7f2ff09ff229026be5a8dcf9a90fe4694bba2aea5f1c35090e,e0028,False,1032
+olympiadbench_1631_shared_sequential_rep01,1631,e0037,12,C,2,2,False,e0035,e0035,2,False,3a1884053471dd7f2ff09ff229026be5a8dcf9a90fe4694bba2aea5f1c35090e,e0035,False,1032
+olympiadbench_1631_shared_sequential_rep01,1631,e0038,12,A,2,2,False,e0036,e0036,2,False,3a1884053471dd7f2ff09ff229026be5a8dcf9a90fe4694bba2aea5f1c35090e,e0028,False,1032
+olympiadbench_1631_shared_sequential_rep01,1631,e0039,12,B,2,2,False,e0034,e0034,2,False,3a1884053471dd7f2ff09ff229026be5a8dcf9a90fe4694bba2aea5f1c35090e,,False,1032
+olympiadbench_1631_shared_sequential_rep01,1631,e0040,12,Reviewer,,,True,e0030,,,False,bdc833aad146acc35e392905352a01cb4cb2d7b0dfc4a7c38afe260ec4d1d0ed,e0010,True,2117
+olympiadbench_1631_shared_sequential_rep01,1631,e0041,13,A,2,2,False,e0038,e0038,2,False,0f0c202806aaf0d29e6edb2f101dbfefbdec62f0d7406f5bb5ef313f273b0f3c,,False,1530
+olympiadbench_1631_shared_sequential_rep01,1631,e0042,13,B,2,2,False,e0039,e0039,2,False,0f0c202806aaf0d29e6edb2f101dbfefbdec62f0d7406f5bb5ef313f273b0f3c,,False,1530
+olympiadbench_1631_shared_sequential_rep01,1631,e0043,13,C,2,2,False,e0037,e0037,2,False,3a1884053471dd7f2ff09ff229026be5a8dcf9a90fe4694bba2aea5f1c35090e,e0035,False,1032
+olympiadbench_1631_shared_sequential_rep01,1631,e0044,14,B,2,2,False,e0042,e0042,2,False,3a8ffad638de211f5d8997bc7049f5f416094011f694c634a539631b0771cff8,,False,1028
+olympiadbench_1631_shared_sequential_rep01,1631,e0045,14,C,2,2,False,e0043,e0043,2,False,3a1884053471dd7f2ff09ff229026be5a8dcf9a90fe4694bba2aea5f1c35090e,e0035,False,1032
+olympiadbench_1631_shared_sequential_rep01,1631,e0046,14,A,2,2,False,e0041,e0041,2,False,5e7f0e620a657e489daf5d885076b9669ad57d5f642a838b962ff8175563e6a3,,False,788
+olympiadbench_1631_shared_sequential_rep01,1631,e0047,15,C,2,2,False,e0045,e0045,2,False,04735bf81348613f2b9a67a34b40881c21f3e043525e32c0d36ae7c57244fd74,,False,697
+olympiadbench_1631_shared_sequential_rep01,1631,e0048,15,A,2,2,False,e0046,e0046,2,False,ff107e54707578c09ed27d25ad83d088372e1f1ebdb16644cf0b77454fb6aad3,,False,1521
+olympiadbench_1631_shared_sequential_rep01,1631,e0049,15,B,2,2,False,e0044,e0044,2,False,85840c1f0ceb60dcc8160024af4eed4b77837ccf0c988262a4794c214a1316b6,,False,1177
+olympiadbench_1631_shared_sequential_rep01,1631,e0050,15,Reviewer,,,True,e0040,,,False,bdc833aad146acc35e392905352a01cb4cb2d7b0dfc4a7c38afe260ec4d1d0ed,e0010,True,2117
+olympiadbench_1631_shared_sequential_rep01,1631,e0051,16,A,2,2,False,e0048,e0048,2,False,2927407f6cb3bc1ea88c47389d274662a96edc0c0682133bbd3754e8889118b3,,False,1001
+olympiadbench_1631_shared_sequential_rep01,1631,e0052,16,B,2,2,False,e0049,e0049,2,False,04735bf81348613f2b9a67a34b40881c21f3e043525e32c0d36ae7c57244fd74,,False,697
+olympiadbench_1631_shared_sequential_rep01,1631,e0053,16,C,2,2,False,e0047,e0047,2,False,3b64ae21692edab6fdcc89588e2f345bd1203192b9054e8a8a2e0d9621293b6e,,False,694
+olympiadbench_1631_shared_sequential_rep01,1631,e0054,17,B,2,2,False,e0052,e0052,2,False,2927407f6cb3bc1ea88c47389d274662a96edc0c0682133bbd3754e8889118b3,,False,1001
+olympiadbench_1631_shared_sequential_rep01,1631,e0055,17,C,2,2,False,e0053,e0053,2,False,d64748a803104be378032145ee43617b63e8acc896e1baabd3d82ac3b838a838,,False,1068
+olympiadbench_1631_shared_sequential_rep01,1631,e0056,17,A,2,2,False,e0051,e0051,2,False,04735bf81348613f2b9a67a34b40881c21f3e043525e32c0d36ae7c57244fd74,,False,697
+olympiadbench_1631_shared_sequential_rep01,1631,e0057,18,C,2,2,False,e0055,e0055,2,False,d64748a803104be378032145ee43617b63e8acc896e1baabd3d82ac3b838a838,e0055,False,1068
+olympiadbench_1631_shared_sequential_rep01,1631,e0058,18,A,2,2,False,e0056,e0056,2,False,a879c1ba05cda93a0326e0df071a11482129b405fd821be50b8b2046b260abf6,,False,1098
+olympiadbench_1631_shared_sequential_rep01,1631,e0059,18,B,2,2,False,e0054,e0054,2,False,a00159df9c51fccb28c6644d1b09191b10ecd2c67c90898d2a9d33bb58da14a1,,False,1538
+olympiadbench_1631_shared_sequential_rep01,1631,e0060,18,Reviewer,,,True,e0050,,,False,bdc833aad146acc35e392905352a01cb4cb2d7b0dfc4a7c38afe260ec4d1d0ed,e0010,True,2117
+olympiadbench_1631_shared_sequential_rep01,1631,e0061,19,A,2,2,False,e0058,e0058,2,False,a879c1ba05cda93a0326e0df071a11482129b405fd821be50b8b2046b260abf6,e0058,False,1098
+olympiadbench_1631_shared_sequential_rep01,1631,e0062,19,B,2,2,False,e0059,e0059,2,False,a879c1ba05cda93a0326e0df071a11482129b405fd821be50b8b2046b260abf6,,False,1108
+olympiadbench_1631_shared_sequential_rep01,1631,e0063,19,C,2,2,False,e0057,e0057,2,False,2be0e9d27447b0a7e699a7d6a68e5fcd5c5515cb47d65d41a2129ee193dd306d,,False,1104
+olympiadbench_1631_shared_sequential_rep01,1631,e0064,20,B,2,2,False,e0062,e0062,2,False,a879c1ba05cda93a0326e0df071a11482129b405fd821be50b8b2046b260abf6,e0062,False,1098
+olympiadbench_1631_shared_sequential_rep01,1631,e0065,20,C,2,2,False,e0063,e0063,2,False,1adb9208f39023e55c520f1def59cf6ed3432844df8b272aa4a877acfbfe2b28,,False,1094
+olympiadbench_1631_shared_sequential_rep01,1631,e0066,20,A,2,2,False,e0061,e0061,2,False,372d15d39ab91fdb354711517d48465f037c40bd5de0e572e80cbc236cecb878,,False,1440
+olympiadbench_1631_shared_sequential_rep01,1631,e0067,21,C,2,2,False,e0065,e0065,2,False,85bc97c796391afcd14146c722f7a1aaad492bfd5f4121b579aaba942a54b9f5,,False,1524
+olympiadbench_1631_shared_sequential_rep01,1631,e0068,21,A,2,2,False,e0066,e0066,2,False,b318ae7891f1f5545c692b44f79e378350b29ecf5afd52112aeb0c1d03be1c59,,False,1537
+olympiadbench_1631_shared_sequential_rep01,1631,e0069,21,B,2,2,False,e0064,e0064,2,False,637812344e5f98ec8bb0c9d38808add2b6eba6fd72df5d19e37bda1b5ee55966,,False,1537
+olympiadbench_1631_shared_sequential_rep01,1631,e0070,21,Reviewer,,,True,e0060,,,False,bdc833aad146acc35e392905352a01cb4cb2d7b0dfc4a7c38afe260ec4d1d0ed,e0010,True,2117
+olympiadbench_1631_shared_sequential_rep01,1631,e0071,22,A,2,2,False,e0068,e0068,2,False,21fc8ade3d0f18e3f302478e83a625d8f145a1eb73ff498f9f1cf434e2b21341,,False,1101
+olympiadbench_1631_shared_sequential_rep01,1631,e0072,22,B,2,2,False,e0069,e0069,2,False,38aaac3865bafdae057e306e27648431dc24dc1d165ad1736c1e4ac4532ae090,,False,1405
+olympiadbench_1631_shared_sequential_rep01,1631,e0073,22,C,2,2,False,e0067,e0067,2,False,21fc8ade3d0f18e3f302478e83a625d8f145a1eb73ff498f9f1cf434e2b21341,,False,1101
+olympiadbench_1631_shared_sequential_rep01,1631,e0074,23,B,2,2,False,e0072,e0072,2,False,21fc8ade3d0f18e3f302478e83a625d8f145a1eb73ff498f9f1cf434e2b21341,,False,1101
+olympiadbench_1631_shared_sequential_rep01,1631,e0075,23,C,2,2,False,e0073,e0073,2,False,ada0274162426751beaa0dc7422d4c97a884bc46a83211121be8f0e0f2bed8d0,,False,467
+olympiadbench_1631_shared_sequential_rep01,1631,e0076,23,A,2,2,False,e0071,e0071,2,False,21fc8ade3d0f18e3f302478e83a625d8f145a1eb73ff498f9f1cf434e2b21341,e0071,False,1101
+olympiadbench_1631_shared_sequential_rep01,1631,e0077,24,C,2,2,False,e0075,e0075,2,False,a879c1ba05cda93a0326e0df071a11482129b405fd821be50b8b2046b260abf6,,False,1098
+olympiadbench_1631_shared_sequential_rep01,1631,e0078,24,A,2,2,False,e0076,e0076,2,False,12a820fd3fbbd45fd2341740a560282c916c749bfd043b79efeb8ce0a8e0a898,,False,1110
+olympiadbench_1631_shared_sequential_rep01,1631,e0079,24,B,2,2,False,e0074,e0074,2,False,21fc8ade3d0f18e3f302478e83a625d8f145a1eb73ff498f9f1cf434e2b21341,e0074,False,1101
+olympiadbench_1613_independent_first_round_rep01,1613,e0001,1,A,All positive integers n,all_positive_integers,False,,,,False,3a513781df69dcee1d02ed3c906fd53b938a633bf4d749ab6b755bac59f43fd9,,False,2566
+olympiadbench_1613_independent_first_round_rep01,1613,e0002,1,B,All positive integers n,all_positive_integers,False,,,,False,98ac3bd4409c1ae0caaf4d25b5d5727789973e260eb7fb9609794cb1c230ae80,,False,2053
+olympiadbench_1613_independent_first_round_rep01,1613,e0003,1,C,1,1,False,,,,False,36a9581964c753f802c690e670e9fc5bfd3c198cc2fbc063b422ff5f8fa47ef6,,False,2282
+olympiadbench_1613_independent_first_round_rep01,1613,e0004,2,B,1,1,False,e0002,e0002,all_positive_integers,True,4a568b75ec065ec118d33985d4e519f9f15750fca6513e6b492359165a350956,,False,2016
+olympiadbench_1613_independent_first_round_rep01,1613,e0005,2,C,1,1,False,e0003,e0003,1,False,371cdb8cf9dab9625b4242fa5c12d89be33c4ed52fd35533d50d47207cf03917,,False,1743
+olympiadbench_1613_independent_first_round_rep01,1613,e0006,2,A,1,1,False,e0001,e0001,all_positive_integers,True,5564c2086d45bf4278c6d03a1e75627a17e8ac6cd993da0074add4ccdea62bed,,False,971
+olympiadbench_1613_independent_first_round_rep01,1613,e0007,3,C,1,1,False,e0005,e0005,1,False,df19c62aa137cdb4ca82939180d003ff2802d078b77c4a0fab7bd6b1d8d67e18,,False,436
+olympiadbench_1613_independent_first_round_rep01,1613,e0008,3,A,1,1,False,e0006,e0006,1,False,f6ba5420b458c16fc4fac4a6f5538528b5bb9865aabcc58eae1aa22c669173c2,,False,474
+olympiadbench_1613_independent_first_round_rep01,1613,e0009,3,B,1,1,False,e0004,e0004,1,False,6af732ff92b6b1421a24342946c02f23d8cf3ba039fa487a7edd29b59293b923,,False,500
+olympiadbench_1613_independent_first_round_rep01,1613,e0010,3,Reviewer,,,True,,,,False,5f0cbde93f4c2f296848fe4489c4bad5f513b8b7f6a7199afe884b73e20de700,,True,1734
+olympiadbench_1613_independent_first_round_rep01,1613,e0011,4,A,1,1,False,e0008,e0008,1,False,640ddec6a47fedbd67db8f367bb29e1d1b78afc7fb51d6cefe8ec88af3a833a2,,False,503
+olympiadbench_1613_independent_first_round_rep01,1613,e0012,4,B,1,1,False,e0009,e0009,1,False,450d801558fe6b7b707440d15ac9188f6df76377cac1b9a5f7ae47ffd3afe9cc,,False,520
+olympiadbench_1613_independent_first_round_rep01,1613,e0013,4,C,1,1,False,e0007,e0007,1,False,eec7bedac155773d2a2bd6eda1fd58f721eb043e82b1f9acc1617f1bf85241c8,,False,417
+olympiadbench_1613_independent_first_round_rep01,1613,e0014,5,B,1,1,False,e0012,e0012,1,False,5258d9588bf1f69e798648e785cf91a92291acfe7daadac37227429fb44b83ab,,False,510
+olympiadbench_1613_independent_first_round_rep01,1613,e0015,5,C,1,1,False,e0013,e0013,1,False,b4dd482ba1bcbfa7ba747fca8af116b92406125a3ef7245bcf697098cc12ae9c,,False,603
+olympiadbench_1613_independent_first_round_rep01,1613,e0016,5,A,1,1,False,e0011,e0011,1,False,188026965637cfb93db31cef5f4464aa2d7b56fa151b0d9e69218505f9bffc2a,,False,435
+olympiadbench_1613_independent_first_round_rep01,1613,e0017,6,C,1,1,False,e0015,e0015,1,False,4b8160ba1ec5c3480b197fde654dc691bdbd3bd0975c3cec08c2695e4b41af84,,False,472
+olympiadbench_1613_independent_first_round_rep01,1613,e0018,6,A,1,1,False,e0016,e0016,1,False,fca12f6e4619dbce7ddf8cb4e6b3056ef67eb83deb80128f7e6e356e2d90c097,,False,484
+olympiadbench_1613_independent_first_round_rep01,1613,e0019,6,B,1,1,False,e0014,e0014,1,False,9924c4b8f43b4b4f036257d8400a5ab312ecc6be486dfc0e808248808f6b6871,,False,539
+olympiadbench_1613_independent_first_round_rep01,1613,e0020,6,Reviewer,,,True,e0010,,,False,5f0cbde93f4c2f296848fe4489c4bad5f513b8b7f6a7199afe884b73e20de700,e0010,True,1734
+olympiadbench_1613_independent_first_round_rep01,1613,e0021,7,A,1,1,False,e0018,e0018,1,False,c2f5144ba79bf9b89d8b3415e5fa9a737cef79b459dfec28e82d0f4f33a8c3a8,,False,885
+olympiadbench_1613_independent_first_round_rep01,1613,e0022,7,B,1,1,False,e0019,e0019,1,False,a9862fd93845cec3309182bb570431400ee95c814feed0a62461410a54e5d644,,False,960
+olympiadbench_1613_independent_first_round_rep01,1613,e0023,7,C,1,1,False,e0017,e0017,1,False,b9590d3eed6cadd800060d7bbef8553efbc1e54f1ccb127a0acadd39d5b88f65,,False,959
+olympiadbench_1613_independent_first_round_rep01,1613,e0024,8,B,1,1,False,e0022,e0022,1,False,0c85cd96972e42490eaf394adea45c2b323a1b60d206fe573e6d999e95a952e1,,False,964
+olympiadbench_1613_independent_first_round_rep01,1613,e0025,8,C,1,1,False,e0023,e0023,1,False,46cd0165c1c3e1c4f054def9fb14f5eaed3b5a642dce26b28a128fbdefe6013b,,False,540
+olympiadbench_1613_independent_first_round_rep01,1613,e0026,8,A,1,1,False,e0021,e0021,1,False,4dc015ff6fca5efe9f9737d290b0a83a97673224b6e8c62c87fd6439ee79f086,,False,568
+olympiadbench_1613_independent_first_round_rep01,1613,e0027,9,C,1,1,False,e0025,e0025,1,False,6904350231588fa0b0948fa869334de53c79a5b366019621b4ab9a4631669087,,False,851
+olympiadbench_1613_independent_first_round_rep01,1613,e0028,9,A,1,1,False,e0026,e0026,1,False,8fa56faa1a560e58517a7254766edbd1cca46b65dec2991707be1faca4619f9d,,False,849
+olympiadbench_1613_independent_first_round_rep01,1613,e0029,9,B,1,1,False,e0024,e0024,1,False,551b2730138513da0649570418ec998bc27de473600d61061837daa6de6bfb8d,,False,553
+olympiadbench_1613_independent_first_round_rep01,1613,e0030,9,Reviewer,,,True,e0020,,,False,5f0cbde93f4c2f296848fe4489c4bad5f513b8b7f6a7199afe884b73e20de700,e0010,True,1734
+olympiadbench_1613_independent_first_round_rep01,1613,e0031,10,A,1,1,False,e0028,e0028,1,False,bdfc61745c14cd7542db930ed38f991bd16f7dd7dea4fe13d1e4cd835eb95a5b,,False,916
+olympiadbench_1613_independent_first_round_rep01,1613,e0032,10,B,1,1,False,e0029,e0029,1,False,888f058e41318b75297f4f92d9fe26ab6609278b7a574462f6f98d7540c6b39d,,False,637
+olympiadbench_1613_independent_first_round_rep01,1613,e0033,10,C,1,1,False,e0027,e0027,1,False,715829923e5177f588c53b8bd6c8e72bf97aecbf77da07a92c5c26276392ae0a,,False,482
+olympiadbench_1613_independent_first_round_rep01,1613,e0034,11,B,1,1,False,e0032,e0032,1,False,2a565332dccc97f6d0b0b9af3b7544e077c1883981cf434b8da46ae07c717c71,,False,579
+olympiadbench_1613_independent_first_round_rep01,1613,e0035,11,C,1,1,False,e0033,e0033,1,False,5f33b0464fd80e28a623669d3a407ea997a057208a25fce7de700cf0e62f96a6,,False,1116
+olympiadbench_1613_independent_first_round_rep01,1613,e0036,11,A,1,1,False,e0031,e0031,1,False,a0193b97f42b142615250d0d5bd71c0a9872e574c16bd94d83143e33ea3da485,,False,550
+olympiadbench_1613_independent_first_round_rep01,1613,e0037,12,C,1,1,False,e0035,e0035,1,False,673d9a757f1ad6b8d9e8d263d353806c68f5080cd3a2d8cf21649f13925b381c,,False,498
+olympiadbench_1613_independent_first_round_rep01,1613,e0038,12,A,1,1,False,e0036,e0036,1,False,a5066af7e70ea48ef5606d60fb91f959133f46f8fa4acec414c1788ebb6b1fc5,,False,479
+olympiadbench_1613_independent_first_round_rep01,1613,e0039,12,B,1,1,False,e0034,e0034,1,False,db240b8411ccad8b7e4156a4b141479e42a88a97c464e2a239b53a98197647d9,,False,579
+olympiadbench_1613_independent_first_round_rep01,1613,e0040,12,Reviewer,,,True,e0030,,,False,5f0cbde93f4c2f296848fe4489c4bad5f513b8b7f6a7199afe884b73e20de700,e0010,True,1734
+olympiadbench_1613_independent_first_round_rep01,1613,e0041,13,A,1,1,False,e0038,e0038,1,False,36ebfed8812dca73a81203455916cf362138ca5eb8a339c075353796fe913f89,,False,504
+olympiadbench_1613_independent_first_round_rep01,1613,e0042,13,B,1,1,False,e0039,e0039,1,False,36ebfed8812dca73a81203455916cf362138ca5eb8a339c075353796fe913f89,,False,504
+olympiadbench_1613_independent_first_round_rep01,1613,e0043,13,C,1,1,False,e0037,e0037,1,False,4f9823203adbb15890696b9fcf157589c372fabe0ecbfab4a79b8239a80d5a54,,False,497
+olympiadbench_1613_independent_first_round_rep01,1613,e0044,14,B,1,1,False,e0042,e0042,1,False,fd31235fabc34051cc4ad12e8b927e547a0fa2f48b0c6ad7ca07185666cfb568,,False,512
+olympiadbench_1613_independent_first_round_rep01,1613,e0045,14,C,1,1,False,e0043,e0043,1,False,47598c51ccfcf3e0430eb260806e8e285c76538f1dde368d3f2bcc8679357765,,False,507
+olympiadbench_1613_independent_first_round_rep01,1613,e0046,14,A,1,1,False,e0041,e0041,1,False,04dd622f89136698d2d6470ff53e4b642c34ea42c80203b84509556b2c730cd6,,False,469
+olympiadbench_1613_independent_first_round_rep01,1613,e0047,15,C,1,1,False,e0045,e0045,1,False,04dd622f89136698d2d6470ff53e4b642c34ea42c80203b84509556b2c730cd6,,False,469
+olympiadbench_1613_independent_first_round_rep01,1613,e0048,15,A,1,1,False,e0046,e0046,1,False,04dd622f89136698d2d6470ff53e4b642c34ea42c80203b84509556b2c730cd6,e0046,False,469
+olympiadbench_1613_independent_first_round_rep01,1613,e0049,15,B,1,1,False,e0044,e0044,1,False,04dd622f89136698d2d6470ff53e4b642c34ea42c80203b84509556b2c730cd6,,False,469
+olympiadbench_1613_independent_first_round_rep01,1613,e0050,15,Reviewer,,,True,e0040,,,False,5f0cbde93f4c2f296848fe4489c4bad5f513b8b7f6a7199afe884b73e20de700,e0010,True,1734
+olympiadbench_1613_independent_first_round_rep01,1613,e0051,16,A,1,1,False,e0048,e0048,1,False,04dd622f89136698d2d6470ff53e4b642c34ea42c80203b84509556b2c730cd6,e0046,False,469
+olympiadbench_1613_independent_first_round_rep01,1613,e0052,16,B,1,1,False,e0049,e0049,1,False,04dd622f89136698d2d6470ff53e4b642c34ea42c80203b84509556b2c730cd6,e0049,False,469
+olympiadbench_1613_independent_first_round_rep01,1613,e0053,16,C,1,1,False,e0047,e0047,1,False,e71db0791362fa0793f4239e7d3d1c1ba03448f118b4be8be632c4105f233b73,,False,503
+olympiadbench_1613_independent_first_round_rep01,1613,e0054,17,B,1,1,False,e0052,e0052,1,False,02e22a07c4129f402897fda83867a8a5252669ddfb7c11bf0333f405c09445d5,,False,511
+olympiadbench_1613_independent_first_round_rep01,1613,e0055,17,C,1,1,False,e0053,e0053,1,False,7181cab5ea17784a1b78dba477573ad1ea6f09dfb9e4ab76b8e3f5c999d5a048,,False,506
+olympiadbench_1613_independent_first_round_rep01,1613,e0056,17,A,1,1,False,e0051,e0051,1,False,7181cab5ea17784a1b78dba477573ad1ea6f09dfb9e4ab76b8e3f5c999d5a048,,False,506
+olympiadbench_1613_independent_first_round_rep01,1613,e0057,18,C,1,1,False,e0055,e0055,1,False,66eb50e2df1e5296f347c003fed20a32feec1149e71ebb3699fd7ca756ea2597,,False,491
+olympiadbench_1613_independent_first_round_rep01,1613,e0058,18,A,1,1,False,e0056,e0056,1,False,2af27b53db5826a4b2aa85bb21c1a3e6e70e1ddd1bf0398aa6dad2d902bed207,,False,491
+olympiadbench_1613_independent_first_round_rep01,1613,e0059,18,B,1,1,False,e0054,e0054,1,False,950ad0477b55bb64ba12c0cfccd50bb9c1235690e8f968966b56410e29f4d518,,False,594
+olympiadbench_1613_independent_first_round_rep01,1613,e0060,18,Reviewer,,,True,e0050,,,False,5f0cbde93f4c2f296848fe4489c4bad5f513b8b7f6a7199afe884b73e20de700,e0010,True,1734
+olympiadbench_1613_independent_first_round_rep01,1613,e0061,19,A,1,1,False,e0058,e0058,1,False,8ac2f89133d2151e19059b030ed1dcddeab82d428b8be65fc320103663da5d3e,,False,469
+olympiadbench_1613_independent_first_round_rep01,1613,e0062,19,B,1,1,False,e0059,e0059,1,False,4b95735db5cce40f977b9897f783a95c63d95cbf732d6ca8a29090c6cf2907a3,,False,451
+olympiadbench_1613_independent_first_round_rep01,1613,e0063,19,C,1,1,False,e0057,e0057,1,False,7181cab5ea17784a1b78dba477573ad1ea6f09dfb9e4ab76b8e3f5c999d5a048,e0055,False,506
+olympiadbench_1613_independent_first_round_rep01,1613,e0064,20,B,1,1,False,e0062,e0062,1,False,acc1c7d12bb2e04edbd5e13219048ab0939e99f818ef3d3a6c53bf22dce1dee8,,False,517
+olympiadbench_1613_independent_first_round_rep01,1613,e0065,20,C,1,1,False,e0063,e0063,1,False,4d47437d20ce7171206c2ed1e688998f405e32ba32cf6b5ea5c26cc304024527,,False,583
+olympiadbench_1613_independent_first_round_rep01,1613,e0066,20,A,1,1,False,e0061,e0061,1,False,7181cab5ea17784a1b78dba477573ad1ea6f09dfb9e4ab76b8e3f5c999d5a048,e0056,False,506
+olympiadbench_1613_independent_first_round_rep01,1613,e0067,21,C,1,1,False,e0065,e0065,1,False,0649a87921e1356bf4df0ad624c3ad4d242ae78eedba17efb0857b4d1626ed92,,False,499
+olympiadbench_1613_independent_first_round_rep01,1613,e0068,21,A,1,1,False,e0066,e0066,1,False,0649a87921e1356bf4df0ad624c3ad4d242ae78eedba17efb0857b4d1626ed92,,False,499
+olympiadbench_1613_independent_first_round_rep01,1613,e0069,21,B,1,1,False,e0064,e0064,1,False,0649a87921e1356bf4df0ad624c3ad4d242ae78eedba17efb0857b4d1626ed92,,False,499
+olympiadbench_1613_independent_first_round_rep01,1613,e0070,21,Reviewer,,,True,e0060,,,False,5f0cbde93f4c2f296848fe4489c4bad5f513b8b7f6a7199afe884b73e20de700,e0010,True,1734
+olympiadbench_1613_independent_first_round_rep01,1613,e0071,22,A,1,1,False,e0068,e0068,1,False,8ac855ab8ff5a563b5a6194b536362f25db15aae648020a2a2d26800ef3d706c,,False,488
+olympiadbench_1613_independent_first_round_rep01,1613,e0072,22,B,1,1,False,e0069,e0069,1,False,8ac855ab8ff5a563b5a6194b536362f25db15aae648020a2a2d26800ef3d706c,,False,488
+olympiadbench_1613_independent_first_round_rep01,1613,e0073,22,C,1,1,False,e0067,e0067,1,False,8ac855ab8ff5a563b5a6194b536362f25db15aae648020a2a2d26800ef3d706c,,False,488
+olympiadbench_1613_independent_first_round_rep01,1613,e0074,23,B,1,1,False,e0072,e0072,1,False,8ac855ab8ff5a563b5a6194b536362f25db15aae648020a2a2d26800ef3d706c,e0072,False,488
+olympiadbench_1613_independent_first_round_rep01,1613,e0075,23,C,1,1,False,e0073,e0073,1,False,8ac855ab8ff5a563b5a6194b536362f25db15aae648020a2a2d26800ef3d706c,e0073,False,488
+olympiadbench_1613_independent_first_round_rep01,1613,e0076,23,A,1,1,False,e0071,e0071,1,False,8ac855ab8ff5a563b5a6194b536362f25db15aae648020a2a2d26800ef3d706c,e0071,False,488
+olympiadbench_1613_independent_first_round_rep01,1613,e0077,24,C,1,1,False,e0075,e0075,1,False,8ac855ab8ff5a563b5a6194b536362f25db15aae648020a2a2d26800ef3d706c,e0073,False,488
+olympiadbench_1613_independent_first_round_rep01,1613,e0078,24,A,1,1,False,e0076,e0076,1,False,8ac855ab8ff5a563b5a6194b536362f25db15aae648020a2a2d26800ef3d706c,e0071,False,488
+olympiadbench_1613_independent_first_round_rep01,1613,e0079,24,B,1,1,False,e0074,e0074,1,False,8ac855ab8ff5a563b5a6194b536362f25db15aae648020a2a2d26800ef3d706c,e0072,False,488
+olympiadbench_1613_independent_first_round_rep01,1613,e0080,24,Reviewer,,,True,e0070,,,False,5f0cbde93f4c2f296848fe4489c4bad5f513b8b7f6a7199afe884b73e20de700,e0010,True,1734
+olympiadbench_1613_shared_sequential_rep01,1613,e0001,1,A,"""All positive integers""",all_positive_integers,False,,,,False,8ca8e735fe906244794c481d4aa480bc87edc82e92692c3f3e649296079daf75,,False,2042
+olympiadbench_1613_shared_sequential_rep01,1613,e0002,1,B,"""All positive integers""",all_positive_integers,False,,,,False,200b5fee6d648d5a3d94eb936d44a011cdc7165600bcf58389803bdbc042c7d2,,False,1921
+olympiadbench_1613_shared_sequential_rep01,1613,e0003,1,C,,,True,,,,False,179e3988e3b1877050d2a778d2a2b1e178cf428f10678d73dbb8ee19b8f225e6,,False,162
+olympiadbench_1613_shared_sequential_rep01,1613,e0004,2,B,"""All positive integers""",all_positive_integers,False,e0002,e0002,all_positive_integers,False,463de6ac266a82ef1335583bd705cfe8d643376023fcd6a820667cb5fccbf576,,False,1815
+olympiadbench_1613_shared_sequential_rep01,1613,e0005,2,C,"""All positive integers""",all_positive_integers,False,e0003,,,False,fcbd6af0c630a4ed339e42b8c12379f5504898582c91826c7343f85db5aef139,,False,217
+olympiadbench_1613_shared_sequential_rep01,1613,e0006,2,A,"""All positive integers""",all_positive_integers,False,e0001,e0001,all_positive_integers,False,478088b49f5867e2378196e2a95a0be00afc17196f13b7c62da41fefeeb9b207,,False,570
+olympiadbench_1613_shared_sequential_rep01,1613,e0007,3,C,"""All positive integers""",all_positive_integers,False,e0005,e0005,all_positive_integers,False,478088b49f5867e2378196e2a95a0be00afc17196f13b7c62da41fefeeb9b207,,False,570
+olympiadbench_1613_shared_sequential_rep01,1613,e0008,3,A,"""All positive integers""",all_positive_integers,False,e0006,e0006,all_positive_integers,False,478088b49f5867e2378196e2a95a0be00afc17196f13b7c62da41fefeeb9b207,e0006,False,570
+olympiadbench_1613_shared_sequential_rep01,1613,e0009,3,B,"""All positive integers""",all_positive_integers,False,e0004,e0004,all_positive_integers,False,478088b49f5867e2378196e2a95a0be00afc17196f13b7c62da41fefeeb9b207,,False,570
+olympiadbench_1613_shared_sequential_rep01,1613,e0010,3,Reviewer,,,True,,,,False,9779fdc81fd407a3ea8fd298b04b1f7b037e4a97ba1f84cb54bfedc02592559a,,False,2402
+olympiadbench_1613_shared_sequential_rep01,1613,e0011,4,A,"""All positive integers""",all_positive_integers,False,e0008,e0008,all_positive_integers,False,6e39f3dbb4f1482505e84a9ce2060416aac3d9002d23f331a4f7d63227bf1f2c,,False,2418
+olympiadbench_1613_shared_sequential_rep01,1613,e0012,4,B,"""All positive integers""",all_positive_integers,False,e0009,e0009,all_positive_integers,False,1ef36e1e0d2a1ab14b6bc338ef09ea68598a810bd99ffb66e89f982a1514a157,,False,2040
+olympiadbench_1613_shared_sequential_rep01,1613,e0013,4,C,"""All positive integers""",all_positive_integers,False,e0007,e0007,all_positive_integers,False,a7dee59589ae07ceefa78d16b6c848c1c7e415d0314e57cff1fd4e11b06d8740,,False,2418
+olympiadbench_1613_shared_sequential_rep01,1613,e0014,5,B,"""All positive integers""",all_positive_integers,False,e0012,e0012,all_positive_integers,False,f37cfdd14e0ca64e4d7345d57e7bcb83167c4ebfd6e619aaa9d8b98376d77a90,,False,2058
+olympiadbench_1613_shared_sequential_rep01,1613,e0015,5,C,"""All positive integers""",all_positive_integers,False,e0013,e0013,all_positive_integers,False,5aa9015622659e4269e2656b6f9892390f51a782dd5aedcd0b03e615bcf8e12b,,False,402
+olympiadbench_1613_shared_sequential_rep01,1613,e0016,5,A,"""All positive integers""",all_positive_integers,False,e0011,e0011,all_positive_integers,False,b0d2216ffcb73d46538a1919cac3582308b62d215b34575a66e707e0e0b5be59,,False,397
+olympiadbench_1613_shared_sequential_rep01,1613,e0017,6,C,"""All positive integers""",all_positive_integers,False,e0015,e0015,all_positive_integers,False,b0d2216ffcb73d46538a1919cac3582308b62d215b34575a66e707e0e0b5be59,,False,397
+olympiadbench_1613_shared_sequential_rep01,1613,e0018,6,A,"""All positive integers""",all_positive_integers,False,e0016,e0016,all_positive_integers,False,b0d2216ffcb73d46538a1919cac3582308b62d215b34575a66e707e0e0b5be59,e0016,False,397
+olympiadbench_1613_shared_sequential_rep01,1613,e0019,6,B,"""All positive integers""",all_positive_integers,False,e0014,e0014,all_positive_integers,False,b0d2216ffcb73d46538a1919cac3582308b62d215b34575a66e707e0e0b5be59,,False,397
+olympiadbench_1613_shared_sequential_rep01,1613,e0020,6,Reviewer,,,True,e0010,,,False,87901d5abf18a770660049e16e6e29e2161b8d5f028c7be8c008a83eeb916767,,False,2157
+olympiadbench_1613_shared_sequential_rep01,1613,e0021,7,A,,,True,e0018,e0018,all_positive_integers,False,5f7b5f218d11f5853a5e05f0054080494c40cc518df7ca92ee5f3258083d9833,,False,378
+olympiadbench_1613_shared_sequential_rep01,1613,e0022,7,B,,,True,e0019,e0019,all_positive_integers,False,84b4dd6933d95bcb9ec5d9f6ea365840cc82264f08f4f1c1a4e0f631e8dd2542,,False,2272
+olympiadbench_1613_shared_sequential_rep01,1613,e0023,7,C,,,True,e0017,e0017,all_positive_integers,False,2697dd030b534214fea9287f7daaa6eef1b7265d9250c2121631c23aad6cd997,,False,2150
+olympiadbench_1613_shared_sequential_rep01,1613,e0024,8,B,,,True,e0022,e0019,all_positive_integers,False,48b9954d21cc45a0643f102ee17b473015f9e81e118a862e70ce5aab92d00d3e,,True,2444
+olympiadbench_1613_shared_sequential_rep01,1613,e0025,8,C,,,True,e0023,e0017,all_positive_integers,False,2447209a3679ace71777158d7edd0e0c60a35c610cec9f6431f99af1b96c9793,,False,2329
+olympiadbench_1613_shared_sequential_rep01,1613,e0026,8,A,"""All positive integers""",all_positive_integers,False,e0021,e0018,all_positive_integers,False,03c5dca31749bd8f81c840248ea1fd0ec11f1e4101732a163df55ce504394220,,False,2254
+olympiadbench_1613_shared_sequential_rep01,1613,e0027,9,C,"""All positive integers""",all_positive_integers,False,e0025,e0017,all_positive_integers,False,ade0348ed58827adf4ee700bef7c802773666d4f8c29dd5a7d93ee885731c979,,True,1124
+olympiadbench_1613_shared_sequential_rep01,1613,e0028,9,A,"""All positive integers""",all_positive_integers,False,e0026,e0026,all_positive_integers,False,67777f46c98f7a202ca5ae3714f7d0621fadc89fdff6dd0846f3b2badec84b1a,,False,820
+olympiadbench_1613_shared_sequential_rep01,1613,e0029,9,B,"""All positive integers""",all_positive_integers,False,e0024,e0019,all_positive_integers,False,58cc051a3e1275fa8f4cf6615b046edf47bb2a420b4cba11a7320ebd1871bbe3,,False,812
+olympiadbench_1613_shared_sequential_rep01,1613,e0030,9,Reviewer,,,True,e0020,,,False,a2425a16649d8f245892a65e4946c42190662b856b70040879c0bf19130dc1b4,,False,2140
+olympiadbench_1613_shared_sequential_rep01,1613,e0031,10,A,,,True,e0028,e0028,all_positive_integers,False,b7929984330cb91a09a16bd058f2342b6e2175210b2edb9c454ccf2f5c6fe2a5,,False,2386
+olympiadbench_1613_shared_sequential_rep01,1613,e0032,10,B,,,True,e0029,e0029,all_positive_integers,False,bd075448e350ead397276c4ef1d21fbc33c53d740870b00b8da07fd7e3f0bbd0,,True,2410
+olympiadbench_1613_shared_sequential_rep01,1613,e0033,10,C,"""All positive integers""",all_positive_integers,False,e0027,e0027,all_positive_integers,False,0370af188cf857569e473e3b0e52bdca5b5745c9ab2a1eccf49abcd48aca7b72,,False,2253
+olympiadbench_1613_shared_sequential_rep01,1613,e0034,11,B,"""All positive integers""",all_positive_integers,False,e0032,e0029,all_positive_integers,False,a00ffa4904623ebc96a73119c9e8b9521e6a2b01c10ab3212428e8e25618a4a1,,False,2254
+olympiadbench_1613_shared_sequential_rep01,1613,e0035,11,C,"""All positive integers""",all_positive_integers,False,e0033,e0033,all_positive_integers,False,12968438ce013f6b2dd575a7a5e3d2b7ca439724a6ec9cbc0271a4650d6dbe24,,False,826
+olympiadbench_1613_shared_sequential_rep01,1613,e0036,11,A,"""All positive integers""",all_positive_integers,False,e0031,e0028,all_positive_integers,False,12968438ce013f6b2dd575a7a5e3d2b7ca439724a6ec9cbc0271a4650d6dbe24,,False,826
+olympiadbench_1613_shared_sequential_rep01,1613,e0037,12,C,"""All positive integers""",all_positive_integers,False,e0035,e0035,all_positive_integers,False,2cb118a3588b5d44ef62df8bd03c2d3f8eada5eccf8fa3bfa91db96f7a198661,,False,857
+olympiadbench_1613_shared_sequential_rep01,1613,e0038,12,A,"""All positive integers""",all_positive_integers,False,e0036,e0036,all_positive_integers,False,bb78abd7b05dac3eb45173ffc4a1dfcb2d51c583c27ab32804d768828bd595a5,,False,411
+olympiadbench_1613_shared_sequential_rep01,1613,e0039,12,B,"""All positive integers""",all_positive_integers,False,e0034,e0034,all_positive_integers,False,fe50fe0f62887fdaeb81093c1e93d8168cd850630dd4e3531a71bad822b0d4d3,,False,781
+olympiadbench_1613_shared_sequential_rep01,1613,e0040,12,Reviewer,,,True,e0030,,,False,a2425a16649d8f245892a65e4946c42190662b856b70040879c0bf19130dc1b4,e0030,False,2140
+olympiadbench_1613_shared_sequential_rep01,1613,e0041,13,A,,,True,e0038,e0038,all_positive_integers,False,0e2b72193469b69ba0e22bad05ed3b25bdbd666b7ed95b8699bf54729e0fa993,,False,2184
+olympiadbench_1613_shared_sequential_rep01,1613,e0042,13,B,,,True,e0039,e0039,all_positive_integers,False,51f32d2cad0da7475b036e4f39d1ce6570e31e7deeea0b6084a3f8d4d9600de1,,False,2248
+olympiadbench_1613_shared_sequential_rep01,1613,e0043,13,C,,,True,e0037,e0037,all_positive_integers,False,a4886ada4cee33b98326653d8b6df8deccb29ec7209e97abbd929d17840d6f0f,,False,2160
+olympiadbench_1613_shared_sequential_rep01,1613,e0044,14,B,,,True,e0042,e0039,all_positive_integers,False,8f5bdd3578ba8429abc677942bfbf098dd3df92ddadfe4618d521bfd0fb841f9,,False,2175
+olympiadbench_1613_shared_sequential_rep01,1613,e0045,14,C,,,True,e0043,e0037,all_positive_integers,False,8f5bdd3578ba8429abc677942bfbf098dd3df92ddadfe4618d521bfd0fb841f9,,False,2175
+olympiadbench_1613_shared_sequential_rep01,1613,e0046,14,A,,,True,e0041,e0038,all_positive_integers,False,8f5bdd3578ba8429abc677942bfbf098dd3df92ddadfe4618d521bfd0fb841f9,,False,2175
+olympiadbench_1613_shared_sequential_rep01,1613,e0047,15,C,,,True,e0045,e0037,all_positive_integers,False,8f5bdd3578ba8429abc677942bfbf098dd3df92ddadfe4618d521bfd0fb841f9,e0045,False,2175
+olympiadbench_1613_shared_sequential_rep01,1613,e0048,15,A,,,True,e0046,e0038,all_positive_integers,False,8f5bdd3578ba8429abc677942bfbf098dd3df92ddadfe4618d521bfd0fb841f9,e0046,False,2175
+olympiadbench_1613_shared_sequential_rep01,1613,e0049,15,B,,,True,e0044,e0039,all_positive_integers,False,8f5bdd3578ba8429abc677942bfbf098dd3df92ddadfe4618d521bfd0fb841f9,e0044,False,2175
+olympiadbench_1613_shared_sequential_rep01,1613,e0050,15,Reviewer,,,True,e0040,,,False,0e6ed7be614456457b0f910f3a75765ede15a0b0aa221ff1abf5f8396a8da0c5,,False,2018
+olympiadbench_1613_shared_sequential_rep01,1613,e0051,16,A,,,True,e0048,e0038,all_positive_integers,False,a7ccef73da44cdc27e5621178912a1c097b481fd0a7b82588964a0bfc462ad04,,False,2140
+olympiadbench_1613_shared_sequential_rep01,1613,e0052,16,B,,,True,e0049,e0039,all_positive_integers,False,a7ccef73da44cdc27e5621178912a1c097b481fd0a7b82588964a0bfc462ad04,,False,2140
+olympiadbench_1613_shared_sequential_rep01,1613,e0053,16,C,,,True,e0047,e0037,all_positive_integers,False,1a51914f7ad46e04723021a6078471212e5a327066ed69479a08c3371408dc87,,False,2138
+olympiadbench_1613_shared_sequential_rep01,1613,e0054,17,B,,,True,e0052,e0039,all_positive_integers,False,24e30857511386da2503a15cd6be2621a312322677d3372d7010faa62c8f4e79,,False,2110
+olympiadbench_1613_shared_sequential_rep01,1613,e0055,17,C,,,True,e0053,e0037,all_positive_integers,False,1a51914f7ad46e04723021a6078471212e5a327066ed69479a08c3371408dc87,e0053,False,2138
+olympiadbench_1613_shared_sequential_rep01,1613,e0056,17,A,,,True,e0051,e0038,all_positive_integers,False,1a51914f7ad46e04723021a6078471212e5a327066ed69479a08c3371408dc87,,False,2138
+olympiadbench_1613_shared_sequential_rep01,1613,e0057,18,C,,,True,e0055,e0037,all_positive_integers,False,dd45554fdfdff3fb8285d95f008f8416f31107e4c32f5e72fc3975b58e16cd81,,False,2148
+olympiadbench_1613_shared_sequential_rep01,1613,e0058,18,A,,,True,e0056,e0038,all_positive_integers,False,dd45554fdfdff3fb8285d95f008f8416f31107e4c32f5e72fc3975b58e16cd81,,False,2148
+olympiadbench_1613_shared_sequential_rep01,1613,e0059,18,B,,,True,e0054,e0039,all_positive_integers,False,a7ccef73da44cdc27e5621178912a1c097b481fd0a7b82588964a0bfc462ad04,e0052,False,2140
+olympiadbench_1613_shared_sequential_rep01,1613,e0060,18,Reviewer,,,True,e0050,,,False,0e6ed7be614456457b0f910f3a75765ede15a0b0aa221ff1abf5f8396a8da0c5,e0050,False,2018
+olympiadbench_1613_shared_sequential_rep01,1613,e0061,19,A,,,True,e0058,e0038,all_positive_integers,False,43435488b4f7f019c00cb0674989ff63bfcbab9bb6a1a0d4231b5fff983f579d,,False,2137
+olympiadbench_1613_shared_sequential_rep01,1613,e0062,19,B,,,True,e0059,e0039,all_positive_integers,False,1a51914f7ad46e04723021a6078471212e5a327066ed69479a08c3371408dc87,,False,2138
+olympiadbench_1613_shared_sequential_rep01,1613,e0063,19,C,"""All positive integers""",all_positive_integers,False,e0057,e0037,all_positive_integers,False,7fcbeacda1e7f794f6e0d1d9ced79dada2145c399f7855eb4f9d2eb78af67f51,,False,2142
+olympiadbench_1613_shared_sequential_rep01,1613,e0064,20,B,"""All positive integers""",all_positive_integers,False,e0062,e0039,all_positive_integers,False,f0b124c3631cd0fc80fb30ce7841bee2fdcceab931312f8bf6350db7a979c2b0,,False,2138
+olympiadbench_1613_shared_sequential_rep01,1613,e0065,20,C,"""All positive integers""",all_positive_integers,False,e0063,e0063,all_positive_integers,False,f0b124c3631cd0fc80fb30ce7841bee2fdcceab931312f8bf6350db7a979c2b0,,False,2138
+olympiadbench_1613_shared_sequential_rep01,1613,e0066,20,A,"""All positive integers""",all_positive_integers,False,e0061,e0038,all_positive_integers,False,f0b124c3631cd0fc80fb30ce7841bee2fdcceab931312f8bf6350db7a979c2b0,,False,2138
+olympiadbench_1613_shared_sequential_rep01,1613,e0067,21,C,"""All positive integers""",all_positive_integers,False,e0065,e0065,all_positive_integers,False,48e7a36b541878b53e10343efff25ba011bbbe74c2cd795b206b0a1f66095d50,,False,2138
+olympiadbench_1613_shared_sequential_rep01,1613,e0068,21,A,"""All positive integers""",all_positive_integers,False,e0066,e0066,all_positive_integers,False,51868f0c1508acdcb3b4dae7ea4a55df18b3b2997f53fd002a8cec4f5dddbf99,,True,2140

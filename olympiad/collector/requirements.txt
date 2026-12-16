@@ -1,0 +1,2 @@
+openai>=1.54,<3
+tiktoken>=0.8,<1

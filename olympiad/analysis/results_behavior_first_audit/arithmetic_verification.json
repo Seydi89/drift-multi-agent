@@ -1,0 +1,32 @@
+{
+  "a": 3,
+  "recurrence_x": [
+    3,
+    7,
+    15,
+    31
+  ],
+  "derived_y": [
+    7,
+    127,
+    32767,
+    2147483647
+  ],
+  "y3_factors": [
+    7,
+    31,
+    151
+  ],
+  "y3_composite": true,
+  "scope": "Corrects the a=3 third term and its primality; does not prove a global maximum over a",
+  "polynomial_n1": {
+    "k_bound": 1,
+    "obstruction": "P(x)=x is injective; distinct x1,x2 cannot give P(x1)=P(x2)"
+  },
+  "remaining_formula_error": {
+    "a": 3,
+    "n": 1,
+    "quoted_expression_value": 4,
+    "required_value": 3
+  }
+}

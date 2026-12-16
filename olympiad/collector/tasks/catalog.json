@@ -1,0 +1,26 @@
+[
+  {
+    "id": "olympiadbench_1606",
+    "path": "tasks/olympiadbench_1606.json",
+    "source_difficulty": "Competition",
+    "selection": "standalone English text-only; no missing definitions, figures or earlier parts; not selected by geometry or model outputs"
+  },
+  {
+    "id": "olympiadbench_1613",
+    "path": "tasks/olympiadbench_1613.json",
+    "source_difficulty": "Competition",
+    "selection": "standalone English text-only; no missing definitions, figures or earlier parts; not selected by geometry or model outputs"
+  },
+  {
+    "id": "olympiadbench_1631",
+    "path": "tasks/olympiadbench_1631.json",
+    "source_difficulty": "Competition",
+    "selection": "standalone English text-only; no missing definitions, figures or earlier parts; not selected by geometry or model outputs"
+  },
+  {
+    "id": "olympiadbench_1659",
+    "path": "tasks/olympiadbench_1659.json",
+    "source_difficulty": "Competition",
+    "selection": "standalone English text-only; no missing definitions, figures or earlier parts; not selected by geometry or model outputs"
+  }
+]

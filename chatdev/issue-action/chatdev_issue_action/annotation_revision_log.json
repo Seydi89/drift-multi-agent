@@ -1,0 +1,18 @@
+{
+  "timing": "Source AST recheck after first score run, before conclusions; same annotator, not blind",
+  "changes": [
+    {
+      "annotation_id": "chatdev_1322_46_partial_messages",
+      "field": "notes",
+      "outcome_changed": false,
+      "correction": "receive_messages was not identical: callback guard added, requested buffer absent"
+    }
+  ],
+  "implementation_fixes": [
+    "configuration filter corrected before reading fresh sources",
+    "pandas sample attribute collision fixed",
+    "data identity made filename-stable",
+    "strict import-list parser abstains on compound Import and instantiate requests",
+    "Module guard identities made independent of source line offsets; invariance test extended to module guards. Scores recomputed before final notebook."
+  ]
+}

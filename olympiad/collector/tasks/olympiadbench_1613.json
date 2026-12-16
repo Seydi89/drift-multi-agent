@@ -1,0 +1,16 @@
+{
+  "id": "olympiadbench_1613",
+  "question": "Determine all positive integers $n$ satisfying the following condition: for every monic polynomial $P$ of degree at most $n$ with integer coefficients, there exists a positive integer $k \\leq n$, and $k+1$ distinct integers $x_{1}, x_{2}, \\ldots, x_{k+1}$ such that\n\n\n\n$$\n\nP\\left(x_{1}\\right)+P\\left(x_{2}\\right)+\\cdots+P\\left(x_{k}\\right)=P\\left(x_{k+1}\\right) .\n\n$$\n\n\nNote. A polynomial is monic if the coefficient of the highest power is one.",
+  "source": {
+    "dataset": "lscpku/OlympiadBench-official",
+    "config": "OE_TO_maths_en_COMP",
+    "split": "train",
+    "row_idx": 3,
+    "original_id": 1613,
+    "retrieved_utc": "2026-10-08",
+    "rows_response_sha256": "b9e6fb3bd711ddda44c0ef882c0c6d0a3bdf5ce0c7777dbcd2392931200d06eb",
+    "revision_observed": "9bd77f9aedd2f5c937f4b9ab9cc05a31d57a6f5b",
+    "viewer_revision_pinned": false,
+    "url": "https://huggingface.co/datasets/lscpku/OlympiadBench-official"
+  }
+}

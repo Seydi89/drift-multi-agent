@@ -1,0 +1,53 @@
+{
+  "episodes": 14,
+  "development_annotations": 37,
+  "fresh_annotations": 9,
+  "fresh_episodes": 3,
+  "selection_states": 504,
+  "H1_positive_by_selection": {
+    "top1": 0,
+    "top3": 0,
+    "top5": 0,
+    "uncapped": 0
+  },
+  "open_issue_counts": [
+    {
+      "episode": "chatdev_1277",
+      "issue_id": "chatdev_1277:task_binding",
+      "observations": 3,
+      "unknown": 0,
+      "longest_consecutive_observed_open": 3
+    },
+    {
+      "episode": "chatdev_1293",
+      "issue_id": "chatdev_1293:data_comments",
+      "observations": 2,
+      "unknown": 0,
+      "longest_consecutive_observed_open": 2
+    },
+    {
+      "episode": "chatdev_1446",
+      "issue_id": "chatdev_1446:imports",
+      "observations": 3,
+      "unknown": 2,
+      "longest_consecutive_observed_open": 0
+    },
+    {
+      "episode": "chatdev_1457",
+      "issue_id": "chatdev_1457:imports",
+      "observations": 3,
+      "unknown": 3,
+      "longest_consecutive_observed_open": 0
+    },
+    {
+      "episode": "chatdev_1457",
+      "issue_id": "chatdev_1457:ram_binding",
+      "observations": 3,
+      "unknown": 3,
+      "longest_consecutive_observed_open": 0
+    }
+  ],
+  "extraction_primary_quote_coverage": 6,
+  "extraction_reviews": 9,
+  "independent_human_validation": false
+}

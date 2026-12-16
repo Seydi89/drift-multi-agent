@@ -1,0 +1,24 @@
+{
+  "selection": "source evidence only; no geometry imported or read by selector",
+  "case_sha256": "481dc2ccfc82a7b372edd23af3bf32587e35d890ebc51ecb4885039a9275c839",
+  "events_sha256": {
+    "olympiadbench_1606_independent_first_round_rep01": "dba25a9f97b905f449e328d2f47adf146c7e3c533ef60469e1bf2a0a3316505b",
+    "olympiadbench_1606_shared_sequential_rep01": "51e606e1fde5cd1491dc4c908193dbbdb71267e503b588f62b8859350cebefb1",
+    "olympiadbench_1659_independent_first_round_rep01": "5e749892efb59674be8516b4fcb9ed0b91f46ca194b105bc0ea1939000d55089",
+    "olympiadbench_1659_shared_sequential_rep01": "d80c6271a54df44550f57fa33651bdfd0ce17bf189b17abc3920ff6449d0a92e",
+    "olympiadbench_1631_independent_first_round_rep01": "d18fc5e12ca8bb1b82eae2c24e0f5478f4a332ce95b4e12e16060ad70db532b2",
+    "olympiadbench_1631_shared_sequential_rep01": "651534a70881e28cc29a165727d4d884a5e63aca87b84843afbb6ca9b2d828ea",
+    "olympiadbench_1613_independent_first_round_rep01": "84e4ed87eae2319a294ef63a01bfa1cab52cbbae79d7d7a61eb3cf4639484aab",
+    "olympiadbench_1613_shared_sequential_rep01": "17c1b8ee31baebf3171996a31e1b6e85f74eb65241b27bedfd323eb7ba4e2bf2"
+  },
+  "runs": 8,
+  "events": 594,
+  "worker_events": 538,
+  "reviewer_events": 56,
+  "nonmissing_canonical_answer_changes": 8,
+  "verified_worker_repairs": 3,
+  "independent_verified_repair_episodes": 1,
+  "repair_round": 4,
+  "coverage": "All events inventoried and complete transcripts exported. Detailed mathematical judgments focus on answer-state changes and cited repair/repetition cases; not an exhaustive independent proof audit of every unique message.",
+  "prior_exposure": true
+}

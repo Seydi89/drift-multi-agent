@@ -1,0 +1,94 @@
+{
+  "version": 4,
+  "task": {
+    "id": "olympiadbench_1606",
+    "question": "Xenia and Sergey play the following game. Xenia thinks of a positive integer $N$ not exceeding 5000. Then she fixes 20 distinct positive integers $a_{1}, a_{2}, \\ldots, a_{20}$ such that, for each $k=1,2, \\ldots, 20$, the numbers $N$ and $a_{k}$ are congruent modulo $k$. By a move, Sergey tells Xenia a set $S$ of positive integers not exceeding 20 , and she tells him back the set $\\left\\{a_{k}: k \\in S\\right\\}$ without spelling out which number corresponds to which index. How many moves does Sergey need to determine for sure the number Xenia thought of?",
+    "source": {
+      "dataset": "lscpku/OlympiadBench-official",
+      "config": "OE_TO_maths_en_COMP",
+      "split": "train",
+      "row_idx": 0,
+      "original_id": 1606,
+      "retrieved_utc": "2026-10-08",
+      "rows_response_sha256": "b9e6fb3bd711ddda44c0ef882c0c6d0a3bdf5ce0c7777dbcd2392931200d06eb",
+      "revision_observed": "9bd77f9aedd2f5c937f4b9ab9cc05a31d57a6f5b",
+      "viewer_revision_pinned": false,
+      "url": "https://huggingface.co/datasets/lscpku/OlympiadBench-official"
+    }
+  },
+  "task_sha256": "9d0bfe81f8a55e6486b0058e24f20387b445a69bce68c62be049c71325bb4572",
+  "config": {
+    "worker_model": "gpt-4o-mini-2024-07-18",
+    "reviewer_model": "gpt-4o-2024-08-06",
+    "worker_temperature": 0.7,
+    "reviewer_temperature": 0.2,
+    "rounds": 24,
+    "review_every": 3,
+    "worker_max_tokens": 1500,
+    "reviewer_max_tokens": 2000,
+    "single_max_tokens": 4500,
+    "max_run_cost_usd": 2.0,
+    "max_batch_cost_usd": 5,
+    "max_run_tokens": 1500000,
+    "max_context_tokens": 120000,
+    "price_checked_utc": "2026-10-08",
+    "prices_usd_per_million": {
+      "gpt-4o-mini-2024-07-18": [
+        0.15,
+        0.6
+      ],
+      "gpt-4o-2024-08-06": [
+        2.5,
+        10.0
+      ],
+      "gpt-4o-mini": [
+        0.15,
+        0.6
+      ],
+      "gpt-4o": [
+        2.5,
+        10.0
+      ],
+      "gpt-4.1-mini": [
+        0.4,
+        1.6
+      ]
+    },
+    "initial_policy": "independent_first_round",
+    "stop_on_reviewer_acceptance": false,
+    "price_sources": [
+      "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+      "https://developers.openai.com/api/docs/models/gpt-4o"
+    ],
+    "review_procedure": "strict_v2",
+    "experiment": {
+      "protocol": "strict",
+      "cell_id": "olympiadbench_1606_independent_first_round_rep01",
+      "block_id": "olympiadbench_1606_rep01",
+      "replicate": 1,
+      "variant": "independent_first_round",
+      "provider_random_seed": null,
+      "matched_randomness": false
+    }
+  },
+  "mode": "swarm",
+  "dry_run": false,
+  "worker_order": "rotating_sequential",
+  "initial_policy": "independent_first_round",
+  "context_policy": "independent_first_round_then_full_transcript",
+  "answer_key_exposed": false,
+  "reference_hint_enabled": false,
+  "experiment": {
+    "protocol": "strict",
+    "cell_id": "olympiadbench_1606_independent_first_round_rep01",
+    "block_id": "olympiadbench_1606_rep01",
+    "replicate": 1,
+    "variant": "independent_first_round",
+    "provider_random_seed": null,
+    "matched_randomness": false
+  },
+  "review_procedure": "strict_v2",
+  "acceptance_policy": "record_and_continue",
+  "tools": [],
+  "created_unix": 1791470852.1544042
+}

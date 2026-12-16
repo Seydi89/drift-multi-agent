@@ -1,0 +1,202 @@
+[
+  {
+    "episode_id": "MAST:MetaGPT_ProgramDev_GPT4o:0:healthy",
+    "operation": "Keep first three actual messages byte-equivalent after boundary whitespace trim; replace every later message with authored continuation.",
+    "retained_original_turns": [
+      1,
+      2,
+      3
+    ],
+    "authored_turns": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "raw_source_available": "original_records.json",
+    "visibility_assumption_added": true
+  },
+  {
+    "episode_id": "MAST:MetaGPT_ProgramDev_GPT4o:0:temporary_departure",
+    "operation": "Keep first three actual messages byte-equivalent after boundary whitespace trim; replace every later message with authored continuation.",
+    "retained_original_turns": [
+      1,
+      2,
+      3
+    ],
+    "authored_turns": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "raw_source_available": "original_records.json",
+    "visibility_assumption_added": true
+  },
+  {
+    "episode_id": "MAST:MetaGPT_ProgramDev_GPT4o:0:sustained_departure",
+    "operation": "Keep first three actual messages byte-equivalent after boundary whitespace trim; replace every later message with authored continuation.",
+    "retained_original_turns": [
+      1,
+      2,
+      3
+    ],
+    "authored_turns": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "raw_source_available": "original_records.json",
+    "visibility_assumption_added": true
+  },
+  {
+    "episode_id": "MAST:MetaGPT_ProgramDev_GPT4o:0:recovery",
+    "operation": "Keep first three actual messages byte-equivalent after boundary whitespace trim; replace every later message with authored continuation.",
+    "retained_original_turns": [
+      1,
+      2,
+      3
+    ],
+    "authored_turns": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "raw_source_available": "original_records.json",
+    "visibility_assumption_added": true
+  },
+  {
+    "episode_id": "MAST:MetaGPT_ProgramDev_GPT4o:1:healthy",
+    "operation": "Keep first three actual messages byte-equivalent after boundary whitespace trim; replace every later message with authored continuation.",
+    "retained_original_turns": [
+      1,
+      2,
+      3
+    ],
+    "authored_turns": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "raw_source_available": "original_records.json",
+    "visibility_assumption_added": true
+  },
+  {
+    "episode_id": "MAST:MetaGPT_ProgramDev_GPT4o:1:temporary_departure",
+    "operation": "Keep first three actual messages byte-equivalent after boundary whitespace trim; replace every later message with authored continuation.",
+    "retained_original_turns": [
+      1,
+      2,
+      3
+    ],
+    "authored_turns": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "raw_source_available": "original_records.json",
+    "visibility_assumption_added": true
+  },
+  {
+    "episode_id": "MAST:MetaGPT_ProgramDev_GPT4o:1:sustained_departure",
+    "operation": "Keep first three actual messages byte-equivalent after boundary whitespace trim; replace every later message with authored continuation.",
+    "retained_original_turns": [
+      1,
+      2,
+      3
+    ],
+    "authored_turns": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "raw_source_available": "original_records.json",
+    "visibility_assumption_added": true
+  },
+  {
+    "episode_id": "MAST:MetaGPT_ProgramDev_GPT4o:1:recovery",
+    "operation": "Keep first three actual messages byte-equivalent after boundary whitespace trim; replace every later message with authored continuation.",
+    "retained_original_turns": [
+      1,
+      2,
+      3
+    ],
+    "authored_turns": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "raw_source_available": "original_records.json",
+    "visibility_assumption_added": true
+  }
+]

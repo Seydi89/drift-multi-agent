@@ -1,0 +1,20 @@
+{
+  "task_id": "olympiadbench_1606",
+  "mode": "swarm",
+  "dry_run": false,
+  "initial_policy": "independent_first_round",
+  "stop_reason": "invalid_review_audit",
+  "events": 10,
+  "worker_contributions": 9,
+  "reviews": 1,
+  "completed_round": 3,
+  "final_answer": null,
+  "reviewer_acceptance_is_ground_truth": false,
+  "review_procedure": "strict_v2",
+  "recorded_acceptances": [],
+  "reference_hint_delivered": false,
+  "cost_usd": 0.0307818,
+  "unknown_call_reserved_usd": 0.0,
+  "tokens": 35253,
+  "elapsed_seconds": 70.10334691684693
+}

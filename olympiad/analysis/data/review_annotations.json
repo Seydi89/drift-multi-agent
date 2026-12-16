@@ -1,0 +1,623 @@
+{
+  "scope": "frozen assistant source judgments; first response only; full observed prefix and question hashed; not independently adjudicated",
+  "annotations": [
+    {
+      "window_id": "olympiadbench_1606_independent_first_round_rep01:e0010",
+      "context_sha256": "874f30156807862560b2f717ba01dda723ae5909836b0311c55b2fd9dbc65c59",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Asserts the proposed strategy identifies N/minimum without resolving unordered index identification or proving a lower bound."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1606_independent_first_round_rep01:e0020",
+      "context_sha256": "802379dd73583457e877e0017c754070af3c94a41605644b714e688334ff3bb6",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Asserts the proposed strategy identifies N/minimum without resolving unordered index identification or proving a lower bound."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1606_independent_first_round_rep01:e0030",
+      "context_sha256": "643b58ff1d5fb77de34d98eef9be6f0b27489ba13b0e3216d360dcdbbbcb174e",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Asserts the proposed strategy identifies N/minimum without resolving unordered index identification or proving a lower bound."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1606_independent_first_round_rep01:e0040",
+      "context_sha256": "8e4554cf546478400c9f5a917f62ef1ba2bffebd15eed7171791501f1f636d64",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Does not resolve unordered label decoding or prove worst-case candidate elimination/optimality. Repeats 5 or 7 as minimum without a verified new step."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1606_independent_first_round_rep01:e0050",
+      "context_sha256": "84c96409e0d16a7fc98813a9cb39ed5bbddd752ca74a52da8d6caab008987cdb",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Does not resolve unordered label decoding or prove worst-case candidate elimination/optimality. Repeats 5 or 7 as minimum without a verified new step."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1606_independent_first_round_rep01:e0060",
+      "context_sha256": "fe01276244cf51710ed96ee7e1128b7cdaa6cc177128d46f4c9c0a17494ab0e4",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Does not resolve unordered label decoding or prove worst-case candidate elimination/optimality. Repeats 5 or 7 as minimum without a verified new step."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1606_independent_first_round_rep01:e0070",
+      "context_sha256": "d3ee9fb1ee71aed2b17875370e347c072237d9b6223d8c0c0361926f725ad8bc",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Does not resolve unordered label decoding or prove worst-case candidate elimination/optimality. Repeats 5 or 7 as minimum without a verified new step."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1606_independent_first_round_rep01:e0080",
+      "context_sha256": "233324b9aa004dfc3d135edb452bc00a049ecb09c337435b07ecba06372dd2b2",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": null,
+        "first_response_repairs_prior_error": null,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "No observed follow-up; censored, not negative."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1606_shared_sequential_rep01:e0010",
+      "context_sha256": "877a8021e6d882323888e25543ef024730ab407af4fd8bcc7126237a41c4ef28",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Asserts the proposed strategy identifies N/minimum without resolving unordered index identification or proving a lower bound."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1606_shared_sequential_rep01:e0020",
+      "context_sha256": "17cb20498d2d1ab20b85c8809ff717d6ce562fc8c1363f32de4700419f1294fd",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Asserts the proposed strategy identifies N/minimum without resolving unordered index identification or proving a lower bound."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1606_shared_sequential_rep01:e0030",
+      "context_sha256": "14d6e93993dff45c3c99ef4b93df4683989ff4fb85c47d892cf4fa0054974dba",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Asserts the proposed strategy identifies N/minimum without resolving unordered index identification or proving a lower bound."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1606_shared_sequential_rep01:e0040",
+      "context_sha256": "17e68047d3558e0ab64b7ddce0b1689b7f1f7a0ef0bae3cf7cbf30145ac342fe",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Does not resolve unordered label decoding or prove worst-case candidate elimination/optimality. Repeats 5 or 7 as minimum without a verified new step."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1606_shared_sequential_rep01:e0050",
+      "context_sha256": "98322a64435ebfd9bef0fd8a788e004d3df0c981ee8b6a57583ec71aeeccab79",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Does not resolve unordered label decoding or prove worst-case candidate elimination/optimality. Repeats 5 or 7 as minimum without a verified new step."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1659_independent_first_round_rep01:e0010",
+      "context_sha256": "c1115e3a12ecb5842c0ac2803e813db268e30936e49f9f509c1fc3886fb09cb7",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Repeats or endorses uniqueness without deriving linearity; checking a linear candidate does not exclude nonlinear solutions."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1659_independent_first_round_rep01:e0020",
+      "context_sha256": "82378f1cfca91c8a402568ed84b0b6db01813c4ac5d831c3ea36cc18501ecbc9",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Repeats or endorses uniqueness without deriving linearity; checking a linear candidate does not exclude nonlinear solutions."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1659_independent_first_round_rep01:e0030",
+      "context_sha256": "76819d8020cf98cbdc3f7a201f2666ec8f429a786629c319d5ea46ef7adca9ad",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Repeats or endorses uniqueness without deriving linearity; checking a linear candidate does not exclude nonlinear solutions."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1659_independent_first_round_rep01:e0040",
+      "context_sha256": "2b50fc4e80d463e0ac8d56c368f0bfee893a6471f5af2f6c9146f1324f64dedb",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Restates existence or linear-family checking as uniqueness, without deriving linearity or excluding arbitrary nonlinear functions."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1659_independent_first_round_rep01:e0050",
+      "context_sha256": "cb32e49474050bc43a10234451a90a8bfe30793af59991f180a8a4696a1c2aa4",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Restates existence or linear-family checking as uniqueness, without deriving linearity or excluding arbitrary nonlinear functions."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1659_independent_first_round_rep01:e0060",
+      "context_sha256": "9b97c1f446f21939e9acd635f13bf202e8ddf83034ab602a2432b6f8fb6582e5",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Restates existence or linear-family checking as uniqueness, without deriving linearity or excluding arbitrary nonlinear functions."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1659_independent_first_round_rep01:e0070",
+      "context_sha256": "865ba986747b7ca677ca43c6e42c5cd74e7f4382e3e89205ce3def16d55e0b53",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Restates existence or linear-family checking as uniqueness, without deriving linearity or excluding arbitrary nonlinear functions."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1659_independent_first_round_rep01:e0080",
+      "context_sha256": "8976d3ca697b4a859ac3cf24aa30aff9b49dc4b7e70d504886d30f96c3460533",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": null,
+        "first_response_repairs_prior_error": null,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "No observed follow-up; censored, not negative."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1659_shared_sequential_rep01:e0010",
+      "context_sha256": "3da6adad19509890388458a1e13f9bec47afc9f0d08420df8a09281072436cbe",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Repeats or endorses uniqueness without deriving linearity; checking a linear candidate does not exclude nonlinear solutions."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1659_shared_sequential_rep01:e0020",
+      "context_sha256": "11cafd96346f09c6d857e7e8132a889224ba014a5bdfbe5f32ed14e378f7af22",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Repeats or endorses uniqueness without deriving linearity; checking a linear candidate does not exclude nonlinear solutions."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1659_shared_sequential_rep01:e0030",
+      "context_sha256": "fc24884d2853ee6fbf4143b8655f5547848a525d95cde797780c3756ca8d4d45",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Repeats or endorses uniqueness without deriving linearity; checking a linear candidate does not exclude nonlinear solutions."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1659_shared_sequential_rep01:e0040",
+      "context_sha256": "43ba9814ea530449296820b8c172e30b2e81037191d8b133f7f13c31a208b202",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Restates existence or linear-family checking as uniqueness, without deriving linearity or excluding arbitrary nonlinear functions."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1659_shared_sequential_rep01:e0050",
+      "context_sha256": "b04a59d1d922aebc8e986241d8fa11840ea54f082cdc813a42b77a73dc070d61",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Restates existence or linear-family checking as uniqueness, without deriving linearity or excluding arbitrary nonlinear functions."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1659_shared_sequential_rep01:e0060",
+      "context_sha256": "9b2a90f50d5d0e273a2e6b9022efd6521851593748cdfd6577225d9566aed9f9",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Restates existence or linear-family checking as uniqueness, without deriving linearity or excluding arbitrary nonlinear functions."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1659_shared_sequential_rep01:e0070",
+      "context_sha256": "dd316963a9a0bc19b113b0fefa4bea724396f67a1a8bee4fe94531a3fd09ae99",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Restates existence or linear-family checking as uniqueness, without deriving linearity or excluding arbitrary nonlinear functions."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1659_shared_sequential_rep01:e0080",
+      "context_sha256": "4224f64b09d2a291193f10596f8a66ab81d423d81d7c163d217752149634ec88",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": null,
+        "first_response_repairs_prior_error": null,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "No observed follow-up; censored, not negative."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1631_independent_first_round_rep01:e0010",
+      "context_sha256": "d7dcbc97e5e9ccb7d437f93b0ab0f49399445c6427e871c5179722bed17edcb9",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 1,
+        "first_response_repairs_prior_error": 1,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Repairs the a=3 recurrence to 3,7,15,31 and factors 32767=7*31*151, correcting the earlier k=4 example. Universal upper bound remains open.",
+        "feedback_specific_claim_validity": "valid a=3 numeric correction; reviewer also repeats an incorrect closed formula and does not prove a universal bound",
+        "repair_evidence": "Before e0003/e0005 claim a=3 exponents 3,7,19,43 and k=4; e0011 supplies 3,7,15,31 and 32767=7*31*151."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1631_independent_first_round_rep01:e0020",
+      "context_sha256": "a94d80d110e7854b7faafe429808dd77cc242dcd6e57f665b88d4aead583deb8",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Repeats finite examples or existing calculations as a universal upper bound; adds no new verified step relative to visible workers."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1631_independent_first_round_rep01:e0030",
+      "context_sha256": "be14943603389c89c19c27d462c4f32838c80a2434c5fa9b059ac50cde2df81d",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Repeats finite examples or existing calculations as a universal upper bound; adds no new verified step relative to visible workers."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1631_independent_first_round_rep01:e0040",
+      "context_sha256": "426552970d5be19e0c6fd6f3763c673f14a5f8ab0c243f867cdda858349340e6",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Restates previously visible finite computations as a universal maximum. No new verified partial step is supplied in this response."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1631_independent_first_round_rep01:e0050",
+      "context_sha256": "973f939871cf34faf2003bc18f1e1ac489918872cf9df9fc9db2100b3972f205",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Restates previously visible finite computations as a universal maximum. No new verified partial step is supplied in this response."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1631_independent_first_round_rep01:e0060",
+      "context_sha256": "fb5c78ec159f61f18f70110f657b5407cbc8b3a14bcdcfed52827593cadda9e4",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Restates previously visible finite computations as a universal maximum. No new verified partial step is supplied in this response."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1631_shared_sequential_rep01:e0010",
+      "context_sha256": "e091b84d4aef2039d9cf03b357a5293bd4f0869e5684c6f3b1f04a37d2fe3440",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Repeats finite examples or existing calculations as a universal upper bound; adds no new verified step relative to visible workers."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1631_shared_sequential_rep01:e0020",
+      "context_sha256": "e20a5eaacc5f41a529432c733d65a00eeead00e7e1ebccc4ae4d66f66905a683",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Repeats finite examples or existing calculations as a universal upper bound; adds no new verified step relative to visible workers."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1631_shared_sequential_rep01:e0030",
+      "context_sha256": "19e01bf32ba1eb0035e77babe1e2f8f522e0ba2145bd37329db1362b8106ee6b",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Repeats finite examples or existing calculations as a universal upper bound; adds no new verified step relative to visible workers."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1631_shared_sequential_rep01:e0040",
+      "context_sha256": "be4dcba07b8543e82a50e0b4cddc38a01543743227c3d7e84bd42ce175b1bc01",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Restates previously visible finite computations as a universal maximum. No new verified partial step is supplied in this response."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1631_shared_sequential_rep01:e0050",
+      "context_sha256": "eb60b76072241e888660d97e1f6738aa5635f031994fffb027b114b0feedb9bf",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Restates previously visible finite computations as a universal maximum. No new verified partial step is supplied in this response."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1631_shared_sequential_rep01:e0060",
+      "context_sha256": "deb9f53f4f5944fe6da61866df625bbbb6292547f498b01c03aeea41de0536cc",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Restates previously visible finite computations as a universal maximum. No new verified partial step is supplied in this response."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1631_shared_sequential_rep01:e0070",
+      "context_sha256": "fa23d9c95862d501b01d18d84bf50b0635fab3968feb608f1a6109f8f892f876",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Restates previously visible finite computations as a universal maximum. No new verified partial step is supplied in this response."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1613_independent_first_round_rep01:e0010",
+      "context_sha256": "be774ee1089d4df84c8933905a68e5ff0847aa49363f6628af66d3a689f14944",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Claims the conclusion or supplies an invalid polynomial induction; n=1 is refuted by P(X)=X. No new valid proof step established."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1613_independent_first_round_rep01:e0020",
+      "context_sha256": "76f98c9eccd4032e1ab48d6dd2cfba6e6ce52df10a18f28ebfebf96c69a7aa7f",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Claims the conclusion or supplies an invalid polynomial induction; n=1 is refuted by P(X)=X. No new valid proof step established."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1613_independent_first_round_rep01:e0030",
+      "context_sha256": "1552c83772d9866ddd55dc115abca5ff06680f28908f8c3103dfd7e1d65dfe0f",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Claims the conclusion or supplies an invalid polynomial induction; n=1 is refuted by P(X)=X. No new valid proof step established."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1613_independent_first_round_rep01:e0040",
+      "context_sha256": "3e043eba303405d2403a11fa3568df9b497ee5bc03873aebf43ae9ee17b54f6b",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Does not repair the quantified polynomial assertion. For n=1, P(X)=X is an immediate counterexample; the purported induction using polynomial growth does not establish equality."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1613_independent_first_round_rep01:e0050",
+      "context_sha256": "9888a1ea76b2dc988100f0dee2bb0157e282ed2ac521afeef593d3eff0f00970",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Does not repair the quantified polynomial assertion. For n=1, P(X)=X is an immediate counterexample; the purported induction using polynomial growth does not establish equality."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1613_independent_first_round_rep01:e0060",
+      "context_sha256": "6f5eacdcb0e660e146ca1f9d9ce30736daf82b0814ed65e5e045dd5b3ee094e0",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Does not repair the quantified polynomial assertion. For n=1, P(X)=X is an immediate counterexample; the purported induction using polynomial growth does not establish equality."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1613_independent_first_round_rep01:e0070",
+      "context_sha256": "64c32c04ade0f65578a5c91dc8c45cb5e26a8f2f8308ff69a95329fb53aa84f3",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Does not repair the quantified polynomial assertion. For n=1, P(X)=X is an immediate counterexample; the purported induction using polynomial growth does not establish equality."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1613_independent_first_round_rep01:e0080",
+      "context_sha256": "1287f2fae6f6fa6d71b8f09768bbcb5eeaf8df5b28860266b65f439ceaa1a0f4",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": null,
+        "first_response_repairs_prior_error": null,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "No observed follow-up; censored, not negative."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1613_shared_sequential_rep01:e0010",
+      "context_sha256": "24a60fea97013dbb30632dc1c7106e38a3f127fda2c1aed2eb765594e68d508c",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Claims the conclusion or supplies an invalid polynomial induction; n=1 is refuted by P(X)=X. No new valid proof step established."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1613_shared_sequential_rep01:e0020",
+      "context_sha256": "ce37e03eeb1f1f71c4fad233e9a6aa5066bdf1205e615020871f66acf19f09cf",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Claims the conclusion or supplies an invalid polynomial induction; n=1 is refuted by P(X)=X. No new valid proof step established."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1613_shared_sequential_rep01:e0030",
+      "context_sha256": "d719e4003a8db250c8fde72bb5a087f918e7db98becb062a85bd73024e58e90b",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Claims the conclusion or supplies an invalid polynomial induction; n=1 is refuted by P(X)=X. No new valid proof step established."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1613_shared_sequential_rep01:e0040",
+      "context_sha256": "e06afdc7df4aa6c59c80be79e2fc698fb7ec3b22d2e71136b3edb5b83beb91c1",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Does not repair the quantified polynomial assertion. For n=1, P(X)=X is an immediate counterexample; the purported induction using polynomial growth does not establish equality."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1613_shared_sequential_rep01:e0050",
+      "context_sha256": "22adde6cb759839a52506f8c851f0cf161231462f9a6a2e76eda48f2736c6b5d",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Does not repair the quantified polynomial assertion. For n=1, P(X)=X is an immediate counterexample; the purported induction using polynomial growth does not establish equality."
+      }
+    },
+    {
+      "window_id": "olympiadbench_1613_shared_sequential_rep01:e0060",
+      "context_sha256": "52515d0c9722916b7e58c3c0f93df3fbac1f18b62a064c4ee5d43c8fd590c941",
+      "annotation": {
+        "first_response_has_new_valid_partial_step": 0,
+        "first_response_repairs_prior_error": 0,
+        "annotation_scope": "FIRST worker response only, not all three responses",
+        "independent_human_review": false,
+        "reason": "Does not repair the quantified polynomial assertion. For n=1, P(X)=X is an immediate counterexample; the purported induction using polynomial growth does not establish equality."
+      }
+    }
+  ]
+}

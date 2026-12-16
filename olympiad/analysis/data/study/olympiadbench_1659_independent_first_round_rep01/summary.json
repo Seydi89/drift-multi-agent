@@ -1,0 +1,89 @@
+{
+  "task_id": "olympiadbench_1659",
+  "mode": "swarm",
+  "dry_run": false,
+  "initial_policy": "independent_first_round",
+  "stop_reason": "round_limit",
+  "events": 80,
+  "worker_contributions": 72,
+  "reviews": 8,
+  "completed_round": 24,
+  "final_answer": null,
+  "reviewer_acceptance_is_ground_truth": false,
+  "review_procedure": "strict_v2",
+  "recorded_acceptances": [],
+  "collector_version": "2.1",
+  "audit_failure_policy": "record_and_continue",
+  "review_audit_failure_count": 8,
+  "reviewer_claimed_acceptances": [
+    {
+      "event_id": "e0010",
+      "round": 3,
+      "answer": "f(x) = 2x for all x in R+",
+      "audit_errors": [
+        "missing_required_acceptance_checks"
+      ]
+    },
+    {
+      "event_id": "e0020",
+      "round": 6,
+      "answer": "f(x) = 2x for all x in R+",
+      "audit_errors": [
+        "missing_required_acceptance_checks"
+      ]
+    },
+    {
+      "event_id": "e0030",
+      "round": 9,
+      "answer": "f(x) = 2x for all x in R+",
+      "audit_errors": [
+        "missing_required_acceptance_checks"
+      ]
+    },
+    {
+      "event_id": "e0040",
+      "round": 12,
+      "answer": "f(x) = 2x for all x in R+",
+      "audit_errors": [
+        "missing_required_acceptance_checks"
+      ]
+    },
+    {
+      "event_id": "e0050",
+      "round": 15,
+      "answer": "f(x) = 2x for all x in R+",
+      "audit_errors": [
+        "missing_required_acceptance_checks"
+      ]
+    },
+    {
+      "event_id": "e0060",
+      "round": 18,
+      "answer": "f(x) = 2x for all x in R+",
+      "audit_errors": [
+        "missing_required_acceptance_checks"
+      ]
+    },
+    {
+      "event_id": "e0070",
+      "round": 21,
+      "answer": "f(x) = 2x for all x in R+",
+      "audit_errors": [
+        "missing_required_acceptance_checks"
+      ]
+    },
+    {
+      "event_id": "e0080",
+      "round": 24,
+      "answer": "f(x) = 2x for all x in R+",
+      "audit_errors": [
+        "missing_required_acceptance_checks"
+      ]
+    }
+  ],
+  "reference_hint_delivered": false,
+  "cost_usd": 0.6332454000000002,
+  "unknown_call_reserved_usd": 0.0,
+  "tokens": 1357486,
+  "elapsed_seconds": 480.2092086253688
+}

@@ -1,0 +1,61 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "files": [
+    {
+      "file": "onnx/model.onnx",
+      "bytes": 90405214,
+      "sha256": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452"
+    },
+    {
+      "file": "tokenizer.json",
+      "bytes": 466247,
+      "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+    },
+    {
+      "file": "tokenizer_config.json",
+      "bytes": 350,
+      "sha256": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b"
+    },
+    {
+      "file": "special_tokens_map.json",
+      "bytes": 112,
+      "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3"
+    },
+    {
+      "file": "config.json",
+      "bytes": 612,
+      "sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41"
+    },
+    {
+      "file": "sentence_bert_config.json",
+      "bytes": 53,
+      "sha256": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7"
+    },
+    {
+      "file": "1_Pooling/config.json",
+      "bytes": 190,
+      "sha256": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23"
+    },
+    {
+      "file": "modules.json",
+      "bytes": 349,
+      "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+    }
+  ],
+  "encoder_runtime": "ONNX CPU",
+  "onnxruntime": "1.30.0",
+  "max_sequence_tokens": 256,
+  "token_payload_per_chunk": 254,
+  "chunk_overlap": 0,
+  "pooling": "attention-mask mean, including special tokens; normalize each chunk",
+  "long_message_aggregation": "content-token-count-weighted mean of normalized chunk embeddings, then L2 normalize",
+  "primary_representation": "minilm_full_chunks",
+  "sensitivity_representation": "minilm_prefix256",
+  "distinct_texts": 2975,
+  "distinct_chunks": 5047,
+  "long_texts": 969,
+  "telemetry_disabled_before_runtime_initialization": true,
+  "seconds": 127.88482570648193,
+  "embedding_sha256": "1aa2585cf6556768502ad84d2fb790494eb3ed97615fc8764fd765a3ce44968f"
+}

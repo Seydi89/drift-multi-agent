@@ -1,0 +1,8 @@
+{
+  "texts": 1414,
+  "chunks": 1790,
+  "long_texts": 233,
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "pooling": "content-token-count-weighted mean of normalized chunk embeddings, then L2 normalize",
+  "texts_sha256": "2d745d620d4a9c5e9f92ed70d7d45302062b6e229b0d4cb964ceadcefec7c083"
+}

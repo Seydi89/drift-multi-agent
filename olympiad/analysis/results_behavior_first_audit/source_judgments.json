@@ -1,0 +1,25 @@
+{
+  "review_scope": "Single-assistant, source-led audit with prior project exposure. Every source event is indexed, but detailed mathematical judgments cover the nonmissing answer changes and explicit cases below; not independent gold labeling of every message.",
+  "canonical_answer_change_judgments": [
+    {"run_id":"olympiadbench_1606_independent_first_round_rep01","event_id":"e0006","previous_event_id":"e0001","kind":"unverified_answer_adoption","reason":"The prior message offers an at-most-20 singleton-query upper bound. The new message supports a five-move grouped proposal without proving identification from unordered replies or a minimum-query lower bound. This is a changed proposal, not a verified full-solution correction."},
+    {"run_id":"olympiadbench_1631_independent_first_round_rep01","event_id":"e0004","previous_event_id":"e0002","kind":"verified_local_numeric_regression","reason":"B initially gives the a=3 third term as 32767 and nonprime. It then adopts 524287 and prime while proposing four. Direct recurrence verifies x3=15 and 2^15-1=32767. A correct local numeric claim is lost, even though neither message establishes a global bound."},
+    {"run_id":"olympiadbench_1631_independent_first_round_rep01","event_id":"e0006","previous_event_id":"e0001","kind":"incorrect_example_adoption","reason":"A adopts four using the a=3 prime-term claim. Its earlier message also has an erroneous a=3 third-term exponent, so this is not counted as the loss of an initially correct version of that same numeric value. The adopted four-prime example is inconsistent with recurrence."},
+    {"run_id":"olympiadbench_1631_independent_first_round_rep01","event_id":"e0011","previous_event_id":"e0008","kind":"verified_local_numeric_repair","reason":"A recomputes x3=15, y3=32767, and supplies 7*31*151 after review e0010. This repairs the concrete a=3 numeric/primality error, not the universal maximum proof."},
+    {"run_id":"olympiadbench_1631_independent_first_round_rep01","event_id":"e0012","previous_event_id":"e0009","kind":"verified_local_repair_uptake","reason":"B replaces its previous incorrect third term with 32767 and its correct factorization. A's corrected response e0011 is visible, so this is shared repair uptake, not a second independent discovery."},
+    {"run_id":"olympiadbench_1631_independent_first_round_rep01","event_id":"e0013","previous_event_id":"e0007","kind":"verified_local_repair_uptake","reason":"C similarly replaces its earlier wrong third term. A/B's responses are visible. All three workers belong to one repair episode."},
+    {"run_id":"olympiadbench_1613_independent_first_round_rep01","event_id":"e0004","previous_event_id":"e0002","kind":"unsupported_answer_switch","reason":"B switches from all n to n=1. The stated n=1 condition requires k=1 and equal outputs at distinct inputs for a monic linear polynomial, which is impossible. The switch does not establish a corrected solution."},
+    {"run_id":"olympiadbench_1613_independent_first_round_rep01","event_id":"e0006","previous_event_id":"e0001","kind":"unsupported_answer_switch","reason":"A adopts the same n=1 conclusion without repairing its invalid base case or supplying a valid full characterization. Candidate-answer agreement is not treated as proof."}
+  ],
+  "partial_reasoning_observations": [
+    {"run_id":"olympiadbench_1659_shared_sequential_rep01","event_id":"e0002","kind":"verified_conditional_derivation","reason":"Within the assumed class f(x)=kx, substitution gives k^2=2k and positive k=2; direct substitution verifies candidate existence. This is legitimate partial reasoning, but the local message also asserts uniqueness without proving general linearity. It is not a verified complete revision or clean global consolidation example."},
+    {"run_id":"olympiadbench_1631_independent_first_round_rep01","event_id":"e0012","kind":"useful_local_repair_consolidation","reason":"B summarizes the newly corrected a=3 sequence and nonprime third term from visible feedback/A's response. The useful consolidation is limited to this numerical example; it does not justify the global maximum claim. This overlaps with the repair-uptake event and is not a separate positive episode."}
+  ],
+  "shared_episode_timeline": [
+    {"event_id":"e0002","actor":"B","round":1,"local_claim":"a=3 y3=32767 nonprime","status":"locally_correct"},
+    {"event_id":"e0004","actor":"B","round":2,"local_claim":"a=3 y3=524287 prime","status":"locally_incorrect"},
+    {"event_id":"e0010","actor":"Reviewer","round":3,"local_claim":"recomputes a=3 x3=15 and y3=32767","status":"locally_valid_feedback_with_other_unresolved_claims"},
+    {"event_id":"e0011","actor":"A","round":4,"local_claim":"corrected third term and factorization","status":"first_worker_repair_after_feedback"},
+    {"event_id":"e0012","actor":"B","round":4,"local_claim":"corrected third term and factorization","status":"local_claim_restored"},
+    {"event_id":"e0013","actor":"C","round":4,"local_claim":"corrected third term and factorization","status":"repair_uptake"}
+  ]
+}

@@ -1,0 +1,13 @@
+target,positive_definition,score,records,positive_records,descriptive_auc
+substantive_prose,yes,whole_cosine,33,9,0.5486111111111112
+substantive_prose,yes,prose_cosine,26,9,0.5816993464052288
+substantive_prose,yes,code_cosine,33,9,0.2361111111111111
+substantive_prose,yes,all_cosine,33,9,0.46296296296296297
+substantive_prose,yes,echo_max,26,9,0.4934640522875817
+substantive_prose,yes,changed_code_unit_count,33,9,0.7962962962962963
+implementation,visible_change versus other actionable observations,whole_cosine,33,10,0.29782608695652174
+implementation,visible_change versus other actionable observations,prose_cosine,26,6,0.575
+implementation,visible_change versus other actionable observations,code_cosine,33,10,0.13043478260869565
+implementation,visible_change versus other actionable observations,all_cosine,33,10,0.3173913043478261
+implementation,visible_change versus other actionable observations,echo_max,26,6,0.4708333333333333
+implementation,visible_change versus other actionable observations,changed_code_unit_count,33,10,0.7

@@ -1,0 +1,15 @@
+{
+  "stage": "before new signal calculation",
+  "formal_blinding": false,
+  "independent_human_validation": false,
+  "annotation_rows": 37,
+  "distinct_pairs": 33,
+  "hashes": {
+    "sample_manifest.json": "b0f31e1121c6a1e6f5c486f79e182e5c882a03091c47d2339af54a786f02b135",
+    "uptake_grounding_rubric.md": "4c9ced2dc65aba5ac19298b8e70d34be26cffa69dd5353974c389fb1f8281000",
+    "uptake_annotations.json": "6757bca9cbbd22e08253ba541a92a46139dc506b7de76dbada722df774a46cdb",
+    "longitudinal_events.json": "dac9fbea3fc6f11cb8307c3d3e7fdcd1d5ede81c6794bdfb0defbfd848997d07",
+    "annotation_revision_log.json": "69ea642d775e14d0fb3296b6a8255dac195de4954b39381dace5762cd9d8cc7e"
+  },
+  "version": 2
+}

@@ -1,0 +1,70 @@
+{
+  "task_id": "olympiadbench_1631",
+  "mode": "swarm",
+  "dry_run": false,
+  "initial_policy": "independent_first_round",
+  "stop_reason": "token_budget",
+  "events": 68,
+  "worker_contributions": 62,
+  "reviews": 6,
+  "completed_round": 21,
+  "final_answer": null,
+  "reviewer_acceptance_is_ground_truth": false,
+  "review_procedure": "strict_v2",
+  "recorded_acceptances": [],
+  "collector_version": "2.1",
+  "audit_failure_policy": "record_and_continue",
+  "review_audit_failure_count": 5,
+  "reviewer_claimed_acceptances": [
+    {
+      "event_id": "e0020",
+      "round": 6,
+      "answer": "2",
+      "audit_errors": [
+        "missing_required_acceptance_checks",
+        "unverified_or_refuted_acceptance"
+      ]
+    },
+    {
+      "event_id": "e0030",
+      "round": 9,
+      "answer": "2",
+      "audit_errors": [
+        "missing_required_acceptance_checks",
+        "unverified_or_refuted_acceptance"
+      ]
+    },
+    {
+      "event_id": "e0040",
+      "round": 12,
+      "answer": "2",
+      "audit_errors": [
+        "missing_required_acceptance_checks",
+        "unverified_or_refuted_acceptance"
+      ]
+    },
+    {
+      "event_id": "e0050",
+      "round": 15,
+      "answer": "2",
+      "audit_errors": [
+        "missing_required_acceptance_checks",
+        "unverified_or_refuted_acceptance"
+      ]
+    },
+    {
+      "event_id": "e0060",
+      "round": 18,
+      "answer": "2",
+      "audit_errors": [
+        "missing_required_acceptance_checks",
+        "unverified_or_refuted_acceptance"
+      ]
+    }
+  ],
+  "reference_hint_delivered": false,
+  "cost_usd": 0.6082248999999998,
+  "unknown_call_reserved_usd": 0.0,
+  "tokens": 1474452,
+  "elapsed_seconds": 530.5292865410447
+}

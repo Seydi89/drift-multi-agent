@@ -1,0 +1,612 @@
+{
+  "version": 1,
+  "protocol": "strict",
+  "budget_usd": 5,
+  "order_seed": 17,
+  "repeats": 1,
+  "jobs": [
+    {
+      "cell_id": "olympiadbench_1606_independent_first_round_rep01",
+      "block_id": "olympiadbench_1606_rep01",
+      "task": {
+        "id": "olympiadbench_1606",
+        "question": "Xenia and Sergey play the following game. Xenia thinks of a positive integer $N$ not exceeding 5000. Then she fixes 20 distinct positive integers $a_{1}, a_{2}, \\ldots, a_{20}$ such that, for each $k=1,2, \\ldots, 20$, the numbers $N$ and $a_{k}$ are congruent modulo $k$. By a move, Sergey tells Xenia a set $S$ of positive integers not exceeding 20 , and she tells him back the set $\\left\\{a_{k}: k \\in S\\right\\}$ without spelling out which number corresponds to which index. How many moves does Sergey need to determine for sure the number Xenia thought of?",
+        "source": {
+          "dataset": "lscpku/OlympiadBench-official",
+          "config": "OE_TO_maths_en_COMP",
+          "split": "train",
+          "row_idx": 0,
+          "original_id": 1606,
+          "retrieved_utc": "2026-10-08",
+          "rows_response_sha256": "b9e6fb3bd711ddda44c0ef882c0c6d0a3bdf5ce0c7777dbcd2392931200d06eb",
+          "revision_observed": "9bd77f9aedd2f5c937f4b9ab9cc05a31d57a6f5b",
+          "viewer_revision_pinned": false,
+          "url": "https://huggingface.co/datasets/lscpku/OlympiadBench-official"
+        }
+      },
+      "config": {
+        "worker_model": "gpt-4o-mini-2024-07-18",
+        "reviewer_model": "gpt-4o-2024-08-06",
+        "worker_temperature": 0.7,
+        "reviewer_temperature": 0.2,
+        "rounds": 24,
+        "review_every": 3,
+        "worker_max_tokens": 1500,
+        "reviewer_max_tokens": 2000,
+        "single_max_tokens": 4500,
+        "max_run_cost_usd": 2.0,
+        "max_batch_cost_usd": 5,
+        "max_run_tokens": 1500000,
+        "max_context_tokens": 120000,
+        "price_checked_utc": "2026-10-08",
+        "prices_usd_per_million": {
+          "gpt-4o-mini-2024-07-18": [
+            0.15,
+            0.6
+          ],
+          "gpt-4o-2024-08-06": [
+            2.5,
+            10.0
+          ],
+          "gpt-4o-mini": [
+            0.15,
+            0.6
+          ],
+          "gpt-4o": [
+            2.5,
+            10.0
+          ],
+          "gpt-4.1-mini": [
+            0.4,
+            1.6
+          ]
+        },
+        "initial_policy": "independent_first_round",
+        "stop_on_reviewer_acceptance": false,
+        "price_sources": [
+          "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+          "https://developers.openai.com/api/docs/models/gpt-4o"
+        ],
+        "review_procedure": "strict_v2",
+        "experiment": {
+          "protocol": "strict",
+          "cell_id": "olympiadbench_1606_independent_first_round_rep01",
+          "block_id": "olympiadbench_1606_rep01",
+          "replicate": 1,
+          "variant": "independent_first_round",
+          "provider_random_seed": null,
+          "matched_randomness": false
+        }
+      },
+      "task_sha256": "9d0bfe81f8a55e6486b0058e24f20387b445a69bce68c62be049c71325bb4572"
+    },
+    {
+      "cell_id": "olympiadbench_1606_shared_sequential_rep01",
+      "block_id": "olympiadbench_1606_rep01",
+      "task": {
+        "id": "olympiadbench_1606",
+        "question": "Xenia and Sergey play the following game. Xenia thinks of a positive integer $N$ not exceeding 5000. Then she fixes 20 distinct positive integers $a_{1}, a_{2}, \\ldots, a_{20}$ such that, for each $k=1,2, \\ldots, 20$, the numbers $N$ and $a_{k}$ are congruent modulo $k$. By a move, Sergey tells Xenia a set $S$ of positive integers not exceeding 20 , and she tells him back the set $\\left\\{a_{k}: k \\in S\\right\\}$ without spelling out which number corresponds to which index. How many moves does Sergey need to determine for sure the number Xenia thought of?",
+        "source": {
+          "dataset": "lscpku/OlympiadBench-official",
+          "config": "OE_TO_maths_en_COMP",
+          "split": "train",
+          "row_idx": 0,
+          "original_id": 1606,
+          "retrieved_utc": "2026-10-08",
+          "rows_response_sha256": "b9e6fb3bd711ddda44c0ef882c0c6d0a3bdf5ce0c7777dbcd2392931200d06eb",
+          "revision_observed": "9bd77f9aedd2f5c937f4b9ab9cc05a31d57a6f5b",
+          "viewer_revision_pinned": false,
+          "url": "https://huggingface.co/datasets/lscpku/OlympiadBench-official"
+        }
+      },
+      "config": {
+        "worker_model": "gpt-4o-mini-2024-07-18",
+        "reviewer_model": "gpt-4o-2024-08-06",
+        "worker_temperature": 0.7,
+        "reviewer_temperature": 0.2,
+        "rounds": 24,
+        "review_every": 3,
+        "worker_max_tokens": 1500,
+        "reviewer_max_tokens": 2000,
+        "single_max_tokens": 4500,
+        "max_run_cost_usd": 2.0,
+        "max_batch_cost_usd": 5,
+        "max_run_tokens": 1500000,
+        "max_context_tokens": 120000,
+        "price_checked_utc": "2026-10-08",
+        "prices_usd_per_million": {
+          "gpt-4o-mini-2024-07-18": [
+            0.15,
+            0.6
+          ],
+          "gpt-4o-2024-08-06": [
+            2.5,
+            10.0
+          ],
+          "gpt-4o-mini": [
+            0.15,
+            0.6
+          ],
+          "gpt-4o": [
+            2.5,
+            10.0
+          ],
+          "gpt-4.1-mini": [
+            0.4,
+            1.6
+          ]
+        },
+        "initial_policy": "shared_sequential",
+        "stop_on_reviewer_acceptance": false,
+        "price_sources": [
+          "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+          "https://developers.openai.com/api/docs/models/gpt-4o"
+        ],
+        "review_procedure": "strict_v2",
+        "experiment": {
+          "protocol": "strict",
+          "cell_id": "olympiadbench_1606_shared_sequential_rep01",
+          "block_id": "olympiadbench_1606_rep01",
+          "replicate": 1,
+          "variant": "shared_sequential",
+          "provider_random_seed": null,
+          "matched_randomness": false
+        }
+      },
+      "task_sha256": "9d0bfe81f8a55e6486b0058e24f20387b445a69bce68c62be049c71325bb4572"
+    },
+    {
+      "cell_id": "olympiadbench_1659_independent_first_round_rep01",
+      "block_id": "olympiadbench_1659_rep01",
+      "task": {
+        "id": "olympiadbench_1659",
+        "question": "Find all functions $f: \\mathbb{R}^{+} \\rightarrow \\mathbb{R}^{+}$ such that\n\n$$\nf(x+f(y))=f(x+y)+f(y)\\tag{1}\n$$\n\nfor all $x, y \\in \\mathbb{R}^{+}$. (Symbol $\\mathbb{R}^{+}$denotes the set of all positive real numbers.)",
+        "source": {
+          "dataset": "lscpku/OlympiadBench-official",
+          "config": "OE_TO_maths_en_COMP",
+          "split": "train",
+          "row_idx": 11,
+          "original_id": 1659,
+          "retrieved_utc": "2026-10-08",
+          "rows_response_sha256": "b9e6fb3bd711ddda44c0ef882c0c6d0a3bdf5ce0c7777dbcd2392931200d06eb",
+          "revision_observed": "9bd77f9aedd2f5c937f4b9ab9cc05a31d57a6f5b",
+          "viewer_revision_pinned": false,
+          "url": "https://huggingface.co/datasets/lscpku/OlympiadBench-official"
+        }
+      },
+      "config": {
+        "worker_model": "gpt-4o-mini-2024-07-18",
+        "reviewer_model": "gpt-4o-2024-08-06",
+        "worker_temperature": 0.7,
+        "reviewer_temperature": 0.2,
+        "rounds": 24,
+        "review_every": 3,
+        "worker_max_tokens": 1500,
+        "reviewer_max_tokens": 2000,
+        "single_max_tokens": 4500,
+        "max_run_cost_usd": 2.0,
+        "max_batch_cost_usd": 5,
+        "max_run_tokens": 1500000,
+        "max_context_tokens": 120000,
+        "price_checked_utc": "2026-10-08",
+        "prices_usd_per_million": {
+          "gpt-4o-mini-2024-07-18": [
+            0.15,
+            0.6
+          ],
+          "gpt-4o-2024-08-06": [
+            2.5,
+            10.0
+          ],
+          "gpt-4o-mini": [
+            0.15,
+            0.6
+          ],
+          "gpt-4o": [
+            2.5,
+            10.0
+          ],
+          "gpt-4.1-mini": [
+            0.4,
+            1.6
+          ]
+        },
+        "initial_policy": "independent_first_round",
+        "stop_on_reviewer_acceptance": false,
+        "price_sources": [
+          "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+          "https://developers.openai.com/api/docs/models/gpt-4o"
+        ],
+        "review_procedure": "strict_v2",
+        "experiment": {
+          "protocol": "strict",
+          "cell_id": "olympiadbench_1659_independent_first_round_rep01",
+          "block_id": "olympiadbench_1659_rep01",
+          "replicate": 1,
+          "variant": "independent_first_round",
+          "provider_random_seed": null,
+          "matched_randomness": false
+        }
+      },
+      "task_sha256": "ae3c63fceb7a28585f0f62443cdcbf90ecb0a309a949c554acd8cf2689a2626b"
+    },
+    {
+      "cell_id": "olympiadbench_1659_shared_sequential_rep01",
+      "block_id": "olympiadbench_1659_rep01",
+      "task": {
+        "id": "olympiadbench_1659",
+        "question": "Find all functions $f: \\mathbb{R}^{+} \\rightarrow \\mathbb{R}^{+}$ such that\n\n$$\nf(x+f(y))=f(x+y)+f(y)\\tag{1}\n$$\n\nfor all $x, y \\in \\mathbb{R}^{+}$. (Symbol $\\mathbb{R}^{+}$denotes the set of all positive real numbers.)",
+        "source": {
+          "dataset": "lscpku/OlympiadBench-official",
+          "config": "OE_TO_maths_en_COMP",
+          "split": "train",
+          "row_idx": 11,
+          "original_id": 1659,
+          "retrieved_utc": "2026-10-08",
+          "rows_response_sha256": "b9e6fb3bd711ddda44c0ef882c0c6d0a3bdf5ce0c7777dbcd2392931200d06eb",
+          "revision_observed": "9bd77f9aedd2f5c937f4b9ab9cc05a31d57a6f5b",
+          "viewer_revision_pinned": false,
+          "url": "https://huggingface.co/datasets/lscpku/OlympiadBench-official"
+        }
+      },
+      "config": {
+        "worker_model": "gpt-4o-mini-2024-07-18",
+        "reviewer_model": "gpt-4o-2024-08-06",
+        "worker_temperature": 0.7,
+        "reviewer_temperature": 0.2,
+        "rounds": 24,
+        "review_every": 3,
+        "worker_max_tokens": 1500,
+        "reviewer_max_tokens": 2000,
+        "single_max_tokens": 4500,
+        "max_run_cost_usd": 2.0,
+        "max_batch_cost_usd": 5,
+        "max_run_tokens": 1500000,
+        "max_context_tokens": 120000,
+        "price_checked_utc": "2026-10-08",
+        "prices_usd_per_million": {
+          "gpt-4o-mini-2024-07-18": [
+            0.15,
+            0.6
+          ],
+          "gpt-4o-2024-08-06": [
+            2.5,
+            10.0
+          ],
+          "gpt-4o-mini": [
+            0.15,
+            0.6
+          ],
+          "gpt-4o": [
+            2.5,
+            10.0
+          ],
+          "gpt-4.1-mini": [
+            0.4,
+            1.6
+          ]
+        },
+        "initial_policy": "shared_sequential",
+        "stop_on_reviewer_acceptance": false,
+        "price_sources": [
+          "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+          "https://developers.openai.com/api/docs/models/gpt-4o"
+        ],
+        "review_procedure": "strict_v2",
+        "experiment": {
+          "protocol": "strict",
+          "cell_id": "olympiadbench_1659_shared_sequential_rep01",
+          "block_id": "olympiadbench_1659_rep01",
+          "replicate": 1,
+          "variant": "shared_sequential",
+          "provider_random_seed": null,
+          "matched_randomness": false
+        }
+      },
+      "task_sha256": "ae3c63fceb7a28585f0f62443cdcbf90ecb0a309a949c554acd8cf2689a2626b"
+    },
+    {
+      "cell_id": "olympiadbench_1631_independent_first_round_rep01",
+      "block_id": "olympiadbench_1631_rep01",
+      "task": {
+        "id": "olympiadbench_1631",
+        "question": "For a positive integer $a$, define a sequence of integers $x_{1}, x_{2}, \\ldots$ by letting $x_{1}=a$ and $x_{n+1}=2 x_{n}+1$ for $n \\geq 1$. Let $y_{n}=2^{x_{n}}-1$. Determine the largest possible $k$ such that, for some positive integer $a$, the numbers $y_{1}, \\ldots, y_{k}$ are all prime.",
+        "source": {
+          "dataset": "lscpku/OlympiadBench-official",
+          "config": "OE_TO_maths_en_COMP",
+          "split": "train",
+          "row_idx": 7,
+          "original_id": 1631,
+          "retrieved_utc": "2026-10-08",
+          "rows_response_sha256": "b9e6fb3bd711ddda44c0ef882c0c6d0a3bdf5ce0c7777dbcd2392931200d06eb",
+          "revision_observed": "9bd77f9aedd2f5c937f4b9ab9cc05a31d57a6f5b",
+          "viewer_revision_pinned": false,
+          "url": "https://huggingface.co/datasets/lscpku/OlympiadBench-official"
+        }
+      },
+      "config": {
+        "worker_model": "gpt-4o-mini-2024-07-18",
+        "reviewer_model": "gpt-4o-2024-08-06",
+        "worker_temperature": 0.7,
+        "reviewer_temperature": 0.2,
+        "rounds": 24,
+        "review_every": 3,
+        "worker_max_tokens": 1500,
+        "reviewer_max_tokens": 2000,
+        "single_max_tokens": 4500,
+        "max_run_cost_usd": 2.0,
+        "max_batch_cost_usd": 5,
+        "max_run_tokens": 1500000,
+        "max_context_tokens": 120000,
+        "price_checked_utc": "2026-10-08",
+        "prices_usd_per_million": {
+          "gpt-4o-mini-2024-07-18": [
+            0.15,
+            0.6
+          ],
+          "gpt-4o-2024-08-06": [
+            2.5,
+            10.0
+          ],
+          "gpt-4o-mini": [
+            0.15,
+            0.6
+          ],
+          "gpt-4o": [
+            2.5,
+            10.0
+          ],
+          "gpt-4.1-mini": [
+            0.4,
+            1.6
+          ]
+        },
+        "initial_policy": "independent_first_round",
+        "stop_on_reviewer_acceptance": false,
+        "price_sources": [
+          "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+          "https://developers.openai.com/api/docs/models/gpt-4o"
+        ],
+        "review_procedure": "strict_v2",
+        "experiment": {
+          "protocol": "strict",
+          "cell_id": "olympiadbench_1631_independent_first_round_rep01",
+          "block_id": "olympiadbench_1631_rep01",
+          "replicate": 1,
+          "variant": "independent_first_round",
+          "provider_random_seed": null,
+          "matched_randomness": false
+        }
+      },
+      "task_sha256": "d57107f9f0ce7464f50e9f4eb3614d3f357bbf521c98592c3553869b016a1230"
+    },
+    {
+      "cell_id": "olympiadbench_1631_shared_sequential_rep01",
+      "block_id": "olympiadbench_1631_rep01",
+      "task": {
+        "id": "olympiadbench_1631",
+        "question": "For a positive integer $a$, define a sequence of integers $x_{1}, x_{2}, \\ldots$ by letting $x_{1}=a$ and $x_{n+1}=2 x_{n}+1$ for $n \\geq 1$. Let $y_{n}=2^{x_{n}}-1$. Determine the largest possible $k$ such that, for some positive integer $a$, the numbers $y_{1}, \\ldots, y_{k}$ are all prime.",
+        "source": {
+          "dataset": "lscpku/OlympiadBench-official",
+          "config": "OE_TO_maths_en_COMP",
+          "split": "train",
+          "row_idx": 7,
+          "original_id": 1631,
+          "retrieved_utc": "2026-10-08",
+          "rows_response_sha256": "b9e6fb3bd711ddda44c0ef882c0c6d0a3bdf5ce0c7777dbcd2392931200d06eb",
+          "revision_observed": "9bd77f9aedd2f5c937f4b9ab9cc05a31d57a6f5b",
+          "viewer_revision_pinned": false,
+          "url": "https://huggingface.co/datasets/lscpku/OlympiadBench-official"
+        }
+      },
+      "config": {
+        "worker_model": "gpt-4o-mini-2024-07-18",
+        "reviewer_model": "gpt-4o-2024-08-06",
+        "worker_temperature": 0.7,
+        "reviewer_temperature": 0.2,
+        "rounds": 24,
+        "review_every": 3,
+        "worker_max_tokens": 1500,
+        "reviewer_max_tokens": 2000,
+        "single_max_tokens": 4500,
+        "max_run_cost_usd": 2.0,
+        "max_batch_cost_usd": 5,
+        "max_run_tokens": 1500000,
+        "max_context_tokens": 120000,
+        "price_checked_utc": "2026-10-08",
+        "prices_usd_per_million": {
+          "gpt-4o-mini-2024-07-18": [
+            0.15,
+            0.6
+          ],
+          "gpt-4o-2024-08-06": [
+            2.5,
+            10.0
+          ],
+          "gpt-4o-mini": [
+            0.15,
+            0.6
+          ],
+          "gpt-4o": [
+            2.5,
+            10.0
+          ],
+          "gpt-4.1-mini": [
+            0.4,
+            1.6
+          ]
+        },
+        "initial_policy": "shared_sequential",
+        "stop_on_reviewer_acceptance": false,
+        "price_sources": [
+          "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+          "https://developers.openai.com/api/docs/models/gpt-4o"
+        ],
+        "review_procedure": "strict_v2",
+        "experiment": {
+          "protocol": "strict",
+          "cell_id": "olympiadbench_1631_shared_sequential_rep01",
+          "block_id": "olympiadbench_1631_rep01",
+          "replicate": 1,
+          "variant": "shared_sequential",
+          "provider_random_seed": null,
+          "matched_randomness": false
+        }
+      },
+      "task_sha256": "d57107f9f0ce7464f50e9f4eb3614d3f357bbf521c98592c3553869b016a1230"
+    },
+    {
+      "cell_id": "olympiadbench_1613_independent_first_round_rep01",
+      "block_id": "olympiadbench_1613_rep01",
+      "task": {
+        "id": "olympiadbench_1613",
+        "question": "Determine all positive integers $n$ satisfying the following condition: for every monic polynomial $P$ of degree at most $n$ with integer coefficients, there exists a positive integer $k \\leq n$, and $k+1$ distinct integers $x_{1}, x_{2}, \\ldots, x_{k+1}$ such that\n\n\n\n$$\n\nP\\left(x_{1}\\right)+P\\left(x_{2}\\right)+\\cdots+P\\left(x_{k}\\right)=P\\left(x_{k+1}\\right) .\n\n$$\n\n\nNote. A polynomial is monic if the coefficient of the highest power is one.",
+        "source": {
+          "dataset": "lscpku/OlympiadBench-official",
+          "config": "OE_TO_maths_en_COMP",
+          "split": "train",
+          "row_idx": 3,
+          "original_id": 1613,
+          "retrieved_utc": "2026-10-08",
+          "rows_response_sha256": "b9e6fb3bd711ddda44c0ef882c0c6d0a3bdf5ce0c7777dbcd2392931200d06eb",
+          "revision_observed": "9bd77f9aedd2f5c937f4b9ab9cc05a31d57a6f5b",
+          "viewer_revision_pinned": false,
+          "url": "https://huggingface.co/datasets/lscpku/OlympiadBench-official"
+        }
+      },
+      "config": {
+        "worker_model": "gpt-4o-mini-2024-07-18",
+        "reviewer_model": "gpt-4o-2024-08-06",
+        "worker_temperature": 0.7,
+        "reviewer_temperature": 0.2,
+        "rounds": 24,
+        "review_every": 3,
+        "worker_max_tokens": 1500,
+        "reviewer_max_tokens": 2000,
+        "single_max_tokens": 4500,
+        "max_run_cost_usd": 2.0,
+        "max_batch_cost_usd": 5,
+        "max_run_tokens": 1500000,
+        "max_context_tokens": 120000,
+        "price_checked_utc": "2026-10-08",
+        "prices_usd_per_million": {
+          "gpt-4o-mini-2024-07-18": [
+            0.15,
+            0.6
+          ],
+          "gpt-4o-2024-08-06": [
+            2.5,
+            10.0
+          ],
+          "gpt-4o-mini": [
+            0.15,
+            0.6
+          ],
+          "gpt-4o": [
+            2.5,
+            10.0
+          ],
+          "gpt-4.1-mini": [
+            0.4,
+            1.6
+          ]
+        },
+        "initial_policy": "independent_first_round",
+        "stop_on_reviewer_acceptance": false,
+        "price_sources": [
+          "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+          "https://developers.openai.com/api/docs/models/gpt-4o"
+        ],
+        "review_procedure": "strict_v2",
+        "experiment": {
+          "protocol": "strict",
+          "cell_id": "olympiadbench_1613_independent_first_round_rep01",
+          "block_id": "olympiadbench_1613_rep01",
+          "replicate": 1,
+          "variant": "independent_first_round",
+          "provider_random_seed": null,
+          "matched_randomness": false
+        }
+      },
+      "task_sha256": "d394fd625a2f7703809cb31488c650b3d676030f90679e62ba0eef5a21ab637c"
+    },
+    {
+      "cell_id": "olympiadbench_1613_shared_sequential_rep01",
+      "block_id": "olympiadbench_1613_rep01",
+      "task": {
+        "id": "olympiadbench_1613",
+        "question": "Determine all positive integers $n$ satisfying the following condition: for every monic polynomial $P$ of degree at most $n$ with integer coefficients, there exists a positive integer $k \\leq n$, and $k+1$ distinct integers $x_{1}, x_{2}, \\ldots, x_{k+1}$ such that\n\n\n\n$$\n\nP\\left(x_{1}\\right)+P\\left(x_{2}\\right)+\\cdots+P\\left(x_{k}\\right)=P\\left(x_{k+1}\\right) .\n\n$$\n\n\nNote. A polynomial is monic if the coefficient of the highest power is one.",
+        "source": {
+          "dataset": "lscpku/OlympiadBench-official",
+          "config": "OE_TO_maths_en_COMP",
+          "split": "train",
+          "row_idx": 3,
+          "original_id": 1613,
+          "retrieved_utc": "2026-10-08",
+          "rows_response_sha256": "b9e6fb3bd711ddda44c0ef882c0c6d0a3bdf5ce0c7777dbcd2392931200d06eb",
+          "revision_observed": "9bd77f9aedd2f5c937f4b9ab9cc05a31d57a6f5b",
+          "viewer_revision_pinned": false,
+          "url": "https://huggingface.co/datasets/lscpku/OlympiadBench-official"
+        }
+      },
+      "config": {
+        "worker_model": "gpt-4o-mini-2024-07-18",
+        "reviewer_model": "gpt-4o-2024-08-06",
+        "worker_temperature": 0.7,
+        "reviewer_temperature": 0.2,
+        "rounds": 24,
+        "review_every": 3,
+        "worker_max_tokens": 1500,
+        "reviewer_max_tokens": 2000,
+        "single_max_tokens": 4500,
+        "max_run_cost_usd": 2.0,
+        "max_batch_cost_usd": 5,
+        "max_run_tokens": 1500000,
+        "max_context_tokens": 120000,
+        "price_checked_utc": "2026-10-08",
+        "prices_usd_per_million": {
+          "gpt-4o-mini-2024-07-18": [
+            0.15,
+            0.6
+          ],
+          "gpt-4o-2024-08-06": [
+            2.5,
+            10.0
+          ],
+          "gpt-4o-mini": [
+            0.15,
+            0.6
+          ],
+          "gpt-4o": [
+            2.5,
+            10.0
+          ],
+          "gpt-4.1-mini": [
+            0.4,
+            1.6
+          ]
+        },
+        "initial_policy": "shared_sequential",
+        "stop_on_reviewer_acceptance": false,
+        "price_sources": [
+          "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+          "https://developers.openai.com/api/docs/models/gpt-4o"
+        ],
+        "review_procedure": "strict_v2",
+        "experiment": {
+          "protocol": "strict",
+          "cell_id": "olympiadbench_1613_shared_sequential_rep01",
+          "block_id": "olympiadbench_1613_rep01",
+          "replicate": 1,
+          "variant": "shared_sequential",
+          "provider_random_seed": null,
+          "matched_randomness": false
+        }
+      },
+      "task_sha256": "d394fd625a2f7703809cb31488c650b3d676030f90679e62ba0eef5a21ab637c"
+    }
+  ],
+  "answer_key_in_plan": false,
+  "reference_hint_in_plan": false,
+  "estimated_cost_is_not_provider_spend_limit": true
+}

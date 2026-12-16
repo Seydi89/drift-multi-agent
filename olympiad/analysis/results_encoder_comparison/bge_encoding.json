@@ -1,0 +1,11 @@
+{
+  "model": "BAAI/bge-base-en-v1.5",
+  "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+  "texts_sha256": "2d745d620d4a9c5e9f92ed70d7d45302062b6e229b0d4cb964ceadcefec7c083",
+  "dtype": "float32",
+  "pooling": "CLS per chunk, normalize each, content-token-weighted mean, normalize again",
+  "chunk_content_tokens": 254,
+  "prompt": "",
+  "truncation": false,
+  "torch": "2.14.1+cpu"
+}

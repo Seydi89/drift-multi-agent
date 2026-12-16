@@ -1,0 +1,12 @@
+{
+  "relation_sha256": "d9fbb75b319b4980e9d5a4b9a204d9c8f0c636ba61949021f48f383d8f3c2243",
+  "computed_before_topology": true,
+  "window_messages": 6,
+  "cutoffs": [
+    6,
+    9,
+    12,
+    15
+  ],
+  "selection": "No barcode or embedding based relation selection. DRAFT issue-continuity encoding; not validated extraction."
+}

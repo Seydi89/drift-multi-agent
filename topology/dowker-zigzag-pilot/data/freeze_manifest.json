@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "measured_features": false,
+  "created_before_embedding_or_PH": true,
+  "independent_roots": 2,
+  "episodes": 8,
+  "selection": "First two unique MetaGPT ProgramDev tasks in release order with string logs <=18000 characters and initial coder/tester/reviewer messages. No topology, embeddings, or outcome-based filtering. Third eligible task not included: pilot capped at two roots.",
+  "full_source_sha256": "d636ac63dfc1c6af2d312e862f4b7d383b62d3898d431ccd0e7a79d21d85406f",
+  "files": {
+    "author_labels.json": "846571608dd9e15bf22b7b568a44588f34db50c9455c163818f1b12f8453ebc8",
+    "blind_cases.json": "6ea2984fd28eed1d1cea857d2e7c5499f04dede2899cc06b762bdc7a79e7a017",
+    "blind_key.json": "b6ebe21ec375aee4c0b244188dbe0c0f5524ebcb7f655a8db4538d868426b8b4",
+    "blind_review.md": "445f30a6468524da8f59ecfeb6eec7b5884b4d84e655e20adf59f73d0ded9d4f",
+    "edit_log.json": "ffa0f6838589a86c3a9f05c98bab95855d123af745d323ca6fcd65c7cdfeec32",
+    "episodes.json": "22181180485551864dc66ae92ab2206501080ba43aa69077900bb115f2c2e765",
+    "original_records.json": "7f87b0a59c32ec5265f5ed9e28d54cb16dcc3bb27e36ef5830174fc0c0f58f0b",
+    "review_form.json": "3c1d5661ecf6c2840282812b891d9756bc9c669b2069a7793e811521a951bb1c"
+  }
+}

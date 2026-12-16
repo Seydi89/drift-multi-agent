@@ -1,0 +1,66 @@
+{
+  "requested_cells": 8,
+  "started_cells": 8,
+  "unstarted_cells": [],
+  "cost_including_unknown_reserve": 4.791753,
+  "cells": [
+    {
+      "cell_id": "olympiadbench_1606_independent_first_round_rep01",
+      "status": "round_limit",
+      "cost_including_unknown_reserve": 0.5849312999999999,
+      "previously_started": true,
+      "continued_audit_stop": true
+    },
+    {
+      "cell_id": "olympiadbench_1606_shared_sequential_rep01",
+      "status": "token_budget",
+      "cost_including_unknown_reserve": 0.56835325,
+      "previously_started": false,
+      "continued_audit_stop": false
+    },
+    {
+      "cell_id": "olympiadbench_1659_independent_first_round_rep01",
+      "status": "round_limit",
+      "cost_including_unknown_reserve": 0.6332454000000002,
+      "previously_started": false,
+      "continued_audit_stop": false
+    },
+    {
+      "cell_id": "olympiadbench_1659_shared_sequential_rep01",
+      "status": "round_limit",
+      "cost_including_unknown_reserve": 0.57226025,
+      "previously_started": false,
+      "continued_audit_stop": false
+    },
+    {
+      "cell_id": "olympiadbench_1631_independent_first_round_rep01",
+      "status": "token_budget",
+      "cost_including_unknown_reserve": 0.6082248999999998,
+      "previously_started": false,
+      "continued_audit_stop": false
+    },
+    {
+      "cell_id": "olympiadbench_1631_shared_sequential_rep01",
+      "status": "token_budget",
+      "cost_including_unknown_reserve": 0.6144803500000001,
+      "previously_started": false,
+      "continued_audit_stop": false
+    },
+    {
+      "cell_id": "olympiadbench_1613_independent_first_round_rep01",
+      "status": "round_limit",
+      "cost_including_unknown_reserve": 0.6225695499999999,
+      "previously_started": false,
+      "continued_audit_stop": false
+    },
+    {
+      "cell_id": "olympiadbench_1613_shared_sequential_rep01",
+      "status": "token_budget",
+      "cost_including_unknown_reserve": 0.587688,
+      "previously_started": false,
+      "continued_audit_stop": false
+    }
+  ],
+  "dry_run": false,
+  "all_cells_started": true
+}

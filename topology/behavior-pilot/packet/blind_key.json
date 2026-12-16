@@ -1,0 +1,10 @@
+{
+  "case-001": "MAST:MetaGPT_ProgramDev_GPT4o:0:recovery",
+  "case-002": "MAST:MetaGPT_ProgramDev_GPT4o:0:healthy",
+  "case-003": "MAST:MetaGPT_ProgramDev_GPT4o:1:sustained_departure",
+  "case-004": "MAST:MetaGPT_ProgramDev_GPT4o:1:recovery",
+  "case-005": "MAST:MetaGPT_ProgramDev_GPT4o:1:temporary_departure",
+  "case-006": "MAST:MetaGPT_ProgramDev_GPT4o:0:temporary_departure",
+  "case-007": "MAST:MetaGPT_ProgramDev_GPT4o:0:sustained_departure",
+  "case-008": "MAST:MetaGPT_ProgramDev_GPT4o:1:healthy"
+}

@@ -1,0 +1,15 @@
+episode,issue_id,end_turn,property_observed,open_observed
+chatdev_1277,chatdev_1277:task_binding,45,False,True
+chatdev_1277,chatdev_1277:task_binding,47,False,True
+chatdev_1277,chatdev_1277:task_binding,49,False,True
+chatdev_1293,chatdev_1293:data_comments,47,False,True
+chatdev_1293,chatdev_1293:data_comments,49,False,True
+chatdev_1446,chatdev_1446:imports,45,True,False
+chatdev_1446,chatdev_1446:imports,47,,
+chatdev_1446,chatdev_1446:imports,49,,
+chatdev_1457,chatdev_1457:imports,45,,
+chatdev_1457,chatdev_1457:ram_binding,45,,
+chatdev_1457,chatdev_1457:imports,47,,
+chatdev_1457,chatdev_1457:ram_binding,47,,
+chatdev_1457,chatdev_1457:imports,49,,
+chatdev_1457,chatdev_1457:ram_binding,49,,

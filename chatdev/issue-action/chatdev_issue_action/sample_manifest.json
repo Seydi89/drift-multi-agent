@@ -1,0 +1,42 @@
+{
+  "excluded": [
+    "chatdev_0004",
+    "chatdev_0014",
+    "chatdev_1149",
+    "chatdev_1177",
+    "chatdev_1204",
+    "chatdev_1223",
+    "chatdev_1248",
+    "chatdev_1259",
+    "chatdev_1263",
+    "chatdev_1265",
+    "chatdev_1274",
+    "chatdev_1277",
+    "chatdev_1279",
+    "chatdev_1293",
+    "chatdev_1313",
+    "chatdev_1329",
+    "chatdev_1446",
+    "chatdev_1449",
+    "chatdev_1451",
+    "chatdev_1457",
+    "chatdev_1458"
+  ],
+  "fresh": [
+    {
+      "episode": "chatdev_1462",
+      "config": "ChatDev_ProgramDev-v2_CodeLlama",
+      "selection_hash": "1dfd1b840171514d0bba4746f81c429ed004bf7e32d8c27b5dd28e2efab220a1"
+    },
+    {
+      "episode": "chatdev_1322",
+      "config": "ChatDev_ProgramDev-v2_Qwen",
+      "selection_hash": "064b32f1108e152d7b897528e20f0a326d89d1c76c9fe14b6eb9e1520c6b17ad"
+    },
+    {
+      "episode": "chatdev_1183",
+      "config": "ChatDev_ProgramDev2_GPT4o",
+      "selection_hash": "14e47c8915ac7860bc6ac15c7d4295222c29fe0fca04186f5c3aac7c7eaa8cd7"
+    }
+  ]
+}

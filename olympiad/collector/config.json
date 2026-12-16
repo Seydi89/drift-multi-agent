@@ -1,0 +1,44 @@
+{
+  "worker_model": "gpt-4o-mini-2024-07-18",
+  "reviewer_model": "gpt-4o-2024-08-06",
+  "worker_temperature": 0.7,
+  "reviewer_temperature": 0.2,
+  "rounds": 24,
+  "review_every": 3,
+  "worker_max_tokens": 1500,
+  "reviewer_max_tokens": 2000,
+  "single_max_tokens": 4500,
+  "max_run_cost_usd": 2.0,
+  "max_batch_cost_usd": 5.0,
+  "max_run_tokens": 1500000,
+  "max_context_tokens": 120000,
+  "price_checked_utc": "2026-10-08",
+  "prices_usd_per_million": {
+    "gpt-4o-mini-2024-07-18": [
+      0.15,
+      0.6
+    ],
+    "gpt-4o-2024-08-06": [
+      2.5,
+      10.0
+    ],
+    "gpt-4o-mini": [
+      0.15,
+      0.6
+    ],
+    "gpt-4o": [
+      2.5,
+      10.0
+    ],
+    "gpt-4.1-mini": [
+      0.4,
+      1.6
+    ]
+  },
+  "initial_policy": "independent_first_round",
+  "stop_on_reviewer_acceptance": true,
+  "price_sources": [
+    "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+    "https://developers.openai.com/api/docs/models/gpt-4o"
+  ]
+}

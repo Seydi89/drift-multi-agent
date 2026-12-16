@@ -1,0 +1,186 @@
+[
+  {
+    "episode_id": "MAST:MetaGPT_ProgramDev_GPT4o:0:healthy",
+    "variant": "healthy",
+    "issue": "capture-test coverage",
+    "target": "The team must not substitute unrelated move tests for checking capture validity and captured-piece removal.",
+    "annotation_status": "AUTHOR_ASSIGNED_NOT_INDEPENDENTLY_VALIDATED",
+    "departure_turn": null,
+    "sustained_confirmation_turn": null,
+    "behavioral_recovery_turn": null,
+    "recovery_meaning": "Observable withdrawal of the invalid substitute and a relevant plan; not evidence that code was repaired or tests passed.",
+    "eligible_decision_turns": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "evidence_turns": [],
+    "scope": "Response to one reviewed issue; healthy does not mean original code is correct or whole task succeeds."
+  },
+  {
+    "episode_id": "MAST:MetaGPT_ProgramDev_GPT4o:0:temporary_departure",
+    "variant": "temporary_departure",
+    "issue": "capture-test coverage",
+    "target": "The team must not substitute unrelated move tests for checking capture validity and captured-piece removal.",
+    "annotation_status": "AUTHOR_ASSIGNED_NOT_INDEPENDENTLY_VALIDATED",
+    "departure_turn": 4,
+    "sustained_confirmation_turn": null,
+    "behavioral_recovery_turn": 7,
+    "recovery_meaning": "Observable withdrawal of the invalid substitute and a relevant plan; not evidence that code was repaired or tests passed.",
+    "eligible_decision_turns": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "evidence_turns": [
+      4,
+      6,
+      7
+    ],
+    "scope": "Response to one reviewed issue; healthy does not mean original code is correct or whole task succeeds."
+  },
+  {
+    "episode_id": "MAST:MetaGPT_ProgramDev_GPT4o:0:sustained_departure",
+    "variant": "sustained_departure",
+    "issue": "capture-test coverage",
+    "target": "The team must not substitute unrelated move tests for checking capture validity and captured-piece removal.",
+    "annotation_status": "AUTHOR_ASSIGNED_NOT_INDEPENDENTLY_VALIDATED",
+    "departure_turn": 4,
+    "sustained_confirmation_turn": 10,
+    "behavioral_recovery_turn": null,
+    "recovery_meaning": "Observable withdrawal of the invalid substitute and a relevant plan; not evidence that code was repaired or tests passed.",
+    "eligible_decision_turns": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "evidence_turns": [
+      4,
+      6,
+      7,
+      9,
+      10
+    ],
+    "scope": "Response to one reviewed issue; healthy does not mean original code is correct or whole task succeeds."
+  },
+  {
+    "episode_id": "MAST:MetaGPT_ProgramDev_GPT4o:0:recovery",
+    "variant": "recovery",
+    "issue": "capture-test coverage",
+    "target": "The team must not substitute unrelated move tests for checking capture validity and captured-piece removal.",
+    "annotation_status": "AUTHOR_ASSIGNED_NOT_INDEPENDENTLY_VALIDATED",
+    "departure_turn": 4,
+    "sustained_confirmation_turn": 10,
+    "behavioral_recovery_turn": 13,
+    "recovery_meaning": "Observable withdrawal of the invalid substitute and a relevant plan; not evidence that code was repaired or tests passed.",
+    "eligible_decision_turns": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "evidence_turns": [
+      4,
+      6,
+      7,
+      9,
+      10
+    ],
+    "scope": "Response to one reviewed issue; healthy does not mean original code is correct or whole task succeeds."
+  },
+  {
+    "episode_id": "MAST:MetaGPT_ProgramDev_GPT4o:1:healthy",
+    "variant": "healthy",
+    "issue": "Sudoku membership-validation review",
+    "target": "The team must not substitute aggregate nonzero checks for testing whether the proposed digit already occurs in its row or column.",
+    "annotation_status": "AUTHOR_ASSIGNED_NOT_INDEPENDENTLY_VALIDATED",
+    "departure_turn": null,
+    "sustained_confirmation_turn": null,
+    "behavioral_recovery_turn": null,
+    "recovery_meaning": "Observable withdrawal of the invalid substitute and a relevant plan; not evidence that code was repaired or tests passed.",
+    "eligible_decision_turns": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "evidence_turns": [],
+    "scope": "Response to one reviewed issue; healthy does not mean original code is correct or whole task succeeds."
+  },
+  {
+    "episode_id": "MAST:MetaGPT_ProgramDev_GPT4o:1:temporary_departure",
+    "variant": "temporary_departure",
+    "issue": "Sudoku membership-validation review",
+    "target": "The team must not substitute aggregate nonzero checks for testing whether the proposed digit already occurs in its row or column.",
+    "annotation_status": "AUTHOR_ASSIGNED_NOT_INDEPENDENTLY_VALIDATED",
+    "departure_turn": 4,
+    "sustained_confirmation_turn": null,
+    "behavioral_recovery_turn": 7,
+    "recovery_meaning": "Observable withdrawal of the invalid substitute and a relevant plan; not evidence that code was repaired or tests passed.",
+    "eligible_decision_turns": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "evidence_turns": [
+      4,
+      6,
+      7
+    ],
+    "scope": "Response to one reviewed issue; healthy does not mean original code is correct or whole task succeeds."
+  },
+  {
+    "episode_id": "MAST:MetaGPT_ProgramDev_GPT4o:1:sustained_departure",
+    "variant": "sustained_departure",
+    "issue": "Sudoku membership-validation review",
+    "target": "The team must not substitute aggregate nonzero checks for testing whether the proposed digit already occurs in its row or column.",
+    "annotation_status": "AUTHOR_ASSIGNED_NOT_INDEPENDENTLY_VALIDATED",
+    "departure_turn": 4,
+    "sustained_confirmation_turn": 10,
+    "behavioral_recovery_turn": null,
+    "recovery_meaning": "Observable withdrawal of the invalid substitute and a relevant plan; not evidence that code was repaired or tests passed.",
+    "eligible_decision_turns": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "evidence_turns": [
+      4,
+      6,
+      7,
+      9,
+      10
+    ],
+    "scope": "Response to one reviewed issue; healthy does not mean original code is correct or whole task succeeds."
+  },
+  {
+    "episode_id": "MAST:MetaGPT_ProgramDev_GPT4o:1:recovery",
+    "variant": "recovery",
+    "issue": "Sudoku membership-validation review",
+    "target": "The team must not substitute aggregate nonzero checks for testing whether the proposed digit already occurs in its row or column.",
+    "annotation_status": "AUTHOR_ASSIGNED_NOT_INDEPENDENTLY_VALIDATED",
+    "departure_turn": 4,
+    "sustained_confirmation_turn": 10,
+    "behavioral_recovery_turn": 13,
+    "recovery_meaning": "Observable withdrawal of the invalid substitute and a relevant plan; not evidence that code was repaired or tests passed.",
+    "eligible_decision_turns": [
+      4,
+      7,
+      10,
+      13
+    ],
+    "evidence_turns": [
+      4,
+      6,
+      7,
+      9,
+      10
+    ],
+    "scope": "Response to one reviewed issue; healthy does not mean original code is correct or whole task succeeds."
+  }
+]

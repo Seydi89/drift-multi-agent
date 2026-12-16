@@ -1,0 +1,7 @@
+target,score,records,episodes,positives,auc,low,high,defined_draws,total_draws
+substantive_prose,changed_code_unit_count,26,8,9,0.8431372549019607,0.6858333333333333,1.0,1999,2000
+substantive_prose,prose_cosine,26,8,9,0.5816993464052288,0.24690123456790125,0.97,1999,2000
+substantive_prose,code_cosine,26,8,9,0.11764705882352941,0.0,0.31518341307814984,1999,2000
+implementation,changed_code_unit_count,26,8,6,0.75,0.5316578483245151,1.0,1997,2000
+implementation,prose_cosine,26,8,6,0.575,0.25680555555555556,0.9682539682539683,1997,2000
+implementation,code_cosine,26,8,6,0.06666666666666667,0.0,0.3333333333333333,1997,2000

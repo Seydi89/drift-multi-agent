@@ -1,0 +1,25 @@
+{
+  "open_issue_sets": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "H0_dimensions": [
+    1,
+    1,
+    1
+  ],
+  "H0_bars": [
+    {
+      "birth": 0,
+      "death": 3,
+      "right_censored": true
+    }
+  ],
+  "interpretation": "Issue0 closes and issue2 opens although one connected component persists. Synthetic mathematical control, not corpus evidence."
+}

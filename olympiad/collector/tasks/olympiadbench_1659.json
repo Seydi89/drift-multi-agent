@@ -1,0 +1,16 @@
+{
+  "id": "olympiadbench_1659",
+  "question": "Find all functions $f: \\mathbb{R}^{+} \\rightarrow \\mathbb{R}^{+}$ such that\n\n$$\nf(x+f(y))=f(x+y)+f(y)\\tag{1}\n$$\n\nfor all $x, y \\in \\mathbb{R}^{+}$. (Symbol $\\mathbb{R}^{+}$denotes the set of all positive real numbers.)",
+  "source": {
+    "dataset": "lscpku/OlympiadBench-official",
+    "config": "OE_TO_maths_en_COMP",
+    "split": "train",
+    "row_idx": 11,
+    "original_id": 1659,
+    "retrieved_utc": "2026-10-08",
+    "rows_response_sha256": "b9e6fb3bd711ddda44c0ef882c0c6d0a3bdf5ce0c7777dbcd2392931200d06eb",
+    "revision_observed": "9bd77f9aedd2f5c937f4b9ab9cc05a31d57a6f5b",
+    "viewer_revision_pinned": false,
+    "url": "https://huggingface.co/datasets/lscpku/OlympiadBench-official"
+  }
+}

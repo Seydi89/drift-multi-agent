@@ -1,0 +1,16 @@
+{
+  "id": "olympiadbench_1631",
+  "question": "For a positive integer $a$, define a sequence of integers $x_{1}, x_{2}, \\ldots$ by letting $x_{1}=a$ and $x_{n+1}=2 x_{n}+1$ for $n \\geq 1$. Let $y_{n}=2^{x_{n}}-1$. Determine the largest possible $k$ such that, for some positive integer $a$, the numbers $y_{1}, \\ldots, y_{k}$ are all prime.",
+  "source": {
+    "dataset": "lscpku/OlympiadBench-official",
+    "config": "OE_TO_maths_en_COMP",
+    "split": "train",
+    "row_idx": 7,
+    "original_id": 1631,
+    "retrieved_utc": "2026-10-08",
+    "rows_response_sha256": "b9e6fb3bd711ddda44c0ef882c0c6d0a3bdf5ce0c7777dbcd2392931200d06eb",
+    "revision_observed": "9bd77f9aedd2f5c937f4b9ab9cc05a31d57a6f5b",
+    "viewer_revision_pinned": false,
+    "url": "https://huggingface.co/datasets/lscpku/OlympiadBench-official"
+  }
+}

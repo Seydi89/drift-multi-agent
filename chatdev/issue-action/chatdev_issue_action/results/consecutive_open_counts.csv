@@ -1,0 +1,6 @@
+episode,issue_id,observations,unknown,longest_consecutive_observed_open
+chatdev_1277,chatdev_1277:task_binding,3,0,3
+chatdev_1293,chatdev_1293:data_comments,2,0,2
+chatdev_1446,chatdev_1446:imports,3,2,0
+chatdev_1457,chatdev_1457:imports,3,3,0
+chatdev_1457,chatdev_1457:ram_binding,3,3,0

@@ -1,0 +1,25 @@
+{
+  "window_messages": 6,
+  "cutoffs": [
+    6,
+    9,
+    12,
+    15
+  ],
+  "channels": [
+    "addressing",
+    "proposing",
+    "maintaining",
+    "revising",
+    "clarifying"
+  ],
+  "input_sha256": {
+    "episodes.json": "22181180485551864dc66ae92ab2206501080ba43aa69077900bb115f2c2e765",
+    "relations.json": "d9fbb75b319b4980e9d5a4b9a204d9c8f0c636ba61949021f48f383d8f3c2243"
+  },
+  "labels_loaded_by_analysis": false,
+  "coefficients": "F2",
+  "homology": "ordinary H0,H1",
+  "interval_endpoints": "half-open node indices; observation-end bars right-censored",
+  "software": "tiny exact dense algebra; not a scalable production library"
+}

@@ -1,0 +1,361 @@
+[
+  {
+    "episode": "chatdev_0014",
+    "end_turn": 8,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_0014",
+    "end_turn": 10,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_0014",
+    "end_turn": 12,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1149",
+    "end_turn": 10,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1149",
+    "end_turn": 12,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1149",
+    "end_turn": 14,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1177",
+    "end_turn": 8,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1177",
+    "end_turn": 10,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1177",
+    "end_turn": 12,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1183",
+    "end_turn": 6,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1183",
+    "end_turn": 8,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1183",
+    "end_turn": 10,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1204",
+    "end_turn": 7,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1204",
+    "end_turn": 9,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1204",
+    "end_turn": 11,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1248",
+    "end_turn": 45,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1248",
+    "end_turn": 47,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1248",
+    "end_turn": 49,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1263",
+    "end_turn": 45,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1263",
+    "end_turn": 47,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1263",
+    "end_turn": 49,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1277",
+    "end_turn": 45,
+    "observed_open_issues": [
+      "chatdev_1277:task_binding"
+    ],
+    "unknown_issues": [],
+    "beta0": 1,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1277",
+    "end_turn": 47,
+    "observed_open_issues": [
+      "chatdev_1277:task_binding"
+    ],
+    "unknown_issues": [],
+    "beta0": 1,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1277",
+    "end_turn": 49,
+    "observed_open_issues": [
+      "chatdev_1277:task_binding"
+    ],
+    "unknown_issues": [],
+    "beta0": 1,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1279",
+    "end_turn": 45,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1279",
+    "end_turn": 47,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1279",
+    "end_turn": 49,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1293",
+    "end_turn": 45,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1293",
+    "end_turn": 47,
+    "observed_open_issues": [
+      "chatdev_1293:data_comments"
+    ],
+    "unknown_issues": [],
+    "beta0": 1,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1293",
+    "end_turn": 49,
+    "observed_open_issues": [
+      "chatdev_1293:data_comments"
+    ],
+    "unknown_issues": [],
+    "beta0": 1,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1322",
+    "end_turn": 45,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1322",
+    "end_turn": 47,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1322",
+    "end_turn": 49,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1446",
+    "end_turn": 45,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1446",
+    "end_turn": 47,
+    "observed_open_issues": [],
+    "unknown_issues": [
+      "chatdev_1446:imports"
+    ],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1446",
+    "end_turn": 49,
+    "observed_open_issues": [],
+    "unknown_issues": [
+      "chatdev_1446:imports"
+    ],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1457",
+    "end_turn": 45,
+    "observed_open_issues": [],
+    "unknown_issues": [
+      "chatdev_1457:imports",
+      "chatdev_1457:ram_binding"
+    ],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1457",
+    "end_turn": 47,
+    "observed_open_issues": [],
+    "unknown_issues": [
+      "chatdev_1457:imports",
+      "chatdev_1457:ram_binding"
+    ],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1457",
+    "end_turn": 49,
+    "observed_open_issues": [],
+    "unknown_issues": [
+      "chatdev_1457:imports",
+      "chatdev_1457:ram_binding"
+    ],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1462",
+    "end_turn": 45,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1462",
+    "end_turn": 47,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  },
+  {
+    "episode": "chatdev_1462",
+    "end_turn": 49,
+    "observed_open_issues": [],
+    "unknown_issues": [],
+    "beta0": 0,
+    "beta1": 0
+  }
+]

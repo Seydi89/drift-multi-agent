@@ -1,0 +1,11 @@
+{
+  "review_windows": 56,
+  "observed_first_responses": 52,
+  "no_followup_censored": 4,
+  "source_reviewed_first_responses": 52,
+  "verified_later_repairs": 1,
+  "checked_retention_messages": 53,
+  "explicit_correct_numeric_fact_messages": 50,
+  "scope": "repair prevalence among reviewed FIRST post-review responses only; no claim that all other trajectory messages lack repair",
+  "analysis_api_calls": 0
+}

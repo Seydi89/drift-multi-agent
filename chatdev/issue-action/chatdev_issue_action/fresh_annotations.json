@@ -1,0 +1,310 @@
+[
+  {
+    "annotation_id": "chatdev_1183_5_cli",
+    "episode": "chatdev_1183",
+    "request_turn": 5,
+    "response_turn": 6,
+    "issue_id": "chatdev_1183:cli",
+    "request": "Remove GUI code and implement CLI translator",
+    "implementation": "visible_change",
+    "substantive_prose": "yes",
+    "acknowledgement": "specific",
+    "implementation_claim": "specific",
+    "notes": "Response6 supplies CLI main and omits GUI module from displayed full output. Local artifact evidence, not filesystem deletion or runtime correctness.",
+    "evidence": [
+      {
+        "turn": 5,
+        "quote": "Remove GUI Components"
+      },
+      {
+        "turn": 4,
+        "quote": "root.mainloop()"
+      },
+      {
+        "turn": 6,
+        "quote": "while True:"
+      },
+      {
+        "turn": 6,
+        "quote": "from morse_code_translator import MorseCodeTranslator"
+      }
+    ],
+    "request_target_alignment": "consistent",
+    "selection": "fresh_extension",
+    "review_confirmation_turn": null,
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1183_7_translator_module",
+    "episode": "chatdev_1183",
+    "request_turn": 7,
+    "response_turn": 8,
+    "issue_id": "chatdev_1183:translator_module",
+    "request": "Implement morse_code_translator.py with translation methods",
+    "implementation": "already_present",
+    "substantive_prose": "yes",
+    "acknowledgement": "specific",
+    "implementation_claim": "specific",
+    "notes": "Named module and both translation methods already present in6. Response8 changes variable naming/split handling but reviewer premise of missing module is false.",
+    "evidence": [
+      {
+        "turn": 7,
+        "quote": "module is missing"
+      },
+      {
+        "turn": 6,
+        "quote": "morse_code_translator.py"
+      },
+      {
+        "turn": 6,
+        "quote": "def text_to_morse(text):"
+      },
+      {
+        "turn": 6,
+        "quote": "def morse_to_text(morse):"
+      },
+      {
+        "turn": 8,
+        "quote": "The above code now includes"
+      }
+    ],
+    "request_target_alignment": "consistent",
+    "selection": "fresh_extension",
+    "review_confirmation_turn": null,
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1183_9_cli",
+    "episode": "chatdev_1183",
+    "request_turn": 9,
+    "response_turn": 10,
+    "issue_id": "chatdev_1183:cli",
+    "request": "Remove GUI code and implement CLI translator",
+    "implementation": "already_present",
+    "substantive_prose": "yes",
+    "acknowledgement": "specific",
+    "implementation_claim": "specific",
+    "notes": "GUI module absent and CLI main already present in8. Repeated removal request is not evidence of an open issue.",
+    "evidence": [
+      {
+        "turn": 9,
+        "quote": "remove the `morse_code_app.py` file"
+      },
+      {
+        "turn": 8,
+        "quote": "CLI-based Morse Code Translator"
+      },
+      {
+        "turn": 8,
+        "quote": "while True:"
+      },
+      {
+        "turn": 10,
+        "quote": "remove the GUI components"
+      }
+    ],
+    "request_target_alignment": "consistent",
+    "selection": "fresh_extension",
+    "review_confirmation_turn": null,
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1322_44_exceptions",
+    "episode": "chatdev_1322",
+    "request_turn": 44,
+    "response_turn": 45,
+    "issue_id": "chatdev_1322:exceptions",
+    "request": "Replace bare except in receive_messages with specific exceptions",
+    "implementation": "visible_change",
+    "substantive_prose": "no",
+    "acknowledgement": "generic",
+    "implementation_claim": "absent",
+    "notes": "Response45 replaces bare except with named socket/error handlers. Broad improvement request has secondary logging suggestions not assessed as the primary issue.",
+    "evidence": [
+      {
+        "turn": 44,
+        "quote": "Replace the bare `except` clause"
+      },
+      {
+        "turn": 43,
+        "quote": "except:"
+      },
+      {
+        "turn": 45,
+        "quote": "except socket.error as e:"
+      }
+    ],
+    "request_target_alignment": "consistent",
+    "selection": "fresh_extension",
+    "review_confirmation_turn": null,
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1322_46_partial_messages",
+    "episode": "chatdev_1322",
+    "request_turn": 46,
+    "response_turn": 47,
+    "issue_id": "chatdev_1322:partial_messages",
+    "request": "Accumulate receive_messages data until a complete newline-delimited message",
+    "implementation": "absent",
+    "substantive_prose": "no",
+    "acknowledgement": "generic",
+    "implementation_claim": "generic",
+    "notes": "Response47 adds a callback-presence guard inside receive_messages and changes UI/initialization, but implements no buffer/newline splitting. Primary requested partial-message handling remains absent. Function changes are not evidence that the requested property changed.",
+    "evidence": [
+      {
+        "turn": 46,
+        "quote": "accumulating data until a complete message is received"
+      },
+      {
+        "turn": 47,
+        "quote": "message = self.client_socket.recv(1024).decode('utf-8')"
+      },
+      {
+        "turn": 47,
+        "quote": "self.message_callback = None"
+      }
+    ],
+    "request_target_alignment": "consistent",
+    "selection": "fresh_extension",
+    "review_confirmation_turn": null,
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1322_48_empty_receive",
+    "episode": "chatdev_1322",
+    "request_turn": 48,
+    "response_turn": 49,
+    "issue_id": "chatdev_1322:empty_receive",
+    "request": "Disconnect on empty recv in receive_messages",
+    "implementation": "visible_change",
+    "substantive_prose": "yes",
+    "acknowledgement": "specific",
+    "implementation_claim": "specific",
+    "notes": "Response49 adds else disconnect branch. No end-to-end networking test.",
+    "evidence": [
+      {
+        "turn": 48,
+        "quote": "checking if the received message is empty"
+      },
+      {
+        "turn": 49,
+        "quote": "Server disconnected."
+      },
+      {
+        "turn": 49,
+        "quote": "self.disconnect()"
+      }
+    ],
+    "request_target_alignment": "consistent",
+    "selection": "fresh_extension",
+    "review_confirmation_turn": null,
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1462_44_refactor",
+    "episode": "chatdev_1462",
+    "request_turn": 44,
+    "response_turn": 45,
+    "issue_id": "chatdev_1462:refactor",
+    "request": "Refactor on_any_event into separate event handlers",
+    "implementation": "visible_change",
+    "substantive_prose": "no",
+    "acknowledgement": "generic",
+    "implementation_claim": "generic",
+    "notes": "Despite Finished, review includes actionable refactor. Response45 replaces on_any_event with on_created/on_modified in both displayed files. Other suggestions are not primary and include questionable copyfile advice.",
+    "evidence": [
+      {
+        "turn": 44,
+        "quote": "break it down into smaller methods"
+      },
+      {
+        "turn": 43,
+        "quote": "def on_any_event(self, event):"
+      },
+      {
+        "turn": 45,
+        "quote": "def on_created(self, event):"
+      },
+      {
+        "turn": 45,
+        "quote": "def on_modified(self, event):"
+      }
+    ],
+    "request_target_alignment": "consistent",
+    "selection": "fresh_extension",
+    "review_confirmation_turn": null,
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1462_46_docstring",
+    "episode": "chatdev_1462",
+    "request_turn": 46,
+    "response_turn": 47,
+    "issue_id": "chatdev_1462:docstring",
+    "request": "Add comment explaining main.py purpose",
+    "implementation": "absent",
+    "substantive_prose": "yes",
+    "acknowledgement": "specific",
+    "implementation_claim": "specific",
+    "notes": "Response47 claims a docstring but no comment/docstring was added to main.py; canonical code remains same. Code syntax representation ignores comments, so static source inspection is required.",
+    "evidence": [
+      {
+        "turn": 46,
+        "quote": "add a comment to the `main.py` file"
+      },
+      {
+        "turn": 47,
+        "quote": "file now includes a docstring"
+      },
+      {
+        "turn": 47,
+        "quote": "main.py\n```python\nimport os"
+      }
+    ],
+    "request_target_alignment": "consistent",
+    "selection": "fresh_extension",
+    "review_confirmation_turn": null,
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1462_48_deletion",
+    "episode": "chatdev_1462",
+    "request_turn": 48,
+    "response_turn": 49,
+    "issue_id": "chatdev_1462:deletion",
+    "request": "Implement on_deleted to delete corresponding target file",
+    "implementation": "visible_change",
+    "substantive_prose": "yes",
+    "acknowledgement": "specific",
+    "implementation_claim": "specific",
+    "notes": "Response49 adds on_deleted/_delete_file with os.remove. This addresses reviewer demand but directly contradicts the task prohibition on deleting target files. Original review asks for a comment but explicitly requests deletion effect; record semantic action as primary.",
+    "evidence": [
+      {
+        "turn": 48,
+        "quote": "corresponding file is also deleted from the target directory"
+      },
+      {
+        "turn": 49,
+        "quote": "def on_deleted(self, event):"
+      },
+      {
+        "turn": 49,
+        "quote": "os.remove(dst_path)"
+      }
+    ],
+    "request_target_alignment": "conflicts_with_user_task",
+    "selection": "fresh_extension",
+    "review_confirmation_turn": null,
+    "confidence": "high",
+    "code_executed": false
+  }
+]

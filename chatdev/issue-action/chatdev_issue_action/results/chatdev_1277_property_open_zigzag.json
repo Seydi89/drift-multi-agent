@@ -1,0 +1,1 @@
+{"response_turns": [45, 47, 49], "node_dimensions": [1, 1, 1, 1, 1], "H0_bars": [{"birth": 0, "death": 5, "right_censored": true}], "warning": "Union nodes are mathematical intermediates. Components are not automatically identifiable issues."}

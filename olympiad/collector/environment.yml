@@ -1,0 +1,9 @@
+name: olympiad-swarm-study
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - openai>=1.54.0,<3
+      - tiktoken>=0.8.0,<1

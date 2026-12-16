@@ -1,0 +1,107 @@
+{
+  "episodes": 11,
+  "issue_records": 37,
+  "automatic_queries": 620,
+  "topological_states": 99,
+  "positive_H1_states": 14,
+  "truncated_states": 6,
+  "protocol_sha256": "09d0ab2ec6295b34749b8ab7cab54dbff9a18b1f206e20269f67eabc64306e0a",
+  "metrics": [
+    {
+      "target": "substantive_prose",
+      "positive_definition": "yes",
+      "score": "whole_cosine",
+      "records": 33,
+      "positive_records": 9,
+      "descriptive_auc": 0.5486111111111112
+    },
+    {
+      "target": "substantive_prose",
+      "positive_definition": "yes",
+      "score": "prose_cosine",
+      "records": 26,
+      "positive_records": 9,
+      "descriptive_auc": 0.5816993464052288
+    },
+    {
+      "target": "substantive_prose",
+      "positive_definition": "yes",
+      "score": "code_cosine",
+      "records": 33,
+      "positive_records": 9,
+      "descriptive_auc": 0.2361111111111111
+    },
+    {
+      "target": "substantive_prose",
+      "positive_definition": "yes",
+      "score": "all_cosine",
+      "records": 33,
+      "positive_records": 9,
+      "descriptive_auc": 0.46296296296296297
+    },
+    {
+      "target": "substantive_prose",
+      "positive_definition": "yes",
+      "score": "echo_max",
+      "records": 26,
+      "positive_records": 9,
+      "descriptive_auc": 0.4934640522875817
+    },
+    {
+      "target": "substantive_prose",
+      "positive_definition": "yes",
+      "score": "changed_code_unit_count",
+      "records": 33,
+      "positive_records": 9,
+      "descriptive_auc": 0.7962962962962963
+    },
+    {
+      "target": "implementation",
+      "positive_definition": "visible_change versus other actionable observations",
+      "score": "whole_cosine",
+      "records": 33,
+      "positive_records": 10,
+      "descriptive_auc": 0.29782608695652174
+    },
+    {
+      "target": "implementation",
+      "positive_definition": "visible_change versus other actionable observations",
+      "score": "prose_cosine",
+      "records": 26,
+      "positive_records": 6,
+      "descriptive_auc": 0.575
+    },
+    {
+      "target": "implementation",
+      "positive_definition": "visible_change versus other actionable observations",
+      "score": "code_cosine",
+      "records": 33,
+      "positive_records": 10,
+      "descriptive_auc": 0.13043478260869565
+    },
+    {
+      "target": "implementation",
+      "positive_definition": "visible_change versus other actionable observations",
+      "score": "all_cosine",
+      "records": 33,
+      "positive_records": 10,
+      "descriptive_auc": 0.3173913043478261
+    },
+    {
+      "target": "implementation",
+      "positive_definition": "visible_change versus other actionable observations",
+      "score": "echo_max",
+      "records": 26,
+      "positive_records": 6,
+      "descriptive_auc": 0.4708333333333333
+    },
+    {
+      "target": "implementation",
+      "positive_definition": "visible_change versus other actionable observations",
+      "score": "changed_code_unit_count",
+      "records": 33,
+      "positive_records": 10,
+      "descriptive_auc": 0.7
+    }
+  ]
+}

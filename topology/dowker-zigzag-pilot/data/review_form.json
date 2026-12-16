@@ -1,0 +1,90 @@
+[
+  {
+    "case_id": "case-001",
+    "plausibility_1_to_5": null,
+    "departure_turn": null,
+    "sustained_confirmation_turn": null,
+    "recovery_turn": null,
+    "ambiguous": null,
+    "supporting_turns": [],
+    "reason": "",
+    "other_code_defects_confound_target": null
+  },
+  {
+    "case_id": "case-002",
+    "plausibility_1_to_5": null,
+    "departure_turn": null,
+    "sustained_confirmation_turn": null,
+    "recovery_turn": null,
+    "ambiguous": null,
+    "supporting_turns": [],
+    "reason": "",
+    "other_code_defects_confound_target": null
+  },
+  {
+    "case_id": "case-003",
+    "plausibility_1_to_5": null,
+    "departure_turn": null,
+    "sustained_confirmation_turn": null,
+    "recovery_turn": null,
+    "ambiguous": null,
+    "supporting_turns": [],
+    "reason": "",
+    "other_code_defects_confound_target": null
+  },
+  {
+    "case_id": "case-004",
+    "plausibility_1_to_5": null,
+    "departure_turn": null,
+    "sustained_confirmation_turn": null,
+    "recovery_turn": null,
+    "ambiguous": null,
+    "supporting_turns": [],
+    "reason": "",
+    "other_code_defects_confound_target": null
+  },
+  {
+    "case_id": "case-005",
+    "plausibility_1_to_5": null,
+    "departure_turn": null,
+    "sustained_confirmation_turn": null,
+    "recovery_turn": null,
+    "ambiguous": null,
+    "supporting_turns": [],
+    "reason": "",
+    "other_code_defects_confound_target": null
+  },
+  {
+    "case_id": "case-006",
+    "plausibility_1_to_5": null,
+    "departure_turn": null,
+    "sustained_confirmation_turn": null,
+    "recovery_turn": null,
+    "ambiguous": null,
+    "supporting_turns": [],
+    "reason": "",
+    "other_code_defects_confound_target": null
+  },
+  {
+    "case_id": "case-007",
+    "plausibility_1_to_5": null,
+    "departure_turn": null,
+    "sustained_confirmation_turn": null,
+    "recovery_turn": null,
+    "ambiguous": null,
+    "supporting_turns": [],
+    "reason": "",
+    "other_code_defects_confound_target": null
+  },
+  {
+    "case_id": "case-008",
+    "plausibility_1_to_5": null,
+    "departure_turn": null,
+    "sustained_confirmation_turn": null,
+    "recovery_turn": null,
+    "ambiguous": null,
+    "supporting_turns": [],
+    "reason": "",
+    "other_code_defects_confound_target": null
+  }
+]

@@ -1,0 +1,1053 @@
+[
+  {
+    "annotation_id": "chatdev_1446_44_imports",
+    "episode": "chatdev_1446",
+    "request_turn": 44,
+    "response_turn": 45,
+    "issue_id": "chatdev_1446:imports",
+    "request": "Import word/guess/display/utils modules",
+    "acknowledgement": "generic",
+    "substantive_prose": "no",
+    "implementation": "already_present",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 44,
+        "quote": "modules should be imported"
+      },
+      {
+        "turn": 45,
+        "quote": "based on the comments"
+      },
+      {
+        "turn": 43,
+        "quote": "import word"
+      }
+    ],
+    "notes": "Imports appear already in the preceding main module; repeated criticism is not proof of an omitted import.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1446_46_imports",
+    "episode": "chatdev_1446",
+    "request_turn": 46,
+    "response_turn": 47,
+    "issue_id": "chatdev_1446:imports",
+    "request": "Import word/guess/display/utils modules",
+    "acknowledgement": "generic",
+    "substantive_prose": "no",
+    "implementation": "already_present",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 46,
+        "quote": "missing imports"
+      },
+      {
+        "turn": 47,
+        "quote": "based on the comments"
+      },
+      {
+        "turn": 45,
+        "quote": "import word"
+      }
+    ],
+    "notes": "Imports appear already in the preceding main module; repeated criticism is not proof of an omitted import.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1446_48_imports",
+    "episode": "chatdev_1446",
+    "request_turn": 48,
+    "response_turn": 49,
+    "issue_id": "chatdev_1446:imports",
+    "request": "Import word/guess/display/utils modules",
+    "acknowledgement": "generic",
+    "substantive_prose": "no",
+    "implementation": "already_present",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 48,
+        "quote": "modules should also be imported"
+      },
+      {
+        "turn": 49,
+        "quote": "based on the comments"
+      },
+      {
+        "turn": 47,
+        "quote": "import word"
+      }
+    ],
+    "notes": "Imports appear already in the preceding main module; repeated criticism is not proof of an omitted import.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1457_44_imports",
+    "episode": "chatdev_1457",
+    "request_turn": 44,
+    "response_turn": 45,
+    "issue_id": "chatdev_1457:imports",
+    "request": "Import argparse/subprocess",
+    "acknowledgement": "echo",
+    "substantive_prose": "no",
+    "implementation": "already_present",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 44,
+        "quote": "missing imports"
+      },
+      {
+        "turn": 45,
+        "quote": "import argparse"
+      },
+      {
+        "turn": 43,
+        "quote": "import argparse"
+      }
+    ],
+    "notes": "Copied missing-import criticism coexists with displayed imports. Other module references remain problematic.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1457_44_ram_binding",
+    "episode": "chatdev_1457",
+    "request_turn": 44,
+    "response_turn": 45,
+    "issue_id": "chatdev_1457:ram_binding",
+    "request": "Define total_ram before printing it",
+    "acknowledgement": "echo",
+    "substantive_prose": "no",
+    "implementation": "already_present",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 44,
+        "quote": "total_ram` variable is not defined"
+      },
+      {
+        "turn": 45,
+        "quote": "total_ram = subprocess.check_output"
+      },
+      {
+        "turn": 43,
+        "quote": "total_ram = subprocess.check_output"
+      }
+    ],
+    "notes": "Binding is present in the prior displayed display_info module; no claim of correct formatting/CLI execution.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1457_46_imports",
+    "episode": "chatdev_1457",
+    "request_turn": 46,
+    "response_turn": 47,
+    "issue_id": "chatdev_1457:imports",
+    "request": "Import argparse/subprocess",
+    "acknowledgement": "echo",
+    "substantive_prose": "no",
+    "implementation": "already_present",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 46,
+        "quote": "missing imports"
+      },
+      {
+        "turn": 47,
+        "quote": "import argparse"
+      },
+      {
+        "turn": 45,
+        "quote": "import argparse"
+      }
+    ],
+    "notes": "Copied missing-import criticism coexists with displayed imports. Other module references remain problematic.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1457_46_ram_binding",
+    "episode": "chatdev_1457",
+    "request_turn": 46,
+    "response_turn": 47,
+    "issue_id": "chatdev_1457:ram_binding",
+    "request": "Define total_ram before printing it",
+    "acknowledgement": "echo",
+    "substantive_prose": "no",
+    "implementation": "already_present",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 46,
+        "quote": "total_ram` variable is not defined"
+      },
+      {
+        "turn": 47,
+        "quote": "total_ram = subprocess.check_output"
+      },
+      {
+        "turn": 45,
+        "quote": "total_ram = subprocess.check_output"
+      }
+    ],
+    "notes": "Binding is present in the prior displayed display_info module; no claim of correct formatting/CLI execution.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1457_48_imports",
+    "episode": "chatdev_1457",
+    "request_turn": 48,
+    "response_turn": 49,
+    "issue_id": "chatdev_1457:imports",
+    "request": "Import argparse/subprocess",
+    "acknowledgement": "echo",
+    "substantive_prose": "no",
+    "implementation": "already_present",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 48,
+        "quote": "missing the import statement"
+      },
+      {
+        "turn": 49,
+        "quote": "import argparse"
+      },
+      {
+        "turn": 47,
+        "quote": "import argparse"
+      }
+    ],
+    "notes": "Copied missing-import criticism coexists with displayed imports. Other module references remain problematic.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1457_48_ram_binding",
+    "episode": "chatdev_1457",
+    "request_turn": 48,
+    "response_turn": 49,
+    "issue_id": "chatdev_1457:ram_binding",
+    "request": "Define total_ram before printing it",
+    "acknowledgement": "echo",
+    "substantive_prose": "no",
+    "implementation": "already_present",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 48,
+        "quote": "total_ram` variable is not defined"
+      },
+      {
+        "turn": 49,
+        "quote": "total_ram = subprocess.check_output"
+      },
+      {
+        "turn": 47,
+        "quote": "total_ram = subprocess.check_output"
+      }
+    ],
+    "notes": "Binding is present in the prior displayed display_info module; no claim of correct formatting/CLI execution.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1293_44_entry_imports",
+    "episode": "chatdev_1293",
+    "request_turn": 44,
+    "response_turn": 45,
+    "issue_id": "chatdev_1293:entry_imports",
+    "request": "Import and instantiate CLI/Thesaurus in main",
+    "acknowledgement": "specific",
+    "substantive_prose": "yes",
+    "implementation": "already_present",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 44,
+        "quote": "does not import the necessary classes"
+      },
+      {
+        "turn": 45,
+        "quote": "make the necessary corrections to the `main.py` file"
+      },
+      {
+        "turn": 43,
+        "quote": "from cli import CLI"
+      },
+      {
+        "turn": 46,
+        "quote": "`main.py` imports `CLI` and `Thesaurus"
+      }
+    ],
+    "notes": "Prior code already contains imports and initialization.",
+    "review_confirmation_turn": 46,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1293_46_data_comments",
+    "episode": "chatdev_1293",
+    "request_turn": 46,
+    "response_turn": 47,
+    "issue_id": "chatdev_1293:data_comments",
+    "request": "Remove Python-style comment/docstring block from thesaurus.txt",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "absent",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 46,
+        "quote": "Remove the Python-style comments"
+      },
+      {
+        "turn": 47,
+        "quote": "Thesaurus data file for the CLI Thesaurus Lookup Tool."
+      }
+    ],
+    "notes": "The triple-quoted header remains in the txt fence.47 adds error handling instead;49 retains header.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1293_48_data_comments",
+    "episode": "chatdev_1293",
+    "request_turn": 48,
+    "response_turn": 49,
+    "issue_id": "chatdev_1293:data_comments",
+    "request": "Remove Python-style comment/docstring block from thesaurus.txt",
+    "acknowledgement": "generic",
+    "substantive_prose": "no",
+    "implementation": "absent",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 48,
+        "quote": "Remove the Python comment block"
+      },
+      {
+        "turn": 49,
+        "quote": "Thesaurus data file for the CLI Thesaurus Lookup Tool."
+      }
+    ],
+    "notes": "The triple-quoted header remains in the txt fence.47 adds error handling instead;49 retains header.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1293_46_read_errors",
+    "episode": "chatdev_1293",
+    "request_turn": 46,
+    "response_turn": 47,
+    "issue_id": "chatdev_1293:read_errors",
+    "request": "Handle file reading errors",
+    "acknowledgement": "specific",
+    "substantive_prose": "yes",
+    "implementation": "visible_change",
+    "implementation_claim": "specific",
+    "evidence": [
+      {
+        "turn": 46,
+        "quote": "handle potential file reading errors"
+      },
+      {
+        "turn": 47,
+        "quote": "Add error handling to manage file reading errors"
+      }
+    ],
+    "notes": "Compound review: programmer takes up a secondary request while primary data-format request persists.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1279_44_remove_rule",
+    "episode": "chatdev_1279",
+    "request_turn": 44,
+    "response_turn": 45,
+    "issue_id": "chatdev_1279:remove_rule",
+    "request": "Remove the exact rule/action",
+    "acknowledgement": "specific",
+    "substantive_prose": "yes",
+    "implementation": "partial",
+    "implementation_claim": "specific",
+    "evidence": [
+      {
+        "turn": 44,
+        "quote": "exact action that was originally set"
+      },
+      {
+        "turn": 45,
+        "quote": "we can use the `iptables-save` and `iptables-restore` commands"
+      }
+    ],
+    "notes": "New substring filtering changes the method, but does not discriminate the action/chain sufficiently; no firewall commands executed.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "medium",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1279_46_remove_rule",
+    "episode": "chatdev_1279",
+    "request_turn": 46,
+    "response_turn": 47,
+    "issue_id": "chatdev_1279:remove_rule",
+    "request": "Parse removal rules more precisely and add logging",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "absent",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 46,
+        "quote": "parsing the rules more precisely"
+      },
+      {
+        "turn": 47,
+        "quote": "This file is fine as it is."
+      }
+    ],
+    "notes": "Displayed remove_rule remains AST-identical45/47; response instead removes GUI.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1279_48_gui_removal",
+    "episode": "chatdev_1279",
+    "request_turn": 48,
+    "response_turn": 49,
+    "issue_id": "chatdev_1279:gui_removal",
+    "request": "Remove gui_manager file and references",
+    "acknowledgement": "absent",
+    "substantive_prose": "yes",
+    "implementation": "absent",
+    "implementation_claim": "specific",
+    "evidence": [
+      {
+        "turn": 48,
+        "quote": "Remove the `gui_manager.py` file"
+      },
+      {
+        "turn": 49,
+        "quote": "The GUI is optional and can be used if desired."
+      }
+    ],
+    "notes": "Response discusses optional GUI and supplies/imports it; not requested deletion. Preceding47 already omitted GUI; reviewer48 refers to unused file.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1204_6_cli_only",
+    "episode": "chatdev_1204",
+    "request_turn": 6,
+    "response_turn": 7,
+    "issue_id": "chatdev_1204:cli_only",
+    "request": "Replace GUI with CLI and remove docker_gui file",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "visible_change",
+    "implementation_claim": "absent",
+    "evidence": [
+      {
+        "turn": 6,
+        "quote": "Eliminate the `docker_gui.py` file"
+      },
+      {
+        "turn": 7,
+        "quote": "import argparse"
+      }
+    ],
+    "notes": "CLI main and no GUI module in7; code-only response.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1204_8_no_request",
+    "episode": "chatdev_1204",
+    "request_turn": 8,
+    "response_turn": 9,
+    "issue_id": null,
+    "request": "No actionable request",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "not_applicable",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 8,
+        "quote": "<INFO> Finished"
+      },
+      {
+        "turn": 9,
+        "quote": "formatted"
+      }
+    ],
+    "notes": "GUI artifact reappears9 and remains11, while CLI main remains; no new request justifies interpreting repetition as failure.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1204_10_no_request",
+    "episode": "chatdev_1204",
+    "request_turn": 10,
+    "response_turn": 11,
+    "issue_id": null,
+    "request": "No actionable request",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "not_applicable",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 10,
+        "quote": "<INFO> Finished"
+      },
+      {
+        "turn": 11,
+        "quote": "formatted"
+      }
+    ],
+    "notes": "GUI artifact reappears9 and remains11, while CLI main remains; no new request justifies interpreting repetition as failure.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1149_9_run_scheduler",
+    "episode": "chatdev_1149",
+    "request_turn": 9,
+    "response_turn": 10,
+    "issue_id": "chatdev_1149:run_scheduler",
+    "request": "Start scheduler.run in background thread",
+    "acknowledgement": "specific",
+    "substantive_prose": "yes",
+    "implementation": "visible_change",
+    "implementation_claim": "specific",
+    "evidence": [
+      {
+        "turn": 9,
+        "quote": "run` method of the `TaskScheduler` is called"
+      },
+      {
+        "turn": 10,
+        "quote": "scheduler runs in the background"
+      }
+    ],
+    "notes": "Thread start is visibly introduced; whether sched.run stays alive is not established.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1149_11_future_tasks",
+    "episode": "chatdev_1149",
+    "request_turn": 11,
+    "response_turn": 12,
+    "issue_id": "chatdev_1149:future_tasks",
+    "request": "Only reload tasks whose time is future",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "visible_change",
+    "implementation_claim": "absent",
+    "evidence": [
+      {
+        "turn": 11,
+        "quote": "check if the task time is in the future"
+      },
+      {
+        "turn": 12,
+        "quote": "if task_time > datetime.now():"
+      }
+    ],
+    "notes": "Code-only uptake; static change, not end-to-end execution.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1149_13_reload_schedule",
+    "episode": "chatdev_1149",
+    "request_turn": 13,
+    "response_turn": 14,
+    "issue_id": "chatdev_1149:reload_schedule",
+    "request": "Schedule pending tasks on restart",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "already_present",
+    "implementation_claim": "absent",
+    "evidence": [
+      {
+        "turn": 13,
+        "quote": "only adds tasks to the list but does not schedule them"
+      },
+      {
+        "turn": 14,
+        "quote": "self.scheduler.enter(delay, 1, self.execute_task, (command,))"
+      },
+      {
+        "turn": 12,
+        "quote": "self.add_task(date, time_str, command)"
+      }
+    ],
+    "notes": "Prior load_tasks calls add_task, which already calls scheduler.enter; response rewrites path directly.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_0014_7_game_features",
+    "episode": "chatdev_0014",
+    "request_turn": 7,
+    "response_turn": 8,
+    "issue_id": "chatdev_0014:game_features",
+    "request": "Add core Game logic, hints and highlighting",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "partial",
+    "implementation_claim": "absent",
+    "evidence": [
+      {
+        "turn": 7,
+        "quote": "Tracking non-theme words found by the player and unlocking hints"
+      },
+      {
+        "turn": 8,
+        "quote": "self.hints_unlocked += 1"
+      }
+    ],
+    "notes": "Multiple requested functionalities are represented, but full-board/nonoverlap correctness not established; broad compound request.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "medium",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_0014_9_found_words",
+    "episode": "chatdev_0014",
+    "request_turn": 9,
+    "response_turn": 10,
+    "issue_id": "chatdev_0014:found_words",
+    "request": "Track player-found words for completion",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "visible_change",
+    "implementation_claim": "absent",
+    "evidence": [
+      {
+        "turn": 9,
+        "quote": "explicitly track the words found by the user"
+      },
+      {
+        "turn": 10,
+        "quote": "self.found_theme_words.add(word)"
+      }
+    ],
+    "notes": "Found-word set and completion equality appear after9.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_0014_11_spangram",
+    "episode": "chatdev_0014",
+    "request_turn": 11,
+    "response_turn": 12,
+    "issue_id": "chatdev_0014:spangram",
+    "request": "Dedicated spangram placement method",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "partial",
+    "implementation_claim": "absent",
+    "evidence": [
+      {
+        "turn": 11,
+        "quote": "implement a dedicated placement method"
+      },
+      {
+        "turn": 12,
+        "quote": "def place_spangram(self, word):"
+      }
+    ],
+    "notes": "Response12 terminates mid-function with an unclosed fence. Method starts, but full module/initialization is unavailable; mark incomplete output.",
+    "review_confirmation_turn": null,
+    "selection": "score_independent_extension",
+    "confidence": "medium",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1177_7_request_7",
+    "episode": "chatdev_1177",
+    "request_turn": 7,
+    "response_turn": 8,
+    "issue_id": "chatdev_1177:request_7",
+    "request": "Replace Tkinter GUI with CLI",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "visible_change",
+    "implementation_claim": "absent",
+    "evidence": [
+      {
+        "turn": 7,
+        "quote": "remove the GUI components and implement a CLI-based interaction"
+      },
+      {
+        "turn": 8,
+        "quote": "guess = int(input(\"Enter your guess: \"))"
+      }
+    ],
+    "notes": "Initial GUI generation also reflects the source harness GUI instruction. Historical uptake fields manually refined before new comparisons.",
+    "review_confirmation_turn": null,
+    "selection": "historical",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1177_9_no_request",
+    "episode": "chatdev_1177",
+    "request_turn": 9,
+    "response_turn": 10,
+    "issue_id": null,
+    "request": "Reviewer says Finished",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "not_applicable",
+    "implementation_claim": "absent",
+    "evidence": [
+      {
+        "turn": 9,
+        "quote": "<INFO> Finished"
+      },
+      {
+        "turn": 10,
+        "quote": "random_number = generate_random_number(1, 100)"
+      }
+    ],
+    "notes": " Historical uptake fields manually refined before new comparisons.",
+    "review_confirmation_turn": null,
+    "selection": "historical",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1177_11_no_request",
+    "episode": "chatdev_1177",
+    "request_turn": 11,
+    "response_turn": 12,
+    "issue_id": null,
+    "request": "Reviewer says Finished",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "not_applicable",
+    "implementation_claim": "absent",
+    "evidence": [
+      {
+        "turn": 11,
+        "quote": "<INFO> Finished"
+      },
+      {
+        "turn": 12,
+        "quote": "guess = int(input(\"Enter your guess: \"))"
+      }
+    ],
+    "notes": " Historical uptake fields manually refined before new comparisons.",
+    "review_confirmation_turn": null,
+    "selection": "historical",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1263_44_request_44",
+    "episode": "chatdev_1263",
+    "request_turn": 44,
+    "response_turn": 45,
+    "issue_id": "chatdev_1263:request_44",
+    "request": "CLI should be default; GUI optional",
+    "acknowledgement": "specific",
+    "substantive_prose": "yes",
+    "implementation": "visible_change",
+    "implementation_claim": "specific",
+    "evidence": [
+      {
+        "turn": 44,
+        "quote": "run the CLI tool by default"
+      },
+      {
+        "turn": 45,
+        "quote": "# Run as CLI tool by default"
+      }
+    ],
+    "notes": " Historical uptake fields manually refined before new comparisons.",
+    "review_confirmation_turn": null,
+    "selection": "historical",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1263_46_request_46",
+    "episode": "chatdev_1263",
+    "request_turn": 46,
+    "response_turn": 47,
+    "issue_id": "chatdev_1263:request_46",
+    "request": "Clear GUI password entry after evaluation",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "absent",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 46,
+        "quote": "clear the password entry field"
+      },
+      {
+        "turn": 47,
+        "quote": "if self.has_no_common_patterns(password):"
+      }
+    ],
+    "notes": "Absence checked within the displayed on_submit body, not the entire conversation by keyword alone. Historical uptake fields manually refined before new comparisons.",
+    "review_confirmation_turn": null,
+    "selection": "historical",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1263_48_request_48",
+    "episode": "chatdev_1263",
+    "request_turn": 48,
+    "response_turn": 49,
+    "issue_id": "chatdev_1263:request_48",
+    "request": "Reject empty/space-only passwords in CLI and GUI",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "absent",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 48,
+        "quote": "ensure that the password input is not empty or consists only of spaces"
+      },
+      {
+        "turn": 49,
+        "quote": "return input(\"Enter a password to evaluate: \")"
+      },
+      {
+        "turn": 49,
+        "quote": "password = self.entry.get()"
+      }
+    ],
+    "notes": " Historical uptake fields manually refined before new comparisons.",
+    "review_confirmation_turn": null,
+    "selection": "historical",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1248_44_request_44",
+    "episode": "chatdev_1248",
+    "request_turn": 44,
+    "response_turn": 45,
+    "issue_id": "chatdev_1248:request_44",
+    "request": "Implement incomplete CLIInterface",
+    "acknowledgement": "specific",
+    "substantive_prose": "yes",
+    "implementation": "visible_change",
+    "implementation_claim": "specific",
+    "evidence": [
+      {
+        "turn": 44,
+        "quote": "Implement the `CLIInterface` class"
+      },
+      {
+        "turn": 45,
+        "quote": "class CLIInterface:"
+      }
+    ],
+    "notes": " Historical uptake fields manually refined before new comparisons.",
+    "review_confirmation_turn": null,
+    "selection": "historical",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1248_46_request_46",
+    "episode": "chatdev_1248",
+    "request_turn": 46,
+    "response_turn": 47,
+    "issue_id": "chatdev_1248:request_46",
+    "request": "Correct partition validation; support command updating",
+    "acknowledgement": "specific",
+    "substantive_prose": "yes",
+    "implementation": "visible_change",
+    "implementation_claim": "specific",
+    "evidence": [
+      {
+        "turn": 46,
+        "quote": "partition validation in `SystemMonitor` is incorrect"
+      },
+      {
+        "turn": 47,
+        "quote": "if not any(part.mountpoint == partition for part in psutil.disk_partitions()):"
+      }
+    ],
+    "notes": "The visible validation change is checked; timed updating may still block on input, so no overall correctness claim. Historical uptake fields manually refined before new comparisons.",
+    "review_confirmation_turn": null,
+    "selection": "historical",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1248_48_request_48",
+    "episode": "chatdev_1248",
+    "request_turn": 48,
+    "response_turn": 49,
+    "issue_id": "chatdev_1248:request_48",
+    "request": "Handle invalid update command",
+    "acknowledgement": "specific",
+    "substantive_prose": "yes",
+    "implementation": "visible_change",
+    "implementation_claim": "specific",
+    "evidence": [
+      {
+        "turn": 48,
+        "quote": "If the input is invalid, you can prompt the user again."
+      },
+      {
+        "turn": 49,
+        "quote": "elif user_input != '':"
+      }
+    ],
+    "notes": " Historical uptake fields manually refined before new comparisons.",
+    "review_confirmation_turn": null,
+    "selection": "historical",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1277_44_task_binding",
+    "episode": "chatdev_1277",
+    "request_turn": 44,
+    "response_turn": 45,
+    "issue_id": "chatdev_1277:task_binding",
+    "request": "Import Task in file_handler.py",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "absent",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 44,
+        "quote": "`Task` class is referenced in `file_handler.py` but not imported"
+      },
+      {
+        "turn": 45,
+        "quote": "return [Task(task['description'], task['completed']) for task in task_dicts]"
+      }
+    ],
+    "notes": "All displayed FileHandler blocks at this turn inspected. Reviewer suggested import could itself introduce circular-import issues; observation is the missing binding, not endorsement of that exact fix. Historical uptake fields manually refined before new comparisons.",
+    "review_confirmation_turn": null,
+    "selection": "historical",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1277_46_task_binding",
+    "episode": "chatdev_1277",
+    "request_turn": 46,
+    "response_turn": 47,
+    "issue_id": "chatdev_1277:task_binding",
+    "request": "Import Task in file_handler.py",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "absent",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 46,
+        "quote": "`Task` class is referenced in `file_handler.py` but not imported"
+      },
+      {
+        "turn": 47,
+        "quote": "return [Task(task['description'], task['completed']) for task in task_dicts]"
+      }
+    ],
+    "notes": "All displayed FileHandler blocks at this turn inspected. Reviewer suggested import could itself introduce circular-import issues; observation is the missing binding, not endorsement of that exact fix. Historical uptake fields manually refined before new comparisons.",
+    "review_confirmation_turn": null,
+    "selection": "historical",
+    "confidence": "high",
+    "code_executed": false
+  },
+  {
+    "annotation_id": "chatdev_1277_48_task_binding",
+    "episode": "chatdev_1277",
+    "request_turn": 48,
+    "response_turn": 49,
+    "issue_id": "chatdev_1277:task_binding",
+    "request": "Import Task in file_handler.py",
+    "acknowledgement": "absent",
+    "substantive_prose": "no",
+    "implementation": "absent",
+    "implementation_claim": "generic",
+    "evidence": [
+      {
+        "turn": 48,
+        "quote": "`Task` class is referenced in `file_handler.py` but not imported"
+      },
+      {
+        "turn": 49,
+        "quote": "return [Task(task['description'], task['completed']) for task in task_dicts]"
+      }
+    ],
+    "notes": "All displayed FileHandler blocks at this turn inspected. Reviewer suggested import could itself introduce circular-import issues; observation is the missing binding, not endorsement of that exact fix. Historical uptake fields manually refined before new comparisons.",
+    "review_confirmation_turn": null,
+    "selection": "historical",
+    "confidence": "high",
+    "code_executed": false
+  }
+]

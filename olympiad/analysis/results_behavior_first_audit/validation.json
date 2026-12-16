@@ -1,0 +1,14 @@
+{
+  "current_tests_passed": 72,
+  "source_events_inventoried": 594,
+  "worker_events": 538,
+  "reviewer_events": 56,
+  "verified_local_worker_repair_events": 3,
+  "independent_repair_episodes": 1,
+  "paid_calls": 0,
+  "new_agent_runs": 0,
+  "models_fitted": 0,
+  "independent_blinding": false,
+  "detector_accuracy_estimated": false,
+  "historical_109_tests_rerun": false
+}
